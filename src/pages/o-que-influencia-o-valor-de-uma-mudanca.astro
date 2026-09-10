@@ -1,0 +1,75 @@
+---
+import ArticleLayout from '../components/ArticleLayout.astro';
+import InlineArticleCTA from '../components/InlineArticleCTA.astro';
+const toc=[
+  {id:'como-e-calculado',label:'Como o valor é calculado'}, {id:'volume',label:'Volume e quantidade'}, {id:'distancia',label:'Origem, destino e distância'}, {id:'acessos',label:'Como os acessos influenciam'}, {id:'equipe-veiculo',label:'Equipe, veículo e duração'}, {id:'servicos-adicionais',label:'Serviços adicionais'}, {id:'data-horario',label:'Data e horário'}, {id:'residencial-frete',label:'Mudança ou frete'}, {id:'orcamento-preciso',label:'Como pedir orçamento'}, {id:'comparar',label:'Como comparar propostas'}, {id:'perguntas-frequentes',label:'Perguntas frequentes'}
+];
+const faq=[
+  ['A distância é o principal fator do preço?','A distância é relevante, mas não atua sozinha. Volume, acessos, duração, recursos e serviços complementares podem ter peso significativo. Dois trajetos semelhantes podem exigir operações muito diferentes.'],
+  ['Fotos ajudam a fazer o orçamento?','Sim. Fotos e vídeos ajudam a visualizar móveis, caixas e acessos. Para uma avaliação melhor, acompanhe as imagens com uma lista dos itens, endereços, data e informações sobre escadas, elevadores e estacionamento.'],
+  ['Escada deixa a mudança mais cara?','Escadas podem aumentar tempo, esforço e recursos necessários, especialmente com muitos lances ou móveis grandes. O impacto depende do volume e das características do local, por isso a condição deve ser informada previamente.'],
+  ['Embalagem está sempre incluída?','Não necessariamente. Materiais e serviço de embalagem devem aparecer de forma clara no escopo. Informe quais itens precisam de proteção e confirme o que será fornecido antes de aceitar a proposta.'],
+  ['Como saber se preciso de frete ou mudança completa?','Poucos itens e uma coleta simples podem se enquadrar em frete. Volumes maiores, vários ambientes e serviços adicionais costumam exigir estrutura de mudança. A decisão depende também dos acessos.'],
+  ['É possível receber um valor sem informar os itens?','Uma estimativa sem volume e acessos tende a ser pouco precisa. Envie pelo menos os móveis principais, quantidade aproximada de caixas, origem, destino, data e condições dos imóveis.']
+];
+const related=[
+  {href:'/como-organizar-uma-mudanca/',title:'Como Organizar uma Mudança: Checklist Completo',category:'Planejamento',description:'Organize inventário, caixas, acessos e o dia da mudança.',img:'/images/equipe-embalando.avif',alt:'Profissionais organizando caixas e móveis'},
+  {href:'/como-embalar-moveis-para-mudanca/',title:'Como Embalar Móveis para Mudança com Segurança',category:'Embalagem',description:'Veja materiais e cuidados para proteger os itens.',img:'/images/atendimento-embalagem.avif',alt:'Materiais de embalagem para mudança'}
+];
+---
+<ArticleLayout title="O Que Influencia o Valor de uma Mudança?" description="Entenda como volume, distância, acessos, data e serviços adicionais interferem no orçamento e saiba quais informações enviar." date="2026-09-10" readingTime="11 minutos" slug="o-que-influencia-o-valor-de-uma-mudanca" category="Custos" image="/images/caminhao-estrada.avif" imageAlt="Caminhão de mudança em trajeto rodoviário" overviewTitle="O orçamento depende da operação completa" overview="O valor de uma mudança não é definido apenas pela distância. A avaliação considera o volume, o tipo de imóvel, escadas, elevadores, distância entre o veículo e a entrada, necessidade de ajudantes, duração prevista e serviços como embalagem ou desmontagem. Para receber uma proposta mais coerente, envie endereços, data, lista de itens, fotos e condições de acesso. Compare também o escopo incluído, não somente o número final." overviewTone="gray" {toc} {related} {faq}>
+  <p class="lead">Mudanças com a mesma distância podem ter valores diferentes porque o trabalho de retirada, proteção, carregamento e entrega varia. Entender os fatores do orçamento ajuda a enviar dados completos e comparar propostas equivalentes.</p>
+
+  <h2 id="como-e-calculado">Como é Calculado o Valor de uma Mudança?</h2>
+  <p>O valor é calculado a partir dos recursos e do tempo necessários para executar o serviço combinado. A avaliação reúne trajeto, volume, acessos, tipo de veículo, movimentação dos itens e atividades complementares.</p>
+  <p>Uma lista de móveis mostra apenas parte da operação. Também é preciso saber em que andar estão, se há elevador compatível, onde o veículo poderá parar e quais peças precisam de proteção ou desmontagem. Esses dados permitem analisar o trabalho desde a origem até o destino.</p>
+  <aside class="tip-box"><strong>Resposta prática</strong>Para melhorar a estimativa, envie as informações na mesma mensagem: data, endereços, fotos, móveis principais, quantidade aproximada de caixas, escadas, elevadores e serviços desejados.</aside>
+
+  <h2 id="volume">Como o Volume e a Quantidade de Itens Influenciam?</h2>
+  <p>O volume ajuda a definir capacidade do veículo, espaço de carga, tempo de movimentação e recursos necessários. Móveis grandes, muitos eletrodomésticos e grande quantidade de caixas ocupam espaço e exigem uma sequência de carregamento mais cuidadosa.</p>
+  <p>Não informe apenas o número de cômodos. Apartamentos com a mesma quantidade de quartos podem ter volumes muito diferentes. Liste sofá, camas, guarda-roupas, mesas, eletrodomésticos e objetos fora do padrão. Para caixas, uma estimativa por ambiente já melhora a análise.</p>
+  <h3>Dimensão e peso também importam</h3><p>Uma peça leve e volumosa ocupa espaço; uma peça pequena e pesada exige esforço e manuseio específicos. Pianos, cofres, tampos de pedra e objetos semelhantes precisam ser informados com detalhes, sem presumir que fazem parte de uma operação comum.</p>
+
+  <h2 id="distancia">Origem, Destino e Distância: O Que Entra na Avaliação?</h2>
+  <p>A distância afeta tempo de deslocamento, rota e custos do transporte. O cálculo pode considerar o percurso entre os endereços e condições relevantes do trajeto, mas a quilometragem não descreve o trabalho dentro dos imóveis.</p>
+  <p>Informe os endereços corretos no canal de atendimento. Para uma consulta inicial, bairros ou municípios ajudam a compreender a região. Mudanças para outro estado exigem planejamento próprio de rota e podem ser consultadas na página de <a href="/mudanca-interestadual-rj/">mudança interestadual</a>.</p>
+  <table><thead><tr><th>Fator</th><th>O que informar</th><th>Por que influencia</th></tr></thead><tbody><tr><td>Trajeto</td><td>Origem e destino</td><td>Orienta distância e rota</td></tr><tr><td>Volume</td><td>Móveis, caixas e medidas</td><td>Ajuda a dimensionar a carga</td></tr><tr><td>Acessos</td><td>Escadas, elevador e vaga</td><td>Mostra a movimentação manual</td></tr><tr><td>Complementos</td><td>Embalagem e desmontagem</td><td>Adiciona materiais e etapas</td></tr></tbody></table>
+
+  <h2 id="acessos">Como Escadas, Elevadores e Estacionamento Influenciam?</h2>
+  <p>Acessos alteram a distância e a dificuldade entre o imóvel e o veículo. Muitos lances de escada, corredores estreitos ou elevador pequeno podem exigir mais tempo e outra sequência de retirada. Móveis grandes precisam ser comparados com portas e áreas de giro.</p>
+  <p>Quando não há vaga próxima, os itens percorrem uma distância maior manualmente. Informe se existe rampa, portão, doca, entrada de serviço ou restrição de horário. Faça essa conferência na origem e no destino, pois cada local pode apresentar condições diferentes.</p>
+  <div class="checklist-box"><h3>Dados de acesso para o orçamento</h3><ul><li>andar de retirada e de entrega;</li><li>quantidade de lances de escada;</li><li>existência e tamanho do elevador;</li><li>largura de portas e corredores críticos;</li><li>local possível para estacionamento;</li><li>distância aproximada até a entrada.</li></ul></div>
+
+  <InlineArticleCTA title="Quer organizar as informações do orçamento?" text="Reúna fotos, endereços, volume e acessos antes de solicitar a avaliação do serviço." href="/contato/" label="Preparar pedido de orçamento" />
+
+  <h2 id="equipe-veiculo">Equipe, Veículo e Duração Alteram o Orçamento?</h2>
+  <p>Esses recursos acompanham a complexidade da operação. O volume orienta o veículo, enquanto peso, acessos e quantidade de itens ajudam a dimensionar o trabalho. Uma retirada térrea e próxima do estacionamento difere de uma operação com escadas e longo deslocamento interno.</p>
+  <p>A duração prevista também considera embalagem contratada, desmontagem, organização da carga e descarga. Informações incompletas podem produzir uma estimativa incompatível com o serviço real. Por isso, fotos e inventário devem retratar todo o volume.</p>
+
+  <h2 id="servicos-adicionais">Embalagem, Desmontagem e Montagem Estão Incluídas?</h2>
+  <p>Esses serviços não devem ser presumidos. Materiais de embalagem, tempo de preparação, desmontagem e montagem precisam aparecer no escopo combinado. Informe quais móveis exigem apoio e quais objetos são frágeis.</p>
+  <p>Sofás, colchões, vidros, televisores e superfícies delicadas podem pedir materiais diferentes. Consulte o guia de <a href="/como-embalar-moveis-para-mudanca/">embalagem de móveis</a> para entender a preparação. Para peças grandes, veja o serviço de <a href="/montagem-e-desmontagem-de-moveis-rj/">montagem e desmontagem</a>.</p>
+  <h3>Materiais e responsabilidade</h3><p>Confirme quem fornecerá caixas, mantas, papelão e outras proteções. Também esclareça se a embalagem será feita antes ou no dia do transporte. Comparar propostas sem verificar esses itens pode levar a conclusões erradas.</p>
+
+  <h2 id="data-horario">A Data e o Horário Podem Mudar o Valor?</h2>
+  <p>Data e horário interferem na disponibilidade e no planejamento. Condomínios e empresas podem determinar janelas de carga, reserva de elevador ou entrada específica. Essas regras podem limitar o período útil da operação.</p>
+  <p>Consulte os dois locais antes de escolher o horário. Informe a data pretendida com antecedência e mencione qualquer restrição conhecida. Não invente um horário apenas para pedir uma estimativa; indique quando ainda houver flexibilidade.</p>
+
+  <h2 id="residencial-frete">Quando Contratar Mudança Completa ou Frete?</h2>
+  <p>O frete costuma atender poucos itens, coleta simples e entrega pontual. Uma mudança completa envolve maior volume, vários ambientes ou serviços adicionais. A quantidade sozinha não decide: peso, acessos, necessidade de ajudantes e preparação também importam.</p>
+  <p>Um único móvel grande em um prédio sem elevador pode exigir mais estrutura do que algumas caixas térreas. Consulte as opções de <a href="/fretes-rj/">fretes</a> e compare com os demais <a href="/servicos/">serviços de mudança</a> antes de escolher.</p>
+
+  <InlineArticleCTA title="Já reuniu os dados da sua mudança?" text="Envie origem, destino, data, itens e condições de acesso para solicitar uma avaliação." href="https://wa.me/5521999999999?text=Olá%2C%20quero%20solicitar%20um%20orçamento." label="Pedir orçamento pelo WhatsApp" whatsapp />
+
+  <h2 id="orcamento-preciso">Como Pedir um Orçamento Mais Preciso?</h2>
+  <p>Envie um conjunto completo de informações, evitando dividir os dados em mensagens sem contexto. Comece com data, origem e destino. Depois acrescente a lista dos móveis, estimativa de caixas, fotos, vídeos e detalhes dos acessos.</p>
+  <ol><li>Informe bairros ou endereços de origem e destino.</li><li>Indique a data pretendida e horários permitidos.</li><li>Liste móveis, eletrodomésticos e itens especiais.</li><li>Estime a quantidade de caixas por ambiente.</li><li>Descreva escadas, elevadores e estacionamento.</li><li>Peça embalagem, desmontagem ou montagem quando necessário.</li></ol>
+  <p>O checklist de <a href="/como-organizar-uma-mudanca/">organização de mudança</a> ajuda a levantar esses dados. Quanto mais fiel for a descrição, mais fácil será avaliar a modalidade e o escopo.</p>
+
+  <h2 id="comparar">Como Comparar Orçamentos de Mudança?</h2>
+  <p>Compare propostas que incluam o mesmo serviço. Verifique retirada, carga, transporte, descarga, materiais, desmontagem, montagem, datas e responsabilidades. Um valor menor pode representar um escopo mais limitado.</p>
+  <p>Peça esclarecimento para termos vagos e confirme possíveis condições adicionais. Guarde o que foi combinado por escrito. A comparação deve considerar clareza e adequação à operação, além do preço final.</p>
+  <aside class="tip-box"><strong>Erro comum</strong>Comparar apenas o número total sem conferir volume declarado, materiais e serviços incluídos pode ocultar diferenças importantes entre as propostas.</aside>
+
+  <section class="faq-article" id="perguntas-frequentes"><h2>Perguntas Frequentes sobre Valor de Mudança</h2>{faq.map(([q,a],i)=><details open={i===0}><summary>{q}</summary><p>{a}</p></details>)}</section>
+</ArticleLayout>

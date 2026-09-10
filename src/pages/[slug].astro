@@ -1,0 +1,12 @@
+---
+import SpecializedServiceLayout from '../components/SpecializedServiceLayout.astro';
+import CoreServiceLayout from '../components/CoreServiceLayout.astro';
+import { specializedServices } from '../data/specializedServices.js';
+import { coreServices } from '../data/coreServices.js';
+export function getStaticPaths(){return [
+  ...specializedServices.map(service=>({params:{slug:service.slug},props:{service,kind:'specialized'}})),
+  ...coreServices.map(service=>({params:{slug:service.slug},props:{service,kind:'core'}}))
+];}
+const { service, kind } = Astro.props;
+---
+{kind === 'core' ? <CoreServiceLayout {service} /> : <SpecializedServiceLayout {service} />}

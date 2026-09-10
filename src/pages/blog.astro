@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CTA from '../components/CTA.astro';
+
+const posts = [
+  {href:'/como-organizar-uma-mudanca/',title:'Como Organizar uma Mudança: Checklist Completo',desc:'Organize prazos, documentos, caixas, acessos e itens essenciais com um roteiro prático para reduzir esquecimentos antes do transporte.',tag:'Planejamento',category:'planejamento',readTime:'12 min de leitura',img:'/images/equipe-embalando.avif',alt:'Profissionais organizando caixas e móveis durante a preparação de uma mudança'},
+  {href:'/como-embalar-moveis-para-mudanca/',title:'Como Embalar Móveis para Mudança com Segurança',desc:'Conheça materiais e cuidados para proteger sofás, colchões, eletrodomésticos, superfícies e objetos frágeis durante o manuseio e o transporte.',tag:'Embalagem',category:'embalagem',readTime:'12 min de leitura',img:'/images/atendimento-embalagem.avif',alt:'Profissionais preparando caixas e materiais para embalagem de móveis'},
+  {href:'/o-que-influencia-o-valor-de-uma-mudanca/',title:'O Que Influencia o Valor de uma Mudança?',desc:'Entenda como volume, distância, acessos, data e serviços complementares interferem na estrutura necessária e na composição do orçamento.',tag:'Custos',category:'custos',readTime:'11 min de leitura',img:'/images/caminhao-estrada.avif',alt:'Caminhão de mudança em uma estrada durante o transporte'},
+];
+const categories = [['todos','Todos'],['planejamento','Planejamento'],['embalagem','Embalagem'],['custos','Custos']];
+const postsPerPage = 9;
+const totalPages = Math.ceil(posts.length / postsPerPage);
+---
+<BaseLayout title="Blog de Mudanças | Guias e Orientações" description="Guias práticos sobre planejamento, embalagem, orçamento e preparação para mudanças residenciais e comerciais.">
+  <PageHero eyebrow="Conteúdo útil" title="Guias para Planejar Sua Mudança" description="Informações práticas para organizar sua mudança, preparar os itens, entender custos e tomar decisões com mais segurança." items={[{label:'Blog'}]} image="/images/equipe-embalando.avif" imageAlt="Profissionais organizando caixas e protegendo móveis para uma mudança" />
+
+  <section class="section blog-content"><div class="container">
+    <div class="blog-intro" data-reveal><span class="eyebrow">Informação para cada fase</span><h2>Conteúdos para Organizar Cada Etapa da Mudança</h2><p>O blog reúne orientações para quem precisa planejar uma mudança, preparar móveis e caixas, entender o que influencia os custos e escolher os serviços necessários. Os guias abordam mudanças residenciais, comerciais e interestaduais, além de fretes, embalagem e montagem ou desmontagem. Use os conteúdos para antecipar decisões, conferir acessos, separar itens importantes e enviar informações mais completas ao solicitar um orçamento.</p></div>
+
+    <nav class="category-filter" aria-label="Filtrar artigos por categoria" data-reveal>
+      {categories.map(([value,label],i)=><button type="button" class:list={['filter-chip',{active:i===0}]} data-filter={value} aria-pressed={i===0?'true':'false'}>{label}</button>)}
+    </nav>
+
+    <div class="posts-grid" id="artigos" aria-live="polite">
+      {posts.map((post)=><article class="post-card" data-category={post.category} data-reveal>
+        <a class="post-image" href={post.href} aria-label={`Ler: ${post.title}`}><img src={post.img} width="1448" height="1086" loading="lazy" alt={post.alt}><span class="post-tag">{post.tag}</span></a>
+        <div class="post-body"><div class="post-meta"><span>Guia prático</span><span aria-hidden="true">•</span><span>{post.readTime}</span></div><h2><a href={post.href}>{post.title}</a></h2><p>{post.desc}</p><a class="read-more" href={post.href}>Continuar leitura <span aria-hidden="true">→</span></a></div>
+      </article>)}
+    </div>
+
+    {totalPages > 1 && <nav class="pagination" aria-label="Paginação do blog"><a href="/blog/" aria-current="page">1</a>{Array.from({length:totalPages-1},(_,i)=><a href={`/blog/pagina/${i+2}/`}>{i+2}</a>)}<a href="/blog/pagina/2/" aria-label="Próxima página">Próxima →</a></nav>}
+  </div></section>
+
+  <CTA title="Precisa de ajuda para planejar sua mudança?" text="Além dos nossos guias, você pode falar com o atendimento para avaliar sua necessidade e solicitar um orçamento." centered />
+</BaseLayout>
+
+<script>
+  const filterButtons = document.querySelectorAll('[data-filter]');
+  const postCards = document.querySelectorAll('[data-category]');
+  filterButtons.forEach((button) => button.addEventListener('click', () => {
+    const category = button.getAttribute('data-filter');
+    filterButtons.forEach((item) => { item.classList.toggle('active', item === button); item.setAttribute('aria-pressed', String(item === button)); });
+    postCards.forEach((card) => { card.toggleAttribute('hidden', category !== 'todos' && card.getAttribute('data-category') !== category); });
+  }));
+</script>
+
+<style>
+  .blog-content{background:#f3f9f9}.blog-intro{text-align:center;max-width:850px;margin:0 auto 2.2rem}.blog-intro .eyebrow{justify-content:center}.blog-intro h2{max-width:18ch;margin-inline:auto}.blog-intro p{max-width:80ch;margin-inline:auto}.category-filter{display:flex;justify-content:center;flex-wrap:wrap;gap:.65rem;margin-bottom:2.75rem}.filter-chip{appearance:none;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--teal);padding:.6rem 1rem;font:inherit;font-size:.86rem;font-weight:800;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}.filter-chip:hover{transform:translateY(-2px);border-color:var(--teal)}.filter-chip.active{background:var(--teal);border-color:var(--teal);color:#fff}.posts-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.35rem}.post-card{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 8px 32px rgba(10,75,84,.06);transition:transform .25s,box-shadow .25s}.post-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.post-card[hidden]{display:none}.post-image{display:block;position:relative;aspect-ratio:39/25;overflow:hidden;background:var(--mist)}.post-image img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.post-card:hover .post-image img{transform:scale(1.035)}.post-tag{position:absolute;left:1rem;bottom:1rem;padding:.38rem .72rem;border-radius:999px;background:var(--coral);color:#fff;font-size:.76rem;font-weight:900;box-shadow:0 7px 18px rgba(80,32,20,.18)}.post-body{display:flex;flex:1;flex-direction:column;padding:1.5rem}.post-meta{display:flex;align-items:center;flex-wrap:wrap;gap:.42rem;color:var(--muted);font-size:.78rem;font-weight:700;margin-bottom:.9rem}.post-body h2{font-size:clamp(1.3rem,2vw,1.65rem);margin-bottom:.8rem}.post-body h2 a{text-decoration:none}.post-body p{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:3;margin-bottom:1.3rem}.read-more{display:inline-flex;align-items:center;gap:.4rem;margin-top:auto;color:var(--teal);font-weight:900;text-decoration:none}.read-more span{color:var(--coral)}.pagination{display:flex;justify-content:center;align-items:center;gap:.5rem;margin-top:3rem}.pagination a{display:grid;place-items:center;min-width:44px;height:44px;padding:0 .85rem;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--teal);font-weight:800;text-decoration:none}.pagination a[aria-current="page"]{background:var(--teal);color:#fff}
+  @media(max-width:900px){.posts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:640px){.posts-grid{grid-template-columns:1fr}.category-filter{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding-bottom:.5rem}.filter-chip{flex:0 0 auto}.post-card{border-radius:20px}.post-body{padding:1.3rem}}
+</style>

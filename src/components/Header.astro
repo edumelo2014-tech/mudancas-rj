@@ -1,0 +1,30 @@
+---
+import Logo from './Logo.astro';
+const path = Astro.url.pathname;
+const links = [
+  ['/', 'Início'], ['/sobre/', 'Sobre'], ['/servicos/', 'Serviços'],
+  ['/areas-atendidas/', 'Áreas atendidas'], ['/blog/', 'Blog'], ['/contato/', 'Contato']
+];
+---
+<header class="site-header" data-header>
+  <div class="nav-shell container">
+    <Logo />
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-menu" data-menu-toggle>
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="main-menu" aria-label="Navegação principal" data-menu>
+      {links.map(([href,label]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}</a>)}
+      <a class="nav-cta" href="https://wa.me/5521999999999?text=Olá%2C%20quero%20solicitar%20um%20orçamento." rel="nofollow">Pedir orçamento</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header{position:sticky;top:0;z-index:50;padding:.85rem 0;background:color-mix(in srgb,#f7fcfc 92%,transparent);backdrop-filter:blur(14px);transition:box-shadow .25s,padding .25s}
+  .site-header.scrolled{box-shadow:0 10px 34px rgba(9,57,64,.1);padding:.55rem 0}
+  .nav-shell{min-height:68px;background:#fff;border:1px solid rgba(13,86,97,.09);border-radius:20px;display:flex;align-items:center;justify-content:space-between;padding:.7rem .8rem .7rem 1.15rem}
+  nav{display:flex;align-items:center;gap:.2rem}nav a{color:var(--ink);font-weight:700;font-size:.88rem;text-decoration:none;padding:.72rem .78rem;border-radius:999px}nav a:hover,nav a[aria-current="page"]{color:var(--coral);background:var(--mist)}
+  nav .nav-cta{background:var(--coral);color:#fff;padding:.85rem 1.25rem}nav .nav-cta:hover{background:var(--coral-dark);color:#fff}
+  .menu-toggle{display:none;border:0;background:var(--coral);border-radius:50%;width:46px;height:46px;padding:12px}.menu-toggle span{display:block;height:2px;background:#fff;margin:5px}
+  @media(max-width:880px){.menu-toggle{display:block}nav{position:absolute;left:1rem;right:1rem;top:88px;display:none;flex-direction:column;align-items:stretch;background:#fff;border-radius:18px;padding:1rem;box-shadow:0 20px 50px rgba(8,52,58,.18)}nav.open{display:flex}nav a{text-align:center}}
+</style>

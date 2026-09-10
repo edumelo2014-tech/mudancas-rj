@@ -1,0 +1,21 @@
+---
+import Logo from './Logo.astro';
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <Logo inverse />
+      <p>Plataforma digital de informação e conexão para quem está planejando uma mudança no Rio de Janeiro.</p>
+      <a class="footer-phone" href="tel:+5521999999999">(21) 99999-9999</a>
+    </div>
+    <div><h2>Serviços</h2><a href="/servicos/#residencial">Mudança residencial</a><a href="/servicos/#comercial">Mudança comercial</a><a href="/servicos/#interestadual">Mudança interestadual</a><a href="/servicos/#fretes">Fretes</a><a href="/servicos/#embalagem">Embalagem e montagem</a></div>
+    <div><h2>Navegação</h2><a href="/sobre/">Sobre a Mudanças RJ</a><a href="/areas-atendidas/">Áreas atendidas</a><a href="/blog/">Guias de mudança</a><a href="/contato/">Contato e orçamento</a></div>
+    <div><h2>Informações</h2><a href="/politica-de-privacidade/">Política de Privacidade</a><a href="/termos-de-uso/">Termos de Uso</a><a href="/aviso-legal/">Aviso Legal</a><p>Atendimento: Rio de Janeiro e Região Metropolitana, mediante disponibilidade.</p></div>
+  </div>
+  <div class="container footer-bottom"><span>© {new Date().getFullYear()} Mudanças RJ.</span><span>Orçamentos pelo WhatsApp.</span></div>
+</footer>
+
+<style>
+  .site-footer{background:#073f48;color:#cfe6e8;padding:5rem 0 1.5rem}.footer-grid{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:3.5rem}.footer-about p{max-width:33ch;margin:1.3rem 0}.site-footer h2{font-size:1rem;color:#fff;margin:0 0 1.25rem}.site-footer a{display:block;color:#cfe6e8;text-decoration:none;margin:.65rem 0}.site-footer a:hover{color:#ff967e}.footer-phone{font-size:1.25rem;font-weight:800;color:#fff!important}.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;padding-top:1.25rem;display:flex;justify-content:space-between;font-size:.86rem}
+  @media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}.footer-about{grid-column:1/-1}}@media(max-width:520px){.footer-grid{grid-template-columns:1fr}.footer-about{grid-column:auto}.footer-bottom{display:block}.footer-bottom span{display:block;margin:.4rem 0}}
+</style>
