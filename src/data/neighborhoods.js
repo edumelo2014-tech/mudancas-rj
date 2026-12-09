@@ -12,7 +12,6 @@ const norte = [
   ['mudanca-no-alto-da-boa-vista-rj','Alto da Boa Vista','no'],
   ['mudanca-em-anchieta-rj','Anchieta','em'],
   ['mudanca-no-andarai-rj','Andaraí','no'],
-  ['mudanca-no-argentino-rj','Argentino','no'],
   ['mudanca-nos-bancarios-rj','Bancários','nos'],
   ['mudanca-em-barros-filho-rj','Barros Filho','em'],
   ['mudanca-em-bento-ribeiro-rj','Bento Ribeiro','em'],

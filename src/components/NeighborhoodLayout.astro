@@ -6,6 +6,7 @@ import CTA from './CTA.astro';
 import SectionWhatsApp from './SectionWhatsApp.astro';
 import { responsiveImage } from '../data/images.js';
 import LocalProfile from './LocalProfile.astro';
+import RegioesBairro from './RegioesBairro.astro';
 import { getLocalContent } from '../data/localContent/index.js';
 
 const { neighborhood } = Astro.props;
@@ -114,6 +115,7 @@ const apartmentCopy = local ? local.condominio : pick([
     <section class="quick-wrap"><div class="container quick-answer" data-reveal><span>Em resumo</span><h2>Empresa de Mudança {location} para Casas e Apartamentos</h2>{local ? <p>{local.resumo} Para pedir o orçamento, mande pelo WhatsApp os dois endereços, a data e fotos dos móveis e dos acessos.</p> : <p>O serviço começa com origem, destino, data, inventário e fotos dos acessos. Volume, elevadores, escadas, corredores, portas e distância até o caminhão orientam a equipe e o veículo necessários. Para solicitar um orçamento de mudança {location}, envie os dados pelo WhatsApp e descreva qualquer limitação conhecida nos dois imóveis.</p>}</div></section>
 
     {local && <LocalProfile {local} {name} {location} />}
+    {local?.regioes && <RegioesBairro titulo={`Mudança ${location} RJ em cada região do bairro`} intro={`${name} é grande o bastante para a mudança mudar de uma região para outra. Veja o que considerar em cada parte do bairro.`} regioes={local.regioes} />}
 
     <section class="section how"><div class="container split"><div data-reveal><span class="eyebrow">Do pedido à confirmação</span><h2>Como Funciona uma Mudança {location}?</h2><p>{operationalIntro}</p><p>A quantidade e as dimensões dos móveis indicam se será preciso desmontar peças, reforçar a embalagem ou separar itens frágeis. Fotos permitem observar detalhes que uma lista simples pode não mostrar.</p><p>Com as informações registradas antes da execução, o orçamento fica mais claro e os recursos podem ser organizados conforme a necessidade real do serviço.</p></div><ol class="steps" data-reveal><li><b>01</b><div><h3>Envie os Dados da Mudança</h3><p>Endereços, data, itens, fotos e acessos.</p></div></li><li><b>02</b><div><h3>Avalie Transporte e Cuidados</h3><p>Volume, trajeto e serviços formam o escopo.</p></div></li><li><b>03</b><div><h3>Confirme Data e Serviços</h3><p>As etapas ficam alinhadas antes da execução.</p></div></li></ol></div></section>
 

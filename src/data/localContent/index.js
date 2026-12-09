@@ -4,10 +4,11 @@ import onda1a from './onda1a.js';
 import onda1b from './onda1b.js';
 import onda1c from './onda1c.js';
 import onda1d from './onda1d.js';
+import campoGrande from './campoGrande.js';
 import { principalPathForName } from '../consolidation.js';
 import { freteNeighborhoods } from '../freteNeighborhoods.js';
 
-const ondas = [onda1a, onda1b, onda1c, onda1d];
+const ondas = [onda1a, onda1b, onda1c, onda1d, campoGrande];
 export const localContent = Object.assign({}, ...ondas);
 
 const freteByName = Object.fromEntries(freteNeighborhoods.map((item) => [item.name, item]));

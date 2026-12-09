@@ -1,0 +1,25 @@
+---
+// Atendimento por região, para bairros grandes (ex.: Campo Grande).
+// Recebe `regioes` como [[nome, texto]] e um H2 com a palavra-chave da página.
+const { titulo, intro, regioes } = Astro.props;
+---
+<section class="regioes">
+  <div class="container">
+    <h2>{titulo}</h2>
+    {intro && <p class="regioes-intro">{intro}</p>}
+    <dl>
+      {regioes.map(([nome, texto]) => <div><dt>{nome}</dt><dd>{texto}</dd></div>)}
+    </dl>
+  </div>
+</section>
+
+<style>
+  .regioes{padding:clamp(3rem,6vw,5rem) 0;background:#eef7f7}
+  .regioes h2{font-size:clamp(1.8rem,3.2vw,2.7rem);max-width:24ch;margin-bottom:1rem}
+  .regioes-intro{max-width:70ch;color:var(--muted);margin-bottom:1.8rem}
+  .regioes dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,5vw,4rem)}
+  .regioes dl div{padding:1.1rem 0;border-top:1px solid var(--line)}
+  .regioes dt{font-weight:800;color:var(--teal);margin-bottom:.35rem}
+  .regioes dd{margin:0;color:var(--muted);max-width:60ch}
+  @media(max-width:760px){.regioes dl{grid-template-columns:1fr}}
+</style>
