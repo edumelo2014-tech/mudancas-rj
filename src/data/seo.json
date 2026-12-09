@@ -86,5 +86,61 @@
   "/sobre/": {
     "title": "Sobre a Empresa | Organização e Cuidado em Mudanças",
     "description": "Saiba sobre a empresa de mudanças, com organização, planejamento, cuidado, atendimento claro e responsabilidade em todas as etapas do serviço."
+  },
+  "/mudanca-em-gericino-rj/": {
+    "title": "Mudança em Gericinó RJ | Orçamento Rápido pelo WhatsApp",
+    "description": "Mudança em Gericinó com equipe, caminhão, embalagem e montagem de móveis. Envie fotos e endereços pelo WhatsApp e receba seu orçamento rápido."
+  },
+  "/mudanca-em-grumari-rj/": {
+    "title": "Mudança em Grumari RJ | Orçamento Rápido pelo WhatsApp",
+    "description": "Mudança em Grumari com caminhão do porte certo para a Estrada do Grumari, embalagem e montagem. Mande fotos pelo WhatsApp e receba o orçamento."
+  },
+  "/mudanca-em-cocota-rj/": {
+    "title": "Mudança em Cocotá RJ | Orçamento Rápido pelo WhatsApp",
+    "description": "Mudança em Cocotá, Ilha do Governador, com equipe, caminhão, embalagem e montagem de móveis. Envie fotos pelo WhatsApp e receba seu orçamento."
+  },
+  "/mudanca-em-maria-da-graca-rj/": {
+    "title": "Mudança em Maria da Graça RJ | Orçamento pelo WhatsApp",
+    "description": "Mudança em Maria da Graça para casas e apartamentos, com embalagem, desmontagem e montagem de móveis. Envie fotos e receba seu orçamento rápido."
+  },
+  "/mudanca-em-realengo-rj/": {
+    "title": "Mudança em Realengo RJ | Orçamento Rápido pelo WhatsApp",
+    "description": "Mudança em Realengo com equipe, caminhão, embalagem e montagem de móveis. Mande os endereços e fotos pelo WhatsApp e receba seu orçamento rápido."
+  },
+  "/mudanca-em-sao-cristovao-rj/": {
+    "title": "Mudança em São Cristóvão RJ | Orçamento pelo WhatsApp",
+    "description": "Mudança em São Cristóvão para casas, apartamentos e empresas, com embalagem e montagem de móveis. Envie fotos pelo WhatsApp e receba o orçamento."
+  },
+  "/mudanca-na-ilha-de-guaratiba-rj/": {
+    "title": "Mudança na Ilha de Guaratiba RJ | Orçamento Rápido",
+    "description": "Mudança na Ilha de Guaratiba com caminhão, equipe, embalagem e montagem de móveis. Envie fotos e endereços pelo WhatsApp e receba seu orçamento."
+  },
+  "/mudanca-na-tijuca-rj/": {
+    "title": "Mudança na Tijuca RJ | Orçamento Rápido pelo WhatsApp",
+    "description": "Mudança na Tijuca para apartamentos e casas, com reserva de elevador, embalagem e montagem de móveis. Envie fotos pelo WhatsApp e receba o orçamento."
+  },
+  "/mudanca-residencial-na-penha-rj/": {
+    "title": "Mudança Residencial na Penha RJ | Orçamento Rápido",
+    "description": "Mudança na Penha para casas e apartamentos, com equipe, caminhão, embalagem e montagem de móveis. Envie fotos pelo WhatsApp e receba seu orçamento."
+  },
+  "/mudanca-residencial-nos-bancarios-rj/": {
+    "title": "Mudança Residencial nos Bancários RJ | Orçamento Rápido",
+    "description": "Mudança nos Bancários, Ilha do Governador, com equipe, caminhão, embalagem e montagem de móveis. Envie fotos pelo WhatsApp e receba seu orçamento."
+  },
+  "/mudanca-residencial-em-cavalcanti-rj/": {
+    "title": "Mudança Residencial em Cavalcanti RJ | Orçamento Rápido",
+    "description": "Mudança em Cavalcanti para casas e apartamentos, com equipe, caminhão, embalagem e montagem de móveis. Mande fotos pelo WhatsApp e receba o orçamento."
+  },
+  "/frete-em-realengo-rj/": {
+    "title": "Frete em Realengo RJ | Móveis e Eletros com Orçamento Rápido",
+    "description": "Frete em Realengo para geladeira, sofá, cama, máquina de lavar e compras de loja. Mande foto dos itens e endereços pelo WhatsApp e receba o valor."
+  },
+  "/frete-em-sao-cristovao-rj/": {
+    "title": "Frete em São Cristóvão RJ | Móveis e Eletros pelo WhatsApp",
+    "description": "Frete em São Cristóvão para móveis, eletrodomésticos e pequenas cargas. Mande foto dos itens e os endereços pelo WhatsApp e receba o valor do frete."
+  },
+  "/frete-em-maria-da-graca-rj/": {
+    "title": "Frete em Maria da Graça RJ | Móveis e Eletros pelo WhatsApp",
+    "description": "Frete em Maria da Graça para móveis, eletrodomésticos e compras de loja. Mande foto dos itens e os endereços pelo WhatsApp e receba o valor do frete."
   }
 }

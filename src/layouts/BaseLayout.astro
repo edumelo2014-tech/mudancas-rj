@@ -9,16 +9,34 @@ const title = pageSEO?.title ?? originalTitle;
 const description = pageSEO?.description ?? originalDescription;
 const canonicalURL = new URL(canonical, Astro.site ?? Astro.url.origin);
 const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(whatsappMessage)}`;
-const organization = {
-  '@context':'https://schema.org','@type':'WebSite',name:'Mudanças RJ',url:new URL('/', Astro.site ?? Astro.url.origin).href,
-  inLanguage:'pt-BR'
+const siteURL = new URL('/', Astro.site ?? Astro.url.origin).href;
+const organizationId = `${siteURL}#organizacao`;
+const website = {
+  '@context':'https://schema.org','@type':'WebSite',name:'Mudanças RJ',url:siteURL,
+  inLanguage:'pt-BR',publisher:{'@id':organizationId}
 };
+// Organization completo só na home, como recomenda a auditoria (item 8.1).
+const organization = {
+  '@context':'https://schema.org','@type':'Organization','@id':organizationId,name:'Mudanças RJ',url:siteURL,
+  logo:new URL('/images/logo-mudancas-rj.png', siteURL).href,
+  image:new URL('/images/social-preview.jpg', siteURL).href,
+  description:'Mudanças residenciais, comerciais e interestaduais, fretes, embalagem e montagem de móveis no Rio de Janeiro.',
+  telephone:'+55 21 97681-0442',
+  contactPoint:{'@type':'ContactPoint',telephone:'+55 21 97681-0442',contactType:'customer service',areaServed:'BR-RJ',availableLanguage:'Portuguese'},
+  areaServed:[{'@type':'City',name:'Rio de Janeiro'},{'@type':'AdministrativeArea',name:'Região Metropolitana do Rio de Janeiro'}],
+  knowsAbout:['Mudança residencial','Mudança comercial','Mudança interestadual','Fretes','Embalagem de móveis','Montagem e desmontagem de móveis']
+};
+const isHome = Astro.url.pathname === '/';
+// Medição (auditoria 2.4): só carrega quando os IDs estiverem configurados no ambiente.
+const GTM_ID = import.meta.env.PUBLIC_GTM_ID;
+const GA4_ID = import.meta.env.PUBLIC_GA4_ID;
+const CLARITY_ID = import.meta.env.PUBLIC_CLARITY_ID;
 ---
 <!doctype html>
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL} />
@@ -33,7 +51,30 @@ const organization = {
     <meta property="og:type" content={socialType} /><meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={canonicalURL} />
     <script is:inline>document.documentElement.classList.add('js')</script>
-    <script type="application/ld+json" set:html={JSON.stringify(organization)}></script>
+    <script type="application/ld+json" set:html={JSON.stringify(website)}></script>
+    {isHome && <script type="application/ld+json" set:html={JSON.stringify(organization)}></script>}
+    <script is:inline define:vars={{ GTM_ID, GA4_ID, CLARITY_ID }}>
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ window.dataLayer.push(arguments); };
+      window.mrjTrack = function(name, params){
+        params = Object.assign({ page_path: location.pathname }, params || {});
+        if (GTM_ID) window.dataLayer.push(Object.assign({ event: name }, params));
+        else if (GA4_ID) window.gtag('event', name, params);
+      };
+      // Carrega as ferramentas depois do carregamento da página para não pesar no PageSpeed.
+      function loadAnalytics(){
+        if (window.__mrjAnalytics) return; window.__mrjAnalytics = true;
+        var add = function(src){ var s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s); };
+        if (GTM_ID) { window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' }); add('https://www.googletagmanager.com/gtm.js?id=' + GTM_ID); }
+        else if (GA4_ID) { window.gtag('js', new Date()); window.gtag('config', GA4_ID); add('https://www.googletagmanager.com/gtag/js?id=' + GA4_ID); }
+        if (CLARITY_ID) { window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); }; add('https://www.clarity.ms/tag/' + CLARITY_ID); }
+      }
+      if (GTM_ID || GA4_ID || CLARITY_ID) {
+        var schedule = function(){ ('requestIdleCallback' in window) ? requestIdleCallback(loadAnalytics, { timeout: 3000 }) : setTimeout(loadAnalytics, 1500); };
+        if (document.readyState === 'complete') schedule(); else addEventListener('load', schedule, { once: true });
+        ['pointerdown','keydown','scroll'].forEach(function(type){ addEventListener(type, loadAnalytics, { once: true, passive: true }); });
+      }
+    </script>
     {schema.map((entry) => <script type="application/ld+json" set:html={JSON.stringify(entry)}></script>)}
   </head>
   <body>
@@ -50,6 +91,14 @@ const organization = {
       const menu=document.querySelector('[data-menu]');
       addEventListener('scroll',()=>header?.classList.toggle('scrolled',scrollY>16),{passive:true});
       toggle?.addEventListener('click',()=>{const open=menu?.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+      // Conversões: cliques no WhatsApp e no telefone (auditoria 8.1).
+      document.addEventListener('click',(event)=>{
+        const link=(event.target as Element|null)?.closest?.('a[href]') as HTMLAnchorElement|null;
+        if(!link) return;
+        const area=link.closest('header')?'cabecalho':link.closest('footer')?'rodape':link.classList.contains('whatsapp-float')?'botao_flutuante':'conteudo';
+        if(/wa\.me|whatsapp\.com/.test(link.href)) (window as any).mrjTrack?.('whatsapp_click',{link_area:area,link_text:link.textContent?.trim().slice(0,80)});
+        else if(link.href.startsWith('tel:')) (window as any).mrjTrack?.('phone_click',{link_area:area});
+      });
       if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8%'});document.querySelectorAll('[data-reveal]').forEach(el=>io.observe(el))}else{document.querySelectorAll('[data-reveal]').forEach(el=>el.classList.add('visible'))}
     </script>
   </body>
