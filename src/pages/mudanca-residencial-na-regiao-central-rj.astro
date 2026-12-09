@@ -1,7 +1,0 @@
----
-import ResidentialZoneHub from '../components/ResidentialZoneHub.astro';
-import { residentialNeighborhoods } from '../data/residentialNeighborhoods.js';
-const zone = { name:'Região Central', slug:'mudanca-residencial-na-regiao-central-rj', sourceSlug:'centro-rj' };
-const neighborhoods = residentialNeighborhoods.filter(item => item.zone.slug === zone.sourceSlug);
----
-<ResidentialZoneHub {zone} {neighborhoods} />

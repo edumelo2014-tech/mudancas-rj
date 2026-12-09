@@ -1,4 +1,5 @@
 ---
+import { resolvePath } from '../data/consolidation.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import CTA from './CTA.astro';
@@ -96,7 +97,7 @@ const apartmentCopy = pick([
 
 <BaseLayout {title} {description} {canonical} schema={[serviceSchema,faqSchema]} {whatsappMessage}>
   <section class="bairro-hero">
-    <Breadcrumb items={[{href:`/${zone.slug}/`,label:zone.name},{label:name}]} light />
+    <Breadcrumb items={[{href:resolvePath(`/${zone.slug}/`),label:zone.name},{label:name}]} light />
     <div class="container bairro-hero-grid">
       <div class="bairro-hero-copy"><span class="eyebrow">{name}</span><h1>{keyword} para Casas, Apartamentos e Empresas</h1><a class="btn" href={whatsappHref} rel="nofollow">Solicitar Orçamento pelo WhatsApp</a></div>
       <div class="bairro-hero-media"><img src="/images/hero-mudanca-rj.avif" title={`Mudanças ${location} RJ`} alt={`Equipe realizando transporte de mudança ${location}`} fetchpriority="high" {...responsiveImage('/images/hero-mudanca-rj.avif','(max-width: 900px) calc(100vw - 2rem), 560px')} /><div class="image-title" aria-hidden="true"><span>Mudança</span><strong>{location}</strong></div></div>
@@ -133,7 +134,7 @@ const apartmentCopy = pick([
 
     <section class="section request"><div class="container"><div class="section-heading" data-reveal><span class="eyebrow">Primeiro contato</span><h2>Como Solicitar Orçamento de Mudança {location}</h2><p class="lead">Envie bairro ou endereço de origem, destino, data, inventário, fotos e condições de acesso. Se houver móveis grandes, informe medidas aproximadas e possíveis limitações de portas, elevadores ou escadas.</p></div><div class="request-grid"><article data-reveal><strong>1</strong><span>Informe os endereços</span></article><article data-reveal><strong>2</strong><span>Liste os principais itens</span></article><article data-reveal><strong>3</strong><span>Mostre os acessos</span></article><article data-reveal><strong>4</strong><span>Indique a data prevista</span></article></div></div></section>
 
-    <section class="section coverage"><div class="container split"><div data-reveal><span class="eyebrow">Navegação local</span><h2>Mudanças {location} e em Bairros da Mesma Região</h2><p>Esta página é dedicada ao atendimento {location}. Para entender a cobertura regional e encontrar outros bairros, consulte <a href={`/${zone.slug}/`}>mudanças na {zone.name}</a>.</p><p>Você também pode conhecer a página de <a href={`/${neighborSlug}/`}>mudança {neighborLocation}</a> ou acessar a <a href="/">empresa de mudanças no RJ</a> para uma visão geral do atendimento.</p></div><div class="coverage-card" data-reveal><span>{name}</span><p>{zone.name} · Rio de Janeiro · RJ</p></div></div></section>
+    <section class="section coverage"><div class="container split"><div data-reveal><span class="eyebrow">Navegação local</span><h2>Mudanças {location} e em Bairros da Mesma Região</h2><p>Esta página é dedicada ao atendimento {location}. Para entender a cobertura regional e encontrar outros bairros, consulte <a href={resolvePath(`/${zone.slug}/`)}>mudanças na {zone.name}</a>.</p><p>Você também pode conhecer a página de <a href={resolvePath(`/${neighborSlug}/`)}>mudança {neighborLocation}</a> ou acessar a <a href="/">empresa de mudanças no RJ</a> para uma visão geral do atendimento.</p></div><div class="coverage-card" data-reveal><span>{name}</span><p>{zone.name} · Rio de Janeiro · RJ</p></div></div></section>
 
     <section class="section faq-section"><div class="container"><div class="section-heading center" data-reveal><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas Frequentes sobre Mudança {location} RJ</h2></div><div class="faq-grid">{faq.map(([question,answer],index)=><details open={index===0} data-reveal><summary>{question}</summary><p>{answer}</p></details>)}</div></div></section>
   </article>

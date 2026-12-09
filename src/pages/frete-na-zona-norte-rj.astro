@@ -1,7 +1,0 @@
----
-import FreteZoneLayout from '../components/FreteZoneLayout.astro';
-import { freteNeighborhoods, freteZones } from '../data/freteNeighborhoods.js';
-const zone = freteZones.find((item) => item.slug === 'frete-na-zona-norte-rj');
-const neighborhoods = freteNeighborhoods.filter((item) => item.zone.slug === 'zona-norte-rj');
----
-<FreteZoneLayout {zone} {neighborhoods} />

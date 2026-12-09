@@ -1,4 +1,5 @@
 import { residentialNeighborhoods } from './residentialNeighborhoods.js';
+import { freteSlugChanges } from './consolidation.js';
 
 const slugify = (value) => value
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -6,7 +7,7 @@ const slugify = (value) => value
 
 const baseFreteNeighborhoods = residentialNeighborhoods.map((neighborhood) => ({
   ...neighborhood,
-  slug: `frete-${neighborhood.prep}-${slugify(neighborhood.name)}-rj`,
+  slug: ((slug) => freteSlugChanges[slug] ?? slug)(`frete-${neighborhood.prep}-${slugify(neighborhood.name)}-rj`),
 }));
 
 export const freteNeighborhoods = baseFreteNeighborhoods.map((neighborhood, index) => {

@@ -1,4 +1,5 @@
 ---
+import { resolvePath } from '../data/consolidation.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import CTA from '../components/CTA.astro';
@@ -116,7 +117,7 @@ const faqSchema = {
           <p class="lead">Consulte as páginas locais e veja informações específicas sobre planejamento, acessos e mudanças em cada bairro da Zona Norte.</p>
         </div>
         <div class="neighborhood-grid">
-          {zoneBairros.map((bairro, index) => <article class="neighborhood-card active" data-reveal><span>{String(index + 1).padStart(2, '0')}</span><h3>{bairro.name}</h3><p>Planejamento local para casas, apartamentos e empresas.</p><a href={`/${bairro.slug}/`}>Ver mudança {bairro.prep} {bairro.name} <b>→</b></a></article>)}
+          {zoneBairros.map((bairro, index) => <article class="neighborhood-card active" data-reveal><span>{String(index + 1).padStart(2, '0')}</span><h3>{bairro.name}</h3><p>Planejamento local para casas, apartamentos e empresas.</p><a href={resolvePath(`/${bairro.slug}/`)}>Ver mudança {bairro.prep} {bairro.name} <b>→</b></a></article>)}
         </div>
       </div>
     </section>

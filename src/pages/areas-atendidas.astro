@@ -1,4 +1,5 @@
 ---
+import { resolvePath } from '../data/consolidation.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import CTA from '../components/CTA.astro';
@@ -72,11 +73,11 @@ const zones = [
                 <h3 id={`bairros-${zone.slug}`}>{zone.name}</h3>
                 <p>{zone.neighborhoods.length} bairros com página local</p>
               </div>
-              <a class="zone-link" href={`/${zone.slug}/`}>Ver página da região</a>
+              <a class="zone-link" href={resolvePath(`/${zone.slug}/`)}>Ver página da região</a>
             </div>
             <ul class="neighborhood-list">
               {zone.neighborhoods.map(item => (
-                <li><a href={`/${item.slug}/`}>{item.name}</a></li>
+                <li><a href={resolvePath(`/${item.slug}/`)}>{item.name}</a></li>
               ))}
             </ul>
           </section>
