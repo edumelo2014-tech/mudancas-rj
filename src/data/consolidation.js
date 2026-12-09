@@ -48,9 +48,16 @@ export const freteSlugChanges = {
 const residentialByName = Object.fromEntries(residentialNeighborhoods.map((item) => [item.name, item]));
 const mudancaNames = new Set(neighborhoods.map((item) => item.name));
 
+// Páginas removidas: "Ingleses" não é bairro do Rio de Janeiro (decisão de 09/12/2026).
+const removedPages = {
+  'mudanca-em-ingleses-rj': '/zona-norte-rj/',
+  'mudanca-residencial-em-ingleses-rj': '/zona-norte-rj/',
+  'frete-em-ingleses-rj': '/fretes-rj/',
+};
+
 /** Mapa slug antigo -> caminho de destino (301). */
 export const redirectMap = (() => {
-  const map = { ...zoneAggregators };
+  const map = { ...zoneAggregators, ...removedPages };
   for (const [from, to] of Object.entries(freteSlugChanges)) map[from] = path(to);
   for (const mudanca of neighborhoods) {
     const residential = residentialByName[mudanca.name];

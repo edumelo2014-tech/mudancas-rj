@@ -94,7 +94,6 @@ const norte = [
   ['mudanca-no-jacarezinho-rj','Jacarezinho','no'],  // antes só existia a página residencial
   ['mudanca-no-complexo-do-alemao-rj','Complexo do Alemão','no'],  // antes só existia a página residencial
   ['mudanca-na-mare-rj','Maré','na'],  // antes só existia a página residencial
-  ['mudanca-em-ingleses-rj','Ingleses','em'],  // antes só existia a página residencial
 ];
 
 const oeste = [

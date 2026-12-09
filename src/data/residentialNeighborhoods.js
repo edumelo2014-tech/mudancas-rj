@@ -1,26 +1,7 @@
 import { neighborhoods, neighborhoodZones } from './neighborhoods.js';
 
-const extraNeighborhoods = [
-  ['mudanca-na-mangueira-rj', 'Mangueira', 'na', 'centro'],
-  ['mudanca-em-paqueta-rj', 'Paquetá', 'em', 'centro'],
-  ['mudanca-em-manguinhos-rj', 'Manguinhos', 'em', 'norte'],
-  ['mudanca-no-vidigal-rj', 'Vidigal', 'no', 'sul'],
-  ['mudanca-na-rocinha-rj', 'Rocinha', 'na', 'sul'],
-  ['mudanca-no-jacarezinho-rj', 'Jacarezinho', 'no', 'norte'],
-  ['mudanca-no-complexo-do-alemao-rj', 'Complexo do Alemão', 'no', 'norte'],
-  ['mudanca-na-mare-rj', 'Maré', 'na', 'norte'],
-  ['mudanca-na-vila-kennedy-rj', 'Vila Kennedy', 'na', 'oeste'],
-  ['mudanca-no-jabour-rj', 'Jabour', 'no', 'oeste'],
-  ['mudanca-na-cidade-de-deus-rj', 'Cidade de Deus', 'na', 'oeste'],
-  ['mudanca-em-ingleses-rj', 'Ingleses', 'em', 'norte'],
-].map(([slug, name, prep, zoneKey]) => ({
-  slug,
-  name,
-  prep,
-  zone: neighborhoodZones[zoneKey],
-}));
-
-const officialNeighborhoods = [...neighborhoods, ...extraNeighborhoods];
+// Os bairros que antes só tinham página residencial agora estão em neighborhoods.js (decisão de 09/12/2026).
+const officialNeighborhoods = neighborhoods;
 
 const titleEndings = [
   'Orçamento e Atendimento',

@@ -1,0 +1,43 @@
+// Conteúdo próprio das páginas "Frete [prep] Bairro RJ" (auditoria 8.3, todas as páginas de frete).
+// Cada bairro tem: resumo, itens, polos (onde se compra perto), acesso (veículo e parada),
+// ruas (ruas e relevo), dica (orientação prática; pode vir de dicas.js), trajetos [[destino, via]], vizinhos [nomes] e faq [[pergunta, resposta]].
+import norte1 from './norte1.js';
+import norte1b from './norte1b.js';
+import norte2 from './norte2.js';
+import norte2b from './norte2b.js';
+import norte2c from './norte2c.js';
+import norte3b from './norte3b.js';
+import norte4 from './norte4.js';
+import norte5 from './norte5.js';
+import oeste3 from './oeste3.js';
+import sul2 from './sul2.js';
+import centro2 from './centro2.js';
+import reforco from './reforco.js';
+import norte3 from './norte3.js';
+import oeste1 from './oeste1.js';
+import oeste2 from './oeste2.js';
+import sul from './sul.js';
+import centro from './centro.js';
+import dicas from './dicas.js';
+import { freteNeighborhoods } from '../freteNeighborhoods.js';
+import { isRedirected } from '../consolidation.js';
+
+export const freteContent = Object.assign({}, norte1, norte1b, norte2, norte2b, norte2c, norte3, norte3b, norte4, norte5, oeste1, oeste2, oeste3, sul, sul2, centro, centro2, reforco);
+
+const activeFreteByName = Object.fromEntries(
+  freteNeighborhoods.filter((item) => !isRedirected(item.slug)).map((item) => [item.name, item]),
+);
+
+/** Conteúdo de frete de um bairro no formato usado por LocalProfile e FreteNeighborhoodLayout. */
+export const getFreteContent = (name) => {
+  const data = freteContent[name];
+  if (!data) return undefined;
+  return {
+    frete: { resumo: data.resumo, itens: data.itens, polos: data.polos, acesso: data.acesso, faq: data.faq, dica: data.dica ?? dicas[name] },
+    relevo: data.ruas,
+    trajetos: data.trajetos,
+    vizinhos: data.vizinhos
+      .filter((vizinho) => activeFreteByName[vizinho])
+      .map((vizinho) => ({ name: vizinho, frete: `/${activeFreteByName[vizinho].slug}/` })),
+  };
+};

@@ -38,8 +38,10 @@ for (const page of pages) {
   }
   rows.push({ ...page, exclusivo: unique / page.sh.size, semelhanca: maxSim, maxWith });
 }
+// Uso: node scripts/similaridade.mjs --frete  (todas as páginas de frete)
 const filtro = process.argv.slice(2);
-const show = rows.filter((r) => (filtro.length ? filtro.includes(r.name) : r.local));
+const show = filtro[0] === '--frete' ? rows.filter((r) => r.model === 'frete')
+  : rows.filter((r) => (filtro.length ? filtro.includes(r.name) : r.local));
 const pct = (v) => `${Math.round(v * 100)}%`.padStart(4);
 for (const r of show.sort((a, b) => a.exclusivo - b.exclusivo)) console.log(`${r.model.padEnd(11)} ${r.name.padEnd(24)} ${String(r.words).padStart(5)} palavras  exclusivo ${pct(r.exclusivo)}  semelhança ${pct(r.semelhanca)} (${r.maxWith})`);
 const ok = show.filter((r) => r.exclusivo >= 0.4 && r.semelhanca < 0.6).length;

@@ -6,7 +6,6 @@ import CTA from './CTA.astro';
 import SectionWhatsApp from './SectionWhatsApp.astro';
 import { responsiveImage } from '../data/images.js';
 import LocalProfile from './LocalProfile.astro';
-import GuiaGeral from './GuiaGeral.astro';
 import { getLocalContent } from '../data/localContent/index.js';
 
 const { neighborhood } = Astro.props;
@@ -81,7 +80,7 @@ const baseFaq = [
   ['É necessário reservar o elevador do condomínio?', 'Isso depende das regras de cada edifício. Consulte a administração da origem e do destino antes de confirmar a data e informe os procedimentos durante o orçamento.'],
   ['É possível solicitar orçamento pelo WhatsApp?', 'Sim. Envie os endereços, a data desejada, fotos, lista dos principais itens e detalhes dos acessos para facilitar a avaliação do serviço.'],
 ];
-const faq = local ? [...local.faq, baseFaq[0]] : baseFaq;
+const faq = local ? [...local.faq, ...baseFaq] : baseFaq;
 const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))};
 
 const operationalIntro = pick([
@@ -116,29 +115,6 @@ const apartmentCopy = local ? local.condominio : pick([
 
     {local && <LocalProfile {local} {name} {location} />}
 
-    {local && <>
-    <GuiaGeral items={[
-      {title:`Como Funciona uma Mudança ${location}?`, text:'Você manda pelo WhatsApp os dois endereços, a data e fotos dos móveis e dos acessos. Com isso definimos equipe, veículo e etapas, e confirmamos tudo com você antes do dia.', links:[{href:'/como-organizar-uma-mudanca/',label:'Guia para organizar a mudança'}]},
-      {title:'Serviço de Mudança Conforme o Imóvel e o Volume', text:'Fazemos mudanças de casas, apartamentos e empresas, e também transportes menores, de poucos móveis.', links:[{href:'/mudanca-residencial-rj/',label:'Mudança residencial'},{href:'/mudanca-comercial-rj/',label:'mudança comercial'},{href:'/fretes-rj/',label:'fretes'}]},
-    ]} />
-    <section class="section local-context"><div class="container"><div class="context-grid"><div class="map-card"><img src="/images/descarregamento.avif" title={`Serviço de mudança ${location} RJ`} loading="lazy" alt={`Equipe descarregando móveis durante serviço ${location}`} {...responsiveImage('/images/descarregamento.avif','(max-width: 980px) calc(100vw - 2rem), 460px')} /><div><strong>{name}</strong><p>{zone.name} do Rio de Janeiro</p></div></div><div class="context-copy"><h2>Planejamento de Acesso {location}</h2><p>{accessCopy}</p></div></div></div></section>
-    <GuiaGeral tone="mist" items={[
-      {title:'O Que Considerar Antes da Mudança?', text:'O volume de itens, os dois endereços, escada ou elevador, a distância até o caminhão e o que precisa ser desmontado ou embalado.'},
-      {title:'Detalhes para Organizar o Transporte de Mudança', text:'Fotografe também o caminho do móvel até a rua e avise se o volume, o endereço ou a data mudarem antes do dia.'},
-    ]} />
-    <section class="section quote-cta"><div class="container quote-box"><div><span>Orçamento mais claro</span><h2>Envie Fotos e Informações dos Dois Endereços</h2><p>Mostre os itens principais, as entradas, escadas, elevadores e o caminho entre o imóvel e o ponto de parada.</p></div><a class="btn" href={whatsappHref} rel="nofollow">Pedir orçamento</a></div></section>
-    <GuiaGeral items={[
-      {title:`O Que Influencia no Valor da Mudança ${location}?`, text:'Quantidade de itens, distância, acessos, data e serviços extras como embalagem e montagem.', links:[{href:'/o-que-influencia-o-valor-de-uma-mudanca/',label:'Entenda o valor de uma mudança'}]},
-      {title:`Mudança de Apartamento ${location} com Planejamento`, text:apartmentCopy},
-      {title:'Como Proteger Móveis e Objetos Durante a Mudança', text:'Quinas e tampos cobertos, peças frágeis embaladas uma a uma e caixas identificadas por cômodo.', links:[{href:'/como-embalar-moveis-para-mudanca/',label:'Como embalar móveis'},{href:'/embalagem-de-moveis-rj/',label:'serviço de embalagem'}]},
-      {title:'Como se Preparar para o Dia da Mudança', text:'Deixe documentos, remédios e chaves com você e libere corredores e entradas antes de a equipe chegar.'},
-      {title:`Como Solicitar Orçamento de Mudança ${location}`, text:'Mande pelo WhatsApp os endereços, a data, a lista dos principais itens e fotos dos acessos.', links:[{href:'/contato/',label:'Outras formas de contato'}]},
-      {title:`Mudanças ${location} e em Bairros da Mesma Região`, text:'Os bairros vizinhos aparecem logo acima, junto dos trajetos mais comuns.', links:[{href:resolvePath(`/${zone.slug}/`),label:`Mudanças na ${zone.name}`},{href:resolvePath(`/${neighborSlug}/`),label:`mudança ${neighborLocation}`}]},
-    ]} />
-    <section class="section faq-section"><div class="container"><div class="section-heading center"><h2>Perguntas Frequentes sobre Mudança {location} RJ</h2></div><div class="faq-grid">{faq.map(([question,answer],index)=><details open={index===0}><summary>{question}</summary><p>{answer}</p></details>)}</div></div></section>
-    </>}
-
-    {!local && <>
     <section class="section how"><div class="container split"><div data-reveal><span class="eyebrow">Do pedido à confirmação</span><h2>Como Funciona uma Mudança {location}?</h2><p>{operationalIntro}</p><p>A quantidade e as dimensões dos móveis indicam se será preciso desmontar peças, reforçar a embalagem ou separar itens frágeis. Fotos permitem observar detalhes que uma lista simples pode não mostrar.</p><p>Com as informações registradas antes da execução, o orçamento fica mais claro e os recursos podem ser organizados conforme a necessidade real do serviço.</p></div><ol class="steps" data-reveal><li><b>01</b><div><h3>Envie os Dados da Mudança</h3><p>Endereços, data, itens, fotos e acessos.</p></div></li><li><b>02</b><div><h3>Avalie Transporte e Cuidados</h3><p>Volume, trajeto e serviços formam o escopo.</p></div></li><li><b>03</b><div><h3>Confirme Data e Serviços</h3><p>As etapas ficam alinhadas antes da execução.</p></div></li></ol></div></section>
 
     <section class="section services"><div class="container"><div class="section-heading" data-reveal><span class="eyebrow">Possibilidades de atendimento</span><h2>Serviço de Mudança Conforme o Imóvel e o Volume</h2><p class="lead">As modalidades abaixo ajudam a identificar necessidades dentro da operação local. A avaliação completa depende dos itens, acessos e destino informados.</p></div><div class="service-grid"><article data-reveal><span>01</span><h3>Casas</h3><p>Portões, circulação interna, desníveis e aproximação do veículo entram no planejamento.</p></article><article data-reveal><span>02</span><h3>Apartamentos</h3><p>Elevador de serviço, escadas, corredores e regras do condomínio precisam ser confirmados.</p></article><article data-reveal><span>03</span><h3>Empresas</h3><p>Móveis, caixas e equipamentos podem ser organizados por setor e prioridade no destino.</p></article><article data-reveal><span>04</span><h3>Volumes Menores</h3><p>Mesmo poucos itens exigem medidas, fotos e informações dos acessos de coleta e entrega.</p></article></div></div></section>
@@ -168,7 +144,6 @@ const apartmentCopy = local ? local.condominio : pick([
     <section class="section coverage"><div class="container split"><div data-reveal><span class="eyebrow">Navegação local</span><h2>Mudanças {location} e em Bairros da Mesma Região</h2><p>Esta página é dedicada ao atendimento {location}. Para entender a cobertura regional e encontrar outros bairros, consulte <a href={resolvePath(`/${zone.slug}/`)}>mudanças na {zone.name}</a>.</p><p>Você também pode conhecer a página de <a href={resolvePath(`/${neighborSlug}/`)}>mudança {neighborLocation}</a> ou acessar a <a href="/">empresa de mudanças no RJ</a> para uma visão geral do atendimento.</p></div><div class="coverage-card" data-reveal><span>{name}</span><p>{zone.name} · Rio de Janeiro · RJ</p></div></div></section>
 
     <section class="section faq-section"><div class="container"><div class="section-heading center" data-reveal><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas Frequentes sobre Mudança {location} RJ</h2></div><div class="faq-grid">{faq.map(([question,answer],index)=><details open={index===0} data-reveal><summary>{question}</summary><p>{answer}</p></details>)}</div></div></section>
-    </>}
   </article>
 
   <CTA title={`Solicite sua Mudança ${location} RJ`} text="Envie origem, destino, data, quantidade aproximada de itens e condições de acesso para solicitar uma avaliação." href={whatsappHref} label="Solicitar Orçamento pelo WhatsApp" centered />

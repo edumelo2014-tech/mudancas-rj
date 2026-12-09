@@ -4,7 +4,7 @@
 // o bairro é a estação de origem e cada destino comum é uma parada, com a via usada.
 const { local, name, location, variant = 'mudanca' } = Astro.props;
 const isFrete = variant === 'frete';
-const heading = isFrete ? `Como é o frete ${location}` : `Como é fazer mudança ${location}`;
+const heading = isFrete ? `Como é o frete ${location} RJ` : `Como é fazer mudança ${location} RJ`;
 const facts = isFrete
   ? [['Fretes mais pedidos', local.frete.itens], ['Onde se compra perto', local.frete.polos], ['Veículo e parada', local.frete.acesso]]
   : [['Imóveis do bairro', local.imoveis], ['Ruas e relevo', local.relevo], ['Fique atento', local.atencao]];

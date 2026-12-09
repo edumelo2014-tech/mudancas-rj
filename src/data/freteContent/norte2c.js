@@ -1,0 +1,73 @@
+// Frete por bairro — Zona Norte (parte 2c).
+export default {
+  'Penha Circular': {
+    resumo: 'A Penha Circular fica entre a Penha, Brás de Pina e a Avenida Brasil, com estação de trem e muito comércio de bairro. O frete daqui costuma juntar duas coisas: retirar compra na Penha ou no Carioca Shopping e levar móveis de uma casa para outra na mesma vizinhança, sem precisar de caminhão grande.',
+    itens: 'Cômoda, rack de sala, cama de solteiro, bicicleta, máquina de lavar, freezer e as caixas de quem sai de um quarto alugado.',
+    polos: 'As lojas do Largo da Penha e da Avenida Lobo Júnior ficam ao lado; o Carioca Shopping, em Vicente de Carvalho, é a opção para eletrodomésticos e colchões.',
+    acesso: 'Perto da estação e da Lobo Júnior a rua enche cedo, então o utilitário encosta nas ruas de trás. No miolo residencial, mais calmo, a parada costuma ser rente ao portão.',
+    ruas: 'Terreno plano, cortado pela linha férrea; casas de vila, sobrados com terraço e alguns prédios de três pavimentos sem elevador.',
+    dica: 'Se o frete sai de um quarto alugado, combine com o proprietário o horário em que o portão estará aberto e deixe as caixas fechadas perto da saída. Assim a carga leva poucos minutos.',
+    trajetos: [['Penha', 'pela Avenida Lobo Júnior'], ['Brás de Pina', 'pelas ruas internas'], ['Ilha do Governador', 'pela Linha Vermelha']],
+    vizinhos: ['Penha', 'Brás de Pina', 'Cordovil', 'Olaria'],
+    faq: [
+      ['Fazem frete pequeno, só de um quarto, na Penha Circular?', 'Fazemos. Uma lista com os itens e fotos já basta; para pouca coisa usamos utilitário, que sai mais em conta.'],
+      ['Vocês levam bicicleta junto com os móveis?', 'Levamos. Ela vai presa e protegida no veículo; só avise no pedido para reservarmos espaço.'],
+    ],
+  },
+  'Piedade': {
+    resumo: 'A Piedade fica entre o Encantado e Quintino, com casas antigas, prédios residenciais e o campus da antiga universidade Gama Filho. O frete do bairro é de moradores que compram no Méier ou no Norte Shopping e de quem troca de apartamento sem sair da região.',
+    itens: 'Estante, guarda-roupa de madeira maciça, cama de casal, mesa de jantar, geladeira e móveis herdados de família.',
+    polos: 'O comércio da Rua Dias da Cruz, no Méier, e o Norte Shopping atendem a maioria das compras; Madureira é a alternativa do outro lado.',
+    acesso: 'Ruas residenciais com sobe e desce suave e vagas razoáveis. Nas ruas próximas ao trem, mais estreitas, o veículo para na esquina.',
+    ruas: 'Bairro de casarões antigos, vilas e prédios de três a cinco andares, alguns com elevador pequeno.',
+    dica: 'Móveis antigos de madeira maciça pesam mais do que parecem: informe a peça e, se der, mande foto da parte de trás para vermos se desmonta. Em prédios com elevador pequeno, meça a cabine.',
+    trajetos: [['Méier', 'pela Rua Dias da Cruz'], ['Quintino Bocaiuva', 'pelas ruas internas'], ['Madureira', 'por Cascadura']],
+    vizinhos: ['Encantado', 'Quintino Bocaiuva', 'Abolição', 'Água Santa'],
+    faq: [
+      ['Vocês transportam móvel antigo de família na Piedade?', 'Transportamos com manta, cinta e mais gente quando a peça é pesada. Diga o tipo de madeira e as medidas.'],
+      ['Dá para levar da Piedade para o Méier no mesmo dia da compra?', 'Dá, se houver horário. Mande o pedido cedo com a loja e o endereço.'],
+    ],
+  },
+  'Pilares': {
+    resumo: 'Pilares fica entre a Abolição, Inhaúma e o Engenho da Rainha, com a Avenida João Ribeiro como eixo e o metrô perto. O frete atende casas de família, vilas e alguns condomínios, com compras feitas no Norte Shopping e no Nova America.',
+    itens: 'Geladeira, máquina de lavar, armário de cozinha, sofá, cama box e móveis de sala.',
+    polos: 'O Norte Shopping e o Nova America ficam a poucas estações de metrô; a Avenida João Ribeiro tem lojas de bairro para o dia a dia.',
+    acesso: 'Ruas planas na parte baixa e ladeiras em direção ao morro; o utilitário atende bem e a parada é combinada pela foto da rua.',
+    ruas: 'Mistura de casas térreas, sobrados e vilas, com algumas ruas em encosta que pedem caminhada da equipe.',
+    dica: 'Se a sua rua em Pilares tem subida, mande a foto tirada da parte de baixo. Com ela decidimos se o veículo sobe ou se a carga é feita no trecho plano.',
+    trajetos: [['Abolição', 'pela Avenida João Ribeiro'], ['Inhaúma', 'pela Martin Luther King'], ['Barra da Tijuca', 'pela Linha Amarela']],
+    vizinhos: ['Abolição', 'Inhaúma', 'Engenho da Rainha', 'Tomás Coelho'],
+    faq: [
+      ['Fazem frete de Pilares para a Barra?', 'Fazemos. A Linha Amarela fica perto; informe o condomínio de destino e o horário liberado.'],
+      ['Precisa desmontar o armário de cozinha?', 'Armários em módulos viajam melhor separados. Se quiser, desmontamos na retirada.'],
+    ],
+  },
+  'Pitangueiras': {
+    resumo: 'Pitangueiras é um pequeno bairro da Ilha do Governador, entre o Cocotá, a Praia da Bandeira e a Ribeira, voltado para a baía. O frete aqui é de casas e prédios baixos, com compras no Ilha Plaza e entregas que chegam do continente.',
+    itens: 'Sofá, cama, cômoda, geladeira, móveis de varanda e caixas de mudança dentro da Ilha.',
+    polos: 'O Ilha Plaza Shopping e o comércio da Estrada do Cacuia atendem as compras; Bonsucesso é o polo mais perto no continente.',
+    acesso: 'Ruas estreitas e residenciais, perto da orla; o veículo para onde há espaço e a equipe carrega até a casa.',
+    ruas: 'Bairro plano à beira da baía, com casas antigas, vilas e prédios de poucos andares.',
+    dica: 'Na orla da Ilha venta forte: peças com vidro ou espelho precisam ir bem embaladas. Avise se o seu imóvel tem portão estreito ou escada na entrada.',
+    trajetos: [['Cocotá', 'pela orla'], ['Ribeira', 'pelas ruas internas'], ['Bonsucesso', 'pela Linha Vermelha']],
+    vizinhos: ['Cocotá', 'Ribeira', 'Praia da Bandeira', 'Cacuia'],
+    faq: [
+      ['Fazem frete em Pitangueiras para o continente?', 'Fazemos, saindo pela Linha Vermelha. Informe o destino e o horário que prefere.'],
+      ['Embalam espelho e vidro?', 'Protegemos com manta e plástico bolha. Avise quantas peças são para levarmos material suficiente.'],
+    ],
+  },
+  'Portuguesa': {
+    resumo: 'A Portuguesa fica no centro da Ilha do Governador, perto da Estrada do Galeão e do Ilha Plaza. É um bairro de casas, condomínios e prédios residenciais, e o frete atende compras de shopping e mudanças entre bairros da Ilha.',
+    itens: 'Cama box, guarda-roupa, sofá, geladeira, máquina de lavar e móveis planejados em caixa.',
+    polos: 'O Ilha Plaza Shopping fica ao lado, no Jardim Carioca; a Estrada do Galeão tem lojas de móveis e eletrodomésticos.',
+    acesso: 'A Estrada do Galeão tem trânsito pesado; a parada é nas ruas internas, mais tranquilas, ou na garagem do condomínio.',
+    ruas: 'Bairro plano com partes em morro baixo, casas com quintal e condomínios fechados.',
+    dica: 'Em condomínio fechado, cadastre a equipe e o veículo na portaria com antecedência. Para compras no Ilha Plaza, combine a retirada na área de carga.',
+    trajetos: [['Jardim Carioca', 'pela Estrada do Galeão'], ['Freguesia da Ilha do Governador', 'pelas ruas internas'], ['Bonsucesso', 'pela Linha Vermelha']],
+    vizinhos: ['Jardim Carioca', 'Bancários', 'Moneró', 'Galeão'],
+    faq: [
+      ['Vocês entram em condomínio fechado na Portuguesa?', 'Entramos com cadastro prévio. Passe à portaria os dados que enviarmos.'],
+      ['Entregam compra do Ilha Plaza na Portuguesa no mesmo dia?', 'Quando a agenda permite, sim. Mande o pedido com a loja e o produto.'],
+    ],
+  },
+};
