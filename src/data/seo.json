@@ -1,0 +1,90 @@
+{
+  "/": {
+    "title": "Empresa de Mudanças no RJ | Transporte e Planejamento",
+    "description": "Empresa de mudanças no RJ para casas, apartamentos e empresas. Consulte transporte, embalagem, acessos e planejamento e solicite seu orçamento."
+  },
+  "/areas-atendidas/": {
+    "title": "Áreas Atendidas no RJ | Capital, Niterói e Baixada",
+    "description": "Consulte as áreas atendidas pela Mudanças RJ, da capital a Niterói e Baixada Fluminense. Envie origem, destino e acessos para avaliar o trajeto."
+  },
+  "/aviso-legal/": {
+    "title": "Aviso Legal | Conteúdo e Orçamentos da Mudanças RJ",
+    "description": "Leia o aviso legal da Mudanças RJ e entenda o alcance das informações do site, a avaliação dos serviços e as condições para solicitar orçamentos."
+  },
+  "/blog/": {
+    "title": "Blog de Mudanças | Planejamento, Embalagem e Custos",
+    "description": "Explore o blog de mudanças com guias de planejamento, embalagem de móveis e custos. Prepare caixas, acessos e documentos antes do dia da mudança."
+  },
+  "/como-embalar-moveis-para-mudanca/": {
+    "title": "Como Embalar Móveis para Mudança | Guia de Proteção",
+    "description": "Saiba como embalar móveis para mudança, escolher materiais e proteger vidros, sofás e eletrodomésticos. Veja cuidados para preparar o transporte."
+  },
+  "/como-organizar-uma-mudanca/": {
+    "title": "Como Organizar uma Mudança | Checklist e Preparação",
+    "description": "Veja como organizar uma mudança por etapas: prazos, caixas, documentos e acessos. Use o checklist para preparar a retirada e a chegada ao imóvel."
+  },
+  "/contato/": {
+    "title": "Contato e Orçamento de Mudança no RJ | Fale Conosco",
+    "description": "Entre em contato e solicite orçamento de mudança no RJ. Informe origem, destino, data, volume e acessos para avaliar o transporte dos seus itens."
+  },
+  "/o-que-influencia-o-valor-de-uma-mudanca/": {
+    "title": "O Que Influencia o Valor de uma Mudança? | Mudanças RJ",
+    "description": "Entenda o que influencia o valor de uma mudança: volume, distância, acessos e serviços adicionais. Veja quais dados reunir para pedir orçamento."
+  },
+  "/politica-de-privacidade/": {
+    "title": "Política de Privacidade | Dados Pessoais e Contato",
+    "description": "Consulte a política de privacidade da Mudanças RJ e saiba como os dados enviados no contato são utilizados, tratados e protegidos durante o uso."
+  },
+  "/termos-de-uso/": {
+    "title": "Termos de Uso | Navegação e Serviços da Mudanças RJ",
+    "description": "Leia os termos de uso da Mudanças RJ para entender as condições de navegação, as informações sobre serviços e as responsabilidades ao usar o site"
+  },
+  "/embalagem-de-moveis-rj/": {
+    "title": "Embalagem de Móveis no RJ | Proteção para Transporte",
+    "description": "Embalagem de móveis no RJ com materiais compatíveis para sofás, colchões, eletrodomésticos, vidros e superfícies delicadas. Solicite avaliação."
+  },
+  "/mudanca-comercial-rj/": {
+    "title": "Mudança Comercial no RJ | Organização para Empresas",
+    "description": "Mudança comercial no RJ para escritórios, lojas e empresas, com inventário por setor, horários e transporte organizado. Solicite uma avaliação."
+  },
+  "/mudanca-de-equipamentos-medicos-rj/": {
+    "title": "Mudança de Equipamentos Médicos no RJ | Planejamento",
+    "description": "Mudança de equipamentos médicos no RJ com levantamento de acesso, dimensões e preparação controlada. Consulte planejamento especializado prévio."
+  },
+  "/mudanca-de-obras-de-arte-rj/": {
+    "title": "Transporte de Obras de Arte RJ | Proteção Individual",
+    "description": "Transporte de obras de arte no RJ com embalagem individual, proteção de superfícies e movimentação cuidadosa. Solicite uma avaliação detalhada."
+  },
+  "/mudanca-exclusiva-rj/": {
+    "title": "Mudança Exclusiva no RJ | Carga e Operação Dedicadas",
+    "description": "Mudança exclusiva no RJ com planejamento dedicado de carga, rota, horários e serviços. Informe sua necessidade e peça avaliação com clareza."
+  },
+  "/mudanca-para-idosos-rj/": {
+    "title": "Mudança Assistida para Idosos RJ | Apoio e Organização",
+    "description": "Mudança assistida para idosos no RJ com planejamento gradual, apoio familiar e prioridade aos itens essenciais. Solicite avaliação do serviço."
+  },
+  "/mudancas-com-icamento-rj/": {
+    "title": "Mudanças com Içamento RJ | Avaliação de Móveis e Acesso",
+    "description": "Mudanças com içamento no RJ para móveis volumosos. Avalie dimensões, acesso e ponto de entrada no imóvel e solicite análise prévia da operação."
+  },
+  "/transporte-de-acervos-rj/": {
+    "title": "Transporte de Acervos RJ | Inventário e Organização",
+    "description": "Transporte de acervos no RJ com inventário, identificação, proteção individual e conferência de coleções. Solicite avaliação para o serviço."
+  },
+  "/transporte-de-cofres-rj/": {
+    "title": "Transporte de Cofres no RJ | Avaliação de Peso e Acesso",
+    "description": "Transporte de cofres no RJ com avaliação de peso, dimensões, piso, portas, escadas e rota de movimentação. Solicite análise antes do serviço."
+  },
+  "/transporte-de-instrumentos-musicais-rj/": {
+    "title": "Transporte de Instrumentos Musicais no RJ | Proteção",
+    "description": "Transporte de instrumentos musicais no RJ com cases, proteção e análise de acesso para teclados, cordas, sopros e baterias. Solicite avaliação."
+  },
+  "/transporte-de-moveis-de-alto-padrao-rj/": {
+    "title": "Transporte de Móveis de Alto Padrão RJ | Planejamento",
+    "description": "Transporte de móveis de alto padrão no RJ com proteção individual para madeira, vidro, pedra e superfícies sensíveis. Peça avaliação detalhada."
+  },
+  "/sobre/": {
+    "title": "Sobre a Empresa | Organização e Cuidado em Mudanças",
+    "description": "Saiba sobre a empresa de mudanças, com organização, planejamento, cuidado, atendimento claro e responsabilidade em todas as etapas do serviço."
+  }
+}

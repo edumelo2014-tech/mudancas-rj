@@ -1,0 +1,79 @@
+---
+import ArticleLayout from '../components/ArticleLayout.astro';
+import InlineArticleCTA from '../components/InlineArticleCTA.astro';
+const toc=[
+  {id:'por-onde-comecar',label:'Por onde começar'}, {id:'antecedencia',label:'Quando iniciar'}, {id:'inventario',label:'Como fazer o inventário'}, {id:'caixas',label:'Como organizar as caixas'}, {id:'moveis',label:'Como preparar os móveis'}, {id:'eletrodomesticos',label:'Como preparar eletrodomésticos'}, {id:'acessos',label:'O que verificar no imóvel'}, {id:'itens-pessoais',label:'O que levar com você'}, {id:'dia-da-mudanca',label:'Como organizar o dia'}, {id:'erros',label:'Erros que causam atrasos'}, {id:'checklist-final',label:'Checklist final'}, {id:'perguntas-frequentes',label:'Perguntas frequentes'}
+];
+const faq=[
+  ['Quanto tempo antes devo começar a organizar a mudança?','Comece assim que a data estiver razoavelmente definida. Priorize regras dos imóveis, levantamento do volume e contratação do transporte. Depois organize embalagem, documentos, eletrodomésticos e itens de uso imediato.'],
+  ['Como calcular quantas caixas serão necessárias?','Não existe uma quantidade universal. Faça o inventário por cômodo e separe objetos por tamanho e fragilidade. Caixas menores funcionam melhor para itens pesados; caixas maiores devem receber objetos leves.'],
+  ['O que não deve seguir no caminhão?','Documentos, dinheiro, joias, medicamentos, chaves, celulares, carregadores e itens de valor pessoal devem permanecer com o cliente. Produtos perigosos ou inflamáveis precisam ser tratados conforme as orientações aplicáveis.'],
+  ['Preciso desmontar todos os móveis?','Não. A necessidade depende das dimensões, da estabilidade da peça e dos acessos. Meça portas, corredores e elevadores e informe com antecedência os móveis que podem exigir desmontagem.'],
+  ['Como organizar uma mudança em condomínio?','Consulte horários, entrada permitida, reserva do elevador e local de carga. Faça essa verificação nos dois endereços e compartilhe as condições relevantes antes de confirmar o atendimento.'],
+  ['O que deixar separado para a primeira noite?','Prepare uma mala com roupas, higiene, roupa de cama, documentos, medicamentos, carregadores, água e itens básicos. Assim, você não precisa abrir várias caixas logo após chegar.']
+];
+const related=[
+  {href:'/como-embalar-moveis-para-mudanca/',title:'Como Embalar Móveis para Mudança com Segurança',category:'Embalagem',description:'Materiais e cuidados para proteger móveis e objetos.',img:'/images/atendimento-embalagem.avif',alt:'Materiais para embalagem de móveis'},
+  {href:'/o-que-influencia-o-valor-de-uma-mudanca/',title:'O Que Influencia o Valor de uma Mudança?',category:'Custos',description:'Fatores que ajudam a formar o orçamento do serviço.',img:'/images/caminhao-estrada.avif',alt:'Caminhão em trajeto de mudança'}
+];
+---
+<ArticleLayout title="Como Organizar uma Mudança: Checklist Completo" description="Planeje a mudança por etapas, organize caixas e acessos e reduza esquecimentos, atrasos e decisões de última hora." date="2026-09-10" readingTime="12 minutos" slug="como-organizar-uma-mudanca" category="Planejamento" image="/images/equipe-embalando.avif" imageAlt="Profissionais organizando caixas e protegendo móveis para uma mudança" overviewTitle="Organize a mudança em uma sequência simples" overview="Comece definindo data, origem, destino e volume. Em seguida, confira as regras dos imóveis, faça um inventário, separe o que não será transportado e identifique as caixas por cômodo. Meça móveis e acessos antes de decidir sobre desmontagem. Nos últimos dias, prepare eletrodomésticos, documentos e uma mala de itens essenciais. Essa ordem reduz improvisos e fornece informações melhores para o orçamento e o planejamento do transporte." overviewTone="blue" {toc} {related} {faq}>
+  <p class="lead">Organizar uma mudança fica mais simples quando as decisões seguem uma ordem. O objetivo deste checklist é mostrar o que precisa ser resolvido primeiro, o que pode ser preparado aos poucos e o que deve ficar para os últimos dias.</p>
+
+  <h2 id="por-onde-comecar">Por Onde Começar a Organizar uma Mudança?</h2>
+  <p>Comece pelas informações que afetam todo o restante: data provável, endereço de origem, endereço de destino e volume aproximado. Sem esses dados, fica difícil avaliar transporte, acessos, materiais e serviços complementares.</p>
+  <p>Faça uma visita mental por cada cômodo e anote móveis, eletrodomésticos, caixas previstas e itens fora do padrão, como espelhos, vidros, plantas ou peças muito pesadas. Registre também o que será vendido, doado ou descartado. O orçamento deve considerar somente o que realmente seguirá para o novo endereço.</p>
+  <aside class="tip-box"><strong>Dica prática</strong>Grave um vídeo curto de cada ambiente e complemente com fotos dos móveis maiores. As imagens ajudam a conferir o inventário, mas informe também dimensões e condições de acesso.</aside>
+
+  <h2 id="antecedencia">Quanto Tempo Antes da Mudança Começar o Planejamento?</h2>
+  <p>O planejamento deve começar assim que a data estiver razoavelmente definida. As primeiras providências são confirmar regras de condomínios, verificar a disponibilidade do serviço e levantar o volume. Essas decisões podem limitar horários e influenciar a data final.</p>
+  <p>Nas semanas anteriores, avance por cômodos. Embale primeiro objetos pouco usados, livros, decoração e roupas fora de estação. Deixe utensílios diários, documentos e itens de higiene para o final. Evite concentrar toda a embalagem na véspera, pois a pressa aumenta a chance de misturar objetos e esquecer preparações importantes.</p>
+
+  <h2 id="inventario">Como Fazer um Inventário do Que Será Transportado?</h2>
+  <p>Crie uma lista por ambiente e use descrições que permitam reconhecer cada item. Em vez de registrar apenas “quarto”, anote cama, colchão, guarda-roupa, cômoda, televisão e quantidade estimada de caixas. Isso mostra o volume com mais clareza.</p>
+  <p>Marque móveis que podem precisar de desmontagem, objetos frágeis e itens com formato incomum. Fotografe avarias já existentes e mantenha documentos de equipamentos importantes. Para mudanças residenciais, a página de <a href="/mudanca-residencial-rj/">mudança residencial</a> explica como o tipo de imóvel entra no planejamento.</p>
+  <table><thead><tr><th>Grupo</th><th>O que registrar</th><th>Por que importa</th></tr></thead><tbody><tr><td>Móveis</td><td>Tipo, quantidade e medidas</td><td>Ajuda a avaliar passagem e volume</td></tr><tr><td>Caixas</td><td>Estimativa por cômodo</td><td>Facilita a organização da carga</td></tr><tr><td>Frágeis</td><td>Material e dimensões</td><td>Orienta a proteção necessária</td></tr><tr><td>Eletrodomésticos</td><td>Modelo e tamanho aproximado</td><td>Indica cuidados de preparação</td></tr></tbody></table>
+
+  <h2 id="caixas">Como Organizar as Caixas por Cômodo?</h2>
+  <p>Embale juntos os objetos que serão usados no mesmo ambiente. Identifique a caixa na parte superior e em pelo menos uma lateral, porque uma marcação única pode ficar escondida durante o empilhamento. Use um nome curto para o cômodo e uma descrição do conteúdo.</p>
+  <h3>Como identificar cada caixa</h3><p>Adote um padrão, como “cozinha 01 — panelas” ou “quarto 02 — roupas”. Numere os volumes e mantenha uma lista simples no celular. Marque “frágil” em lados diferentes e indique quando a caixa deve permanecer na posição vertical.</p>
+  <h3>Como distribuir o peso</h3><p>Livros, louças e objetos densos ficam melhores em caixas menores. Roupas de cama, almofadas e peças leves podem ocupar caixas maiores. Uma caixa grande e pesada é difícil de movimentar e tem maior chance de romper.</p>
+  <h3>O que não misturar</h3><p>Não coloque líquidos sem vedação junto de livros, roupas ou eletrônicos. Separe produtos de limpeza e confirme quais materiais podem ser transportados. Documentos, medicamentos e valores devem seguir com o cliente.</p>
+
+  <InlineArticleCTA title="Já conhece o volume aproximado?" text="Envie origem, destino, fotos e a relação dos principais itens para organizar o atendimento." href="/mudanca-residencial-rj/" label="Conhecer mudança residencial" />
+
+  <h2 id="moveis">Como Preparar os Móveis para o Transporte?</h2>
+  <p>Meça o móvel e compare com portas, corredores, escadas e elevadores. Considere quinas, curvas e a área necessária para girar a peça. Um item pode caber na abertura e ainda assim não conseguir fazer a curva seguinte.</p>
+  <p>Retire objetos soltos de gavetas e prateleiras. Prateleiras removíveis, portas de vidro e peças que possam se deslocar precisam de avaliação separada. Não aplique fita adesiva diretamente sobre madeira, tecido ou acabamento. Veja cuidados específicos no guia sobre <a href="/como-embalar-moveis-para-mudanca/">como embalar móveis</a>.</p>
+  <h3>Móveis que podem precisar de desmontagem</h3><p>Guarda-roupas, camas, mesas e estantes grandes costumam exigir conferência. A decisão depende da passagem, da estabilidade e do método de transporte. Quando houver necessidade, inclua o serviço de <a href="/montagem-e-desmontagem-de-moveis-rj/">montagem e desmontagem</a> no pedido inicial.</p>
+  <h3>Como organizar ferragens</h3><p>Parafusos, suportes e pequenas peças devem ser agrupados por móvel, identificados e mantidos em embalagem resistente. Fotografar a montagem antes de desmontar pode ajudar a reconhecer posições e componentes.</p>
+
+  <h2 id="eletrodomesticos">Como Preparar Geladeira e Eletrodomésticos?</h2>
+  <p>Siga as orientações do fabricante de cada aparelho. Esvazie, limpe e seque equipamentos que armazenam alimentos ou água. A geladeira normalmente exige preparação antecipada para descongelamento e secagem, mas o prazo e a forma de transporte variam conforme o modelo.</p>
+  <p>Prenda cabos sem apertá-los, retire peças soltas e identifique acessórios. Televisores devem permanecer na posição recomendada e receber proteção de tela e cantos. Quando a caixa original estiver íntegra e com os suportes internos, ela pode facilitar a proteção.</p>
+
+  <h2 id="acessos">O Que Verificar no Imóvel Antes da Mudança?</h2>
+  <p>Confira os acessos nos dois endereços. Pergunte sobre horário permitido, entrada de serviço, reserva de elevador e local destinado à carga. Não presuma que as regras da origem serão iguais às do destino.</p>
+  <ul><li>Meça portas, corredores e o interior do elevador;</li><li>conte os lances de escada e informe mudanças de direção;</li><li>verifique a distância entre a entrada e a vaga possível;</li><li>observe portões, rampas, pisos e áreas comuns;</li><li>confirme autorizações e horários com antecedência.</li></ul>
+  <p>Sem vaga próxima, a equipe pode precisar percorrer uma distância maior com os itens. Esse detalhe interfere em tempo e recursos e deve ser informado no orçamento. Consulte também as <a href="/areas-atendidas/">regiões de atendimento</a> antes de confirmar o trajeto.</p>
+
+  <h2 id="itens-pessoais">O Que Separar para Levar com Você?</h2>
+  <p>Leve pessoalmente documentos, dinheiro, joias, medicamentos, chaves, dispositivos eletrônicos pequenos e objetos de valor afetivo elevado. Mantenha também contratos, contatos importantes e comprovantes acessíveis.</p>
+  <div class="checklist-box"><h3>Mala para as primeiras horas</h3><ul><li>roupas e itens de higiene;</li><li>medicamentos de uso contínuo;</li><li>carregadores e extensão;</li><li>água, lanches e utensílios básicos;</li><li>roupa de cama e toalhas;</li><li>itens necessários para crianças ou animais.</li></ul></div>
+
+  <InlineArticleCTA title="Precisa confirmar o serviço adequado?" text="Informe data, endereços, volume e condições de acesso para solicitar orientação pelo WhatsApp." href="https://wa.me/5521976810442?text=Vim%20do%20Site%20Mudan%C3%A7as%20RJ%20e%20Quero%20or%C3%A7amento%20de%20Mudan%C3%A7a" label="Solicitar orçamento" whatsapp />
+
+  <h2 id="dia-da-mudanca">Como Organizar o Dia da Mudança?</h2>
+  <p>Deixe corredores livres, caixas fechadas e itens pessoais separados antes do horário combinado. Confirme quem acompanhará a retirada e quem receberá a carga no destino. Essa pessoa precisa conhecer o inventário e saber quais itens exigem atenção.</p>
+  <p>Organize a descarga por prioridade. Caixas de uso imediato devem ficar identificadas e acessíveis. Indique o cômodo de destino de cada volume para reduzir movimentações posteriores. Antes de encerrar, confira os ambientes, áreas comuns e o interior do veículo.</p>
+
+  <h2 id="erros">Quais Erros Podem Atrasar uma Mudança?</h2>
+  <p>Os atrasos mais comuns começam antes do transporte: volume incompleto, caixas abertas, móveis que não passam pelos acessos, elevador não reservado e ausência de vaga. Outro erro é solicitar embalagem ou desmontagem somente no momento da execução.</p>
+  <p>Também evite caixas sem identificação, mistura de itens frágeis com objetos pesados e cabos soltos. Informações omitidas podem alterar a sequência planejada. Se ainda estiver comparando modalidades, consulte os <a href="/servicos/">serviços disponíveis</a> antes de enviar o pedido.</p>
+
+  <h2 id="checklist-final">Checklist Final Antes do Caminhão Chegar</h2>
+  <div class="checklist-box"><h3>Conferência do dia anterior</h3><ul><li>confirme horário, origem e destino;</li><li>revise as regras dos imóveis;</li><li>deixe caixas fechadas e identificadas;</li><li>prepare eletrodomésticos conforme o fabricante;</li><li>separe documentos e itens pessoais;</li><li>libere portas, corredores e elevadores;</li><li>confira móveis que serão desmontados;</li><li>mantenha contatos e chaves acessíveis.</li></ul></div>
+  <p>Use a lista como conferência, adaptando-a ao seu imóvel. Uma mudança pequena pode exigir menos etapas, enquanto uma operação com muitos móveis, escadas ou itens frágeis precisa de preparação adicional.</p>
+
+  <section class="faq-article" id="perguntas-frequentes"><h2>Perguntas Frequentes sobre Organização de Mudança</h2>{faq.map(([q,a],i)=><details open={i===0}><summary>{q}</summary><p>{a}</p></details>)}</section>
+</ArticleLayout>

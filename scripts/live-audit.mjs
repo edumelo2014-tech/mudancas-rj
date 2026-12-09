@@ -1,0 +1,6 @@
+import fs from 'node:fs';
+const rows=JSON.parse(fs.readFileSync('reports/after.json'));
+const urls=[...rows.map(r=>'https://mudancasnorj.com.br'+r.url),'https://mudancasnorj.com.br/robots.txt','https://mudancasnorj.com.br/sitemap-index.xml','https://mudancasnorj.com.br/sitemap-0.xml','https://mudancasnorj.com.br/pagina-inexistente-auditoria/','http://mudancasnorj.com.br/','https://www.mudancasnorj.com.br/','https://mudancas-rj.vercel.app/','https://mudancasnorj.com.br/index.html','https://mudancasnorj.com.br/servicos/index.html','https://mudancasnorj.com.br/servicos','https://mudancasnorj.com.br/?utm_source=audit'];
+const results=[];
+for(const url of urls){try{const r=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(20000)});const text=await r.text();results.push({url,status:r.status,location:r.headers.get('location'),headers:Object.fromEntries(r.headers),canonical:text.match(/rel="canonical" href="([^"]+)/)?.[1],body:url.endsWith('.xml')||url.endsWith('.txt')?text:undefined});}catch(e){results.push({url,error:e.message})}}
+fs.writeFileSync('reports/live.json',JSON.stringify(results,null,2));console.log(results.map(({url,status,location,error})=>({url,status,location,error})));

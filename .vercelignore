@@ -1,0 +1,9 @@
+.audit-browser/
+.astro/
+.npm-cache/
+node_modules/
+reports/
+docs/
+scripts/
+live-home.html
+audit-dependencies.json

@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-09-25T12:06:43.017Z",
+  "totalIndexableHtmlPages": 530,
+  "noindexPages": 0,
+  "pagesWithoutStructuredData": [],
+  "groups": {
+    "outras": {
+      "count": 33,
+      "minWords": 84,
+      "maxWords": 2343,
+      "averageWords": 804,
+      "averageAdjacentFiveWordSimilarity": 0.109,
+      "maximumAdjacentFiveWordSimilarity": 0.606
+    },
+    "frete-bairro": {
+      "count": 171,
+      "minWords": 438,
+      "maxWords": 1346,
+      "averageWords": 1275,
+      "averageAdjacentFiveWordSimilarity": 0.843,
+      "maximumAdjacentFiveWordSimilarity": 0.903
+    },
+    "mudanca-bairro": {
+      "count": 155,
+      "minWords": 1404,
+      "maxWords": 1592,
+      "averageWords": 1426,
+      "averageAdjacentFiveWordSimilarity": 0.772,
+      "maximumAdjacentFiveWordSimilarity": 0.874
+    },
+    "residencial-bairro": {
+      "count": 171,
+      "minWords": 223,
+      "maxWords": 1436,
+      "averageWords": 1070,
+      "averageAdjacentFiveWordSimilarity": 0.651,
+      "maximumAdjacentFiveWordSimilarity": 0.787
+    }
+  },
+  "mostRepeatedParagraphs": [
+    {
+      "count": 170,
+      "text": "Itens, peso, dimensões, distância, acessos e apoio necessário fazem parte da avaliação."
+    },
+    {
+      "count": 170,
+      "text": "Envie os dados dos itens, da coleta e da entrega para solicitar uma avaliação."
+    },
+    {
+      "count": 167,
+      "text": "Casas, apartamentos e condomínios pedem avaliação de portões, elevadores, escadas, corredores e regras para retirada e entrega."
+    },
+    {
+      "count": 167,
+      "text": "O inventário e as fotos ajudam a avaliar móveis, eletrodomésticos, caixas, superfícies delicadas e a necessidade de proteção."
+    },
+    {
+      "count": 167,
+      "text": "Poucos móveis, eletrodomésticos ou caixas também exigem dimensões, fotos e descrição dos acessos de coleta e entrega."
+    },
+    {
+      "count": 167,
+      "text": "Envie as informações iniciais para a equipe avaliar a necessidade."
+    },
+    {
+      "count": 167,
+      "text": "O processo transforma as informações iniciais em uma sequência de atendimento adequada à origem e ao destino."
+    },
+    {
+      "count": 167,
+      "text": "As respostas ajudam no primeiro contato. A confirmação depende dos dados, da disponibilidade e das condições informadas."
+    },
+    {
+      "count": 167,
+      "text": "Casas podem ser atendidas conforme disponibilidade e avaliação do volume, dos portões, da circulação interna e do acesso do veículo na origem e no destino."
+    },
+    {
+      "count": 167,
+      "text": "As regras variam. Confirme previamente com os condomínios de origem e destino os dias, horários, acessos e procedimentos permitidos."
+    },
+    {
+      "count": 167,
+      "text": "Envie pelo WhatsApp os endereços, a data pretendida, o tipo de imóvel, a lista ou fotos dos itens e as condições de acesso."
+    },
+    {
+      "count": 166,
+      "text": "Coleta e entrega de itens avulsos e pequenos volumes, com avaliação dos acessos e do trajeto antes da confirmação."
+    },
+    {
+      "count": 166,
+      "text": "O atendimento começa pela lista de itens, pelos dois endereços e pelas condições de acesso. Fotos e medidas ajudam a avaliar móveis, eletrodomésticos, caixas e compras retiradas em loja."
+    },
+    {
+      "count": 166,
+      "text": "O endereço exato precisa ser analisado. Portões, elevadores, escadas, corredores, portaria e distância até o veículo podem alterar a coleta e a entrega."
+    },
+    {
+      "count": 166,
+      "text": "Lista, fotos e indicação de itens frágeis facilitam a avaliação."
+    },
+    {
+      "count": 166,
+      "text": "Horário, liberação e responsável pela coleta devem ser confirmados."
+    },
+    {
+      "count": 166,
+      "text": "Um pedido bem detalhado torna a avaliação mais objetiva. O ponto central não é apenas saber o bairro: é entender o que será retirado, por onde os itens passarão e como será o recebimento no destino."
+    },
+    {
+      "count": 166,
+      "text": "Descreva cada volume, indicando quantidade, dimensões aproximadas, material, fragilidade e qualquer característica que possa alterar o manuseio."
+    },
+    {
+      "count": 166,
+      "text": "Fotografias dos itens e do percurso complementam a lista. Para peças grandes, medidas de portas, corredores e elevadores ajudam a antecipar limites de passagem."
+    },
+    {
+      "count": 166,
+      "text": "Em lojas, depósitos ou condomínios, confirme liberação, horário, portaria e a pessoa responsável por acompanhar a retirada."
+    }
+  ],
+  "duplicateDescriptions": []
+}

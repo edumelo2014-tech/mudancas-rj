@@ -1,0 +1,24 @@
+{
+  "name": "mudancas-rj",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "audit:seo": "node scripts/audit.mjs after && node scripts/extended-audit.mjs",
+    "audit:browser": "node scripts/browser-audit.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.4",
+    "astro": "^7.3.2"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "lighthouse": "^13.4.1",
+    "playwright": "^1.63.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -1,0 +1,5646 @@
+[
+  {
+    "url": "/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 529
+  },
+  {
+    "url": "/areas-atendidas/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 504
+  },
+  {
+    "url": "/aviso-legal/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 123
+  },
+  {
+    "url": "/blog/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 168
+  },
+  {
+    "url": "/centro-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 399
+  },
+  {
+    "url": "/como-embalar-moveis-para-mudanca/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 339
+  },
+  {
+    "url": "/como-organizar-uma-mudanca/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 353
+  },
+  {
+    "url": "/contato/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 141
+  },
+  {
+    "url": "/embalagem-de-moveis-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/fretes-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/guarda-moveis-rio-de-janeiro/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/montagem-e-desmontagem-de-moveis-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-comercial-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-de-equipamentos-medicos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-de-obras-de-arte-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-em-acari-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-agua-santa-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-anchieta-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bangu-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-barra-de-guaratiba-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-barros-filho-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-benfica-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bento-ribeiro-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bonsucesso-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-botafogo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bras-de-pina-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-campinho-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-campo-grande-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cascadura-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cavalcanti-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cocota-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-coelho-neto-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-copacabana-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cordovil-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cosmos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-costa-barros-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-curicica-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-del-castilho-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-deodoro-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-engenheiro-leal-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-gericino-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-grumari-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-guadalupe-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-guaratiba-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-higienopolis-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-honorio-gurgel-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-inhauma-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-inhoaiba-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ipanema-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-iraja-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-jacarepagua-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-laranjeiras-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-lins-de-vasconcelos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-madureira-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-magalhaes-bastos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-marechal-hermes-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-maria-da-graca-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-olaria-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-oswaldo-cruz-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-paciencia-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-padre-miguel-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-parada-de-lucas-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pedra-de-guaratiba-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-piedade-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pilares-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pitangueiras-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-quintino-bocaiuva-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ramos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-realengo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ricardo-de-albuquerque-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-rocha-miranda-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santa-cruz-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santa-teresa-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santissimo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-conrado-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-cristovao-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-francisco-xavier-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-senador-camara-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-senador-vasconcelos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sepetiba-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-todos-os-santos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-tomas-coelho-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-turiacu-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vargem-grande-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vargem-pequena-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vaz-lobo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vicente-de-carvalho-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vigario-geral-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vila-isabel-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vista-alegre-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-exclusiva-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-interestadual-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-na-abolicao-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-barra-da-tijuca-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-barra-olimpica-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-cidade-nova-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-cidade-universitaria-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-freguesia-de-jacarepagua-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-freguesia-ilha-do-governador-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gamboa-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gardenia-azul-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gavea-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gloria-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-ilha-de-guaratiba-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-lagoa-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-lapa-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-pavuna-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-pechincha-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-penha-circular-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-penha-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-portuguesa-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praca-da-bandeira-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praca-seca-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praia-da-bandeira-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-ribeira-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-saude-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-taquara-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-tijuca-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 442
+  },
+  {
+    "url": "/mudanca-na-urca-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-da-penha-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-kosmos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-militar-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-valqueire-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-alto-da-boa-vista-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-andarai-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-anil-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-argentino-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cachambi-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cacuia-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-caju-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-camorim-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-campo-dos-afonsos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-catete-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-catumbi-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-centro-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-colegio-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cosme-velho-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-encantado-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-da-rainha-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-de-dentro-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-novo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-estacio-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-flamengo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-galeao-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-grajau-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-humaita-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-itanhanga-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jacare-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-america-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-botanico-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-carioca-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-guanabara-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-sulacap-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-joa-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-leblon-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-leme-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-maracana-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-meier-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-monero-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-parque-anchieta-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-parque-columbia-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-recreio-dos-bandeirantes-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-riachuelo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-rio-comprido-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-rocha-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-sampaio-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-santo-cristo-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-tanque-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-taua-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-vasco-da-gama-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-zumbi-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-nos-bancarios-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-para-idosos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-residencial-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudancas-com-icamento-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/o-que-influencia-o-valor-de-uma-mudanca/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 337
+  },
+  {
+    "url": "/politica-de-privacidade/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 122
+  },
+  {
+    "url": "/servicos/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 390
+  },
+  {
+    "url": "/sobre/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 377
+  },
+  {
+    "url": "/termos-de-uso/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 123
+  },
+  {
+    "url": "/transporte-de-acervos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-cofres-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-equipamentos-eletronicos-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-instrumentos-musicais-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-moveis-de-alto-padrao-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/zona-norte-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 862
+  },
+  {
+    "url": "/zona-oeste-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 555
+  },
+  {
+    "url": "/zona-sul-rj/",
+    "width": 360,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 399
+  },
+  {
+    "url": "/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 529
+  },
+  {
+    "url": "/areas-atendidas/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 504
+  },
+  {
+    "url": "/aviso-legal/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 123
+  },
+  {
+    "url": "/blog/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 168
+  },
+  {
+    "url": "/centro-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 399
+  },
+  {
+    "url": "/como-embalar-moveis-para-mudanca/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 339
+  },
+  {
+    "url": "/como-organizar-uma-mudanca/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 353
+  },
+  {
+    "url": "/contato/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 141
+  },
+  {
+    "url": "/embalagem-de-moveis-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/fretes-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/guarda-moveis-rio-de-janeiro/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/montagem-e-desmontagem-de-moveis-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-comercial-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-de-equipamentos-medicos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-de-obras-de-arte-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-em-acari-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-agua-santa-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-anchieta-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bangu-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-barra-de-guaratiba-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-barros-filho-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-benfica-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bento-ribeiro-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bonsucesso-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-botafogo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bras-de-pina-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-campinho-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-campo-grande-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cascadura-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cavalcanti-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cocota-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-coelho-neto-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-copacabana-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cordovil-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cosmos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-costa-barros-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-curicica-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-del-castilho-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-deodoro-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-engenheiro-leal-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-gericino-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-grumari-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-guadalupe-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-guaratiba-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-higienopolis-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-honorio-gurgel-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-inhauma-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-inhoaiba-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ipanema-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-iraja-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-jacarepagua-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-laranjeiras-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-lins-de-vasconcelos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-madureira-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-magalhaes-bastos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-marechal-hermes-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-maria-da-graca-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-olaria-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-oswaldo-cruz-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-paciencia-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-padre-miguel-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-parada-de-lucas-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pedra-de-guaratiba-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-piedade-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pilares-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pitangueiras-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-quintino-bocaiuva-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ramos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-realengo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ricardo-de-albuquerque-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-rocha-miranda-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santa-cruz-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santa-teresa-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santissimo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-conrado-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-cristovao-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-francisco-xavier-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-senador-camara-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-senador-vasconcelos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sepetiba-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-todos-os-santos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-tomas-coelho-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-turiacu-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vargem-grande-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vargem-pequena-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vaz-lobo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vicente-de-carvalho-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vigario-geral-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vila-isabel-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vista-alegre-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-exclusiva-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-interestadual-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-na-abolicao-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-barra-da-tijuca-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-barra-olimpica-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-cidade-nova-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-cidade-universitaria-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-freguesia-de-jacarepagua-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-freguesia-ilha-do-governador-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gamboa-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gardenia-azul-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gavea-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gloria-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-ilha-de-guaratiba-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-lagoa-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-lapa-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-pavuna-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-pechincha-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-penha-circular-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-penha-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-portuguesa-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praca-da-bandeira-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praca-seca-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praia-da-bandeira-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-ribeira-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-saude-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-taquara-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-tijuca-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 442
+  },
+  {
+    "url": "/mudanca-na-urca-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-da-penha-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-kosmos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-militar-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-valqueire-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-alto-da-boa-vista-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-andarai-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-anil-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-argentino-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cachambi-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cacuia-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-caju-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-camorim-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-campo-dos-afonsos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-catete-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-catumbi-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-centro-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-colegio-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cosme-velho-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-encantado-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-da-rainha-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-de-dentro-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-novo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-estacio-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-flamengo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-galeao-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-grajau-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-humaita-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-itanhanga-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jacare-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-america-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-botanico-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-carioca-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-guanabara-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-sulacap-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-joa-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-leblon-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-leme-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-maracana-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-meier-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-monero-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-parque-anchieta-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-parque-columbia-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-recreio-dos-bandeirantes-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-riachuelo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-rio-comprido-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-rocha-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-sampaio-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-santo-cristo-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-tanque-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-taua-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-vasco-da-gama-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-zumbi-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-nos-bancarios-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-para-idosos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-residencial-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudancas-com-icamento-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/o-que-influencia-o-valor-de-uma-mudanca/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 337
+  },
+  {
+    "url": "/politica-de-privacidade/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 122
+  },
+  {
+    "url": "/servicos/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 390
+  },
+  {
+    "url": "/sobre/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 377
+  },
+  {
+    "url": "/termos-de-uso/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 123
+  },
+  {
+    "url": "/transporte-de-acervos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-cofres-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-equipamentos-eletronicos-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-instrumentos-musicais-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-moveis-de-alto-padrao-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/zona-norte-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 862
+  },
+  {
+    "url": "/zona-oeste-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 555
+  },
+  {
+    "url": "/zona-sul-rj/",
+    "width": 390,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 399
+  },
+  {
+    "test": "menu-mobile",
+    "expanded": "true"
+  },
+  {
+    "url": "/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 529
+  },
+  {
+    "url": "/areas-atendidas/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 504
+  },
+  {
+    "url": "/aviso-legal/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 123
+  },
+  {
+    "url": "/blog/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 168
+  },
+  {
+    "url": "/centro-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 399
+  },
+  {
+    "url": "/como-embalar-moveis-para-mudanca/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 339
+  },
+  {
+    "url": "/como-organizar-uma-mudanca/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 353
+  },
+  {
+    "url": "/contato/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 141
+  },
+  {
+    "url": "/embalagem-de-moveis-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/fretes-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/guarda-moveis-rio-de-janeiro/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/montagem-e-desmontagem-de-moveis-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-comercial-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-de-equipamentos-medicos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-de-obras-de-arte-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-em-acari-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-agua-santa-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-anchieta-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bangu-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-barra-de-guaratiba-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-barros-filho-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-benfica-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bento-ribeiro-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bonsucesso-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-botafogo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-bras-de-pina-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-campinho-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-campo-grande-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cascadura-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cavalcanti-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cocota-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-coelho-neto-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-copacabana-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cordovil-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-cosmos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-costa-barros-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-curicica-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-del-castilho-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-deodoro-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-engenheiro-leal-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-gericino-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-grumari-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-guadalupe-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-guaratiba-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-higienopolis-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-honorio-gurgel-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-inhauma-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-inhoaiba-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ipanema-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-iraja-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-jacarepagua-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-laranjeiras-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-lins-de-vasconcelos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-madureira-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-magalhaes-bastos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-marechal-hermes-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-maria-da-graca-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-olaria-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-oswaldo-cruz-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-paciencia-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-padre-miguel-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-parada-de-lucas-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pedra-de-guaratiba-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-piedade-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pilares-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-pitangueiras-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-quintino-bocaiuva-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ramos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-realengo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-ricardo-de-albuquerque-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-rocha-miranda-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santa-cruz-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santa-teresa-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-santissimo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-conrado-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-cristovao-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sao-francisco-xavier-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-senador-camara-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-senador-vasconcelos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-sepetiba-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-todos-os-santos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-tomas-coelho-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-turiacu-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vargem-grande-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vargem-pequena-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vaz-lobo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vicente-de-carvalho-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vigario-geral-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vila-isabel-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-em-vista-alegre-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-exclusiva-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-interestadual-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudanca-na-abolicao-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-barra-da-tijuca-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-barra-olimpica-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-cidade-nova-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-cidade-universitaria-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-freguesia-de-jacarepagua-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-freguesia-ilha-do-governador-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gamboa-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gardenia-azul-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gavea-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-gloria-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-ilha-de-guaratiba-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-lagoa-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-lapa-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-pavuna-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-pechincha-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-penha-circular-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-penha-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-portuguesa-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praca-da-bandeira-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praca-seca-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-praia-da-bandeira-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-ribeira-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-saude-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-taquara-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-tijuca-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 442
+  },
+  {
+    "url": "/mudanca-na-urca-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-da-penha-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-kosmos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-militar-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-na-vila-valqueire-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-alto-da-boa-vista-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-andarai-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-anil-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-argentino-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cachambi-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cacuia-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-caju-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-camorim-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-campo-dos-afonsos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-catete-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-catumbi-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-centro-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-colegio-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-cosme-velho-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-encantado-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-da-rainha-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-de-dentro-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-engenho-novo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-estacio-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-flamengo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-galeao-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-grajau-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-humaita-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-itanhanga-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jacare-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-america-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-botanico-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-carioca-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-guanabara-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-jardim-sulacap-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-joa-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-leblon-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-leme-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-maracana-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-meier-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-monero-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-parque-anchieta-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-parque-columbia-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-recreio-dos-bandeirantes-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-riachuelo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-rio-comprido-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-rocha-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-sampaio-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-santo-cristo-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-tanque-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-taua-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-vasco-da-gama-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-no-zumbi-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-nos-bancarios-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 408
+  },
+  {
+    "url": "/mudanca-para-idosos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/mudanca-residencial-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 251
+  },
+  {
+    "url": "/mudancas-com-icamento-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/o-que-influencia-o-valor-de-uma-mudanca/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 337
+  },
+  {
+    "url": "/politica-de-privacidade/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 122
+  },
+  {
+    "url": "/servicos/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 390
+  },
+  {
+    "url": "/sobre/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 377
+  },
+  {
+    "url": "/termos-de-uso/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 123
+  },
+  {
+    "url": "/transporte-de-acervos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-cofres-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-equipamentos-eletronicos-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-instrumentos-musicais-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/transporte-de-moveis-de-alto-padrao-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 247
+  },
+  {
+    "url": "/zona-norte-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 862
+  },
+  {
+    "url": "/zona-oeste-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 555
+  },
+  {
+    "url": "/zona-sul-rj/",
+    "width": 1280,
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "brokenImages": [],
+    "hiddenH1": false,
+    "domElements": 399
+  }
+]

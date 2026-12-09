@@ -1,0 +1,10 @@
+---
+const { title, text, href, label, whatsapp = false } = Astro.props;
+---
+<aside class="inline-article-cta" aria-label={title}>
+  <div><strong>{title}</strong><p>{text}</p></div>
+  <a class:list={['inline-cta-button',{ whatsapp }]} href={href} rel={whatsapp?'nofollow':undefined}>{label}</a>
+</aside>
+<style>
+  .inline-article-cta{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;margin:2.5rem 0;padding:1.25rem 1.35rem;border-radius:18px;background:var(--teal-dark);color:#fff}.inline-article-cta strong{display:block;font-size:1.08rem}.inline-article-cta p{margin:.25rem 0 0;color:#cce2e4;font-size:.9rem}.inline-cta-button{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;padding:.65rem 1rem;border-radius:999px;background:var(--coral);color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:900}.inline-cta-button.whatsapp{background:#20b85a}@media(max-width:640px){.inline-article-cta{align-items:stretch;flex-direction:column}.inline-cta-button{width:100%}}
+</style>

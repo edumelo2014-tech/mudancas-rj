@@ -1,0 +1,73 @@
+---
+import ArticleLayout from '../components/ArticleLayout.astro';
+import InlineArticleCTA from '../components/InlineArticleCTA.astro';
+const toc=[
+  {id:'escolher-materiais',label:'Como escolher os materiais'}, {id:'antes-de-embalar',label:'O que fazer antes'}, {id:'madeira',label:'Como proteger móveis de madeira'}, {id:'sofas-colchoes',label:'Sofás e colchões'}, {id:'vidros-espelhos',label:'Vidros e espelhos'}, {id:'eletronicos',label:'TV e eletrodomésticos'}, {id:'caixas',label:'Como organizar caixas'}, {id:'desmontagem',label:'Quando desmontar'}, {id:'erros',label:'Erros de embalagem'}, {id:'checklist',label:'Checklist de proteção'}, {id:'perguntas-frequentes',label:'Perguntas frequentes'}
+];
+const faq=[
+  ['Qual é o melhor material para embalar móveis?','Não existe um único material para todos os móveis. Mantas ajudam em superfícies maiores, papelão protege áreas rígidas e cantoneiras reforçam quinas. O plástico-bolha deve ser usado conforme a fragilidade e sem contato inadequado com acabamentos sensíveis.'],
+  ['Posso colocar fita adesiva diretamente no móvel?','Evite aplicar fita diretamente sobre madeira, pintura, tecido, couro ou superfícies delicadas. O adesivo pode deixar resíduos ou danificar o acabamento. Use a fita para fixar o material de proteção sobre ele mesmo.'],
+  ['Como embalar um espelho grande?','Proteja a superfície, reforce quinas, use uma estrutura compatível com o tamanho e mantenha a peça identificada. Espelhos grandes exigem avaliação de passagem, posição de transporte e manuseio.'],
+  ['A geladeira deve ser embalada ligada?','Não. Ela precisa ser esvaziada e preparada conforme as instruções do fabricante. O período para desligamento, descongelamento e religamento varia por modelo, portanto consulte o manual.'],
+  ['Todo guarda-roupa precisa ser desmontado?','Não. A decisão depende das dimensões, da estabilidade e dos acessos. Meça portas, corredores, escadas e elevador. Informe o móvel antes do orçamento se houver possibilidade de desmontagem.'],
+  ['Quem fornece caixas e materiais?','Isso depende do serviço combinado. Confirme previamente se os materiais serão fornecidos, quais itens serão embalados e em que momento a preparação acontecerá.']
+];
+const related=[
+  {href:'/como-organizar-uma-mudanca/',title:'Como Organizar uma Mudança: Checklist Completo',category:'Planejamento',description:'Uma sequência prática para organizar itens, acessos e prazos.',img:'/images/equipe-embalando.avif',alt:'Profissionais organizando uma mudança'},
+  {href:'/o-que-influencia-o-valor-de-uma-mudanca/',title:'O Que Influencia o Valor de uma Mudança?',category:'Custos',description:'Entenda os fatores considerados na avaliação do serviço.',img:'/images/caminhao-estrada.avif',alt:'Caminhão em trajeto rodoviário'}
+];
+---
+<ArticleLayout title="Como Embalar Móveis para Mudança com Segurança" description="Conheça materiais, técnicas e cuidados para proteger móveis, eletrodomésticos e objetos frágeis durante uma mudança." date="2026-09-10" readingTime="12 minutos" slug="como-embalar-moveis-para-mudanca" category="Embalagem" image="/images/atendimento-embalagem.avif" imageAlt="Profissionais preparando caixas e materiais para proteger móveis" overviewTitle="A proteção deve acompanhar o risco de cada item" overview="Embalar móveis com segurança exige observar material, acabamento, peso, formato e fragilidade. Limpe e seque as superfícies, retire peças soltas e use proteção compatível com quinas, vidros, tecidos e componentes eletrônicos. A fita deve prender a embalagem, sem contato direto com o móvel. Identifique volumes frágeis e confira portas, corredores e elevadores antes de decidir se uma peça precisa ser desmontada." overviewTone="coral" {toc} {related} {faq}>
+  <p class="lead">A embalagem eficiente não depende de envolver tudo com o mesmo material. Ela combina proteção, estabilidade e identificação de acordo com o objeto e com a forma como ele será retirado, carregado e transportado.</p>
+
+  <h2 id="escolher-materiais">Como Escolher os Materiais para Embalar Móveis?</h2>
+  <p>Escolha o material a partir do risco principal. Superfícies podem sofrer riscos e atrito; quinas recebem impactos; tecidos precisam permanecer limpos e secos; vidros não podem se deslocar; e peças soltas precisam ser removidas ou fixadas.</p>
+  <p>Mantas são úteis para móveis maiores. Papelão ondulado cria uma camada rígida em superfícies e cantoneiras reforçam bordas. Plástico-bolha auxilia em objetos frágeis, enquanto filme plástico pode manter proteções posicionadas. A aplicação deve respeitar o acabamento do item.</p>
+  <table><thead><tr><th>Material</th><th>Uso comum</th><th>Cuidado</th></tr></thead><tbody><tr><td>Manta</td><td>Superfícies e móveis grandes</td><td>Prender sem deixar áreas expostas</td></tr><tr><td>Papelão</td><td>Faces, tampos e proteção externa</td><td>Evitar umidade</td></tr><tr><td>Cantoneira</td><td>Quinas e bordas</td><td>Escolher tamanho compatível</td></tr><tr><td>Plástico-bolha</td><td>Peças frágeis e acessórios</td><td>Evitar pressão excessiva</td></tr><tr><td>Filme plástico</td><td>Fixação das camadas</td><td>Não substituir proteção contra impacto</td></tr></tbody></table>
+
+  <h2 id="antes-de-embalar">O Que Fazer Antes de Começar a Embalagem?</h2>
+  <p>Faça um inventário, limpe e seque os itens e separe o que não será transportado. Fotografias ajudam a registrar a condição e a posição de peças removíveis. Reserve materiais suficientes antes de iniciar para evitar interrupções.</p>
+  <p>Meça os móveis e os acessos. Se uma peça não passa por porta, corredor ou elevador, cobri-la não resolverá o problema. A desmontagem precisa ser analisada antes. Retire objetos de gavetas, prateleiras e armários para reduzir peso e impedir movimentação interna.</p>
+  <aside class="tip-box"><strong>Vale conferir</strong>Identifique previamente superfícies delicadas, peças de vidro, puxadores salientes e componentes removíveis. Esses pontos pedem proteção ou acondicionamento separado.</aside>
+
+  <h2 id="madeira">Como Proteger Móveis de Madeira e Superfícies Delicadas?</h2>
+  <p>Remova poeira e verifique se a superfície está seca. Cubra o móvel com material macio antes de adicionar camadas mais rígidas. Proteja quinas e pés, que costumam concentrar contato durante a movimentação.</p>
+  <p>Não aplique fita adesiva diretamente sobre verniz, pintura, laminado ou madeira. O adesivo pode deixar resíduos ou remover parte do acabamento. Prenda a fita sobre a própria manta, papelão ou filme externo, sem apertar a ponto de marcar a superfície.</p>
+  <h3>Gavetas, portas e prateleiras</h3><p>Esvazie os compartimentos. Prateleiras soltas devem ser removidas e embaladas separadamente. Portas e gavetas precisam permanecer fechadas de forma segura, sem soluções que danifiquem o acabamento. Agrupe acessórios por móvel e identifique-os.</p>
+
+  <h2 id="sofas-colchoes">Como Embalar Sofás, Poltronas e Colchões?</h2>
+  <p>Tecidos devem estar limpos e completamente secos antes de serem cobertos. Umidade retida pode causar odor e manchas. Proteja pés, braços e quinas e retire almofadas soltas para que sejam acondicionadas separadamente.</p>
+  <p>Colchões precisam de uma capa compatível com o tamanho. Evite arrastá-los e mantenha atenção a corredores estreitos, paredes e pisos. Em peças reclináveis ou modulares, verifique se existem partes destacáveis e siga as orientações do fabricante.</p>
+
+  <InlineArticleCTA title="Prefere incluir a proteção no atendimento?" text="Informe quais móveis e objetos precisam de materiais e preparação antes do transporte." href="/embalagem-de-moveis-rj/" label="Conhecer serviço de embalagem" />
+
+  <h2 id="vidros-espelhos">Como Proteger Vidros, Espelhos e Objetos Frágeis?</h2>
+  <p>Vidros e espelhos exigem proteção da superfície, reforço das bordas e uma embalagem que limite movimentos. Identifique os dois lados como frágeis e mantenha a orientação de transporte visível. Peças grandes precisam de avaliação individual.</p>
+  <p>Louças, copos e objetos decorativos devem ser embalados separadamente antes de entrar na caixa. Preencha espaços vazios para impedir deslocamento, sem criar pressão excessiva. Distribua o peso e não coloque objetos pesados sobre itens delicados.</p>
+  <div class="checklist-box"><h3>Checklist para caixas frágeis</h3><ul><li>use caixa firme e de tamanho adequado;</li><li>proteja cada peça individualmente;</li><li>preencha espaços vazios;</li><li>limite o peso total;</li><li>marque “frágil” em mais de um lado;</li><li>indique a posição correta quando necessário.</li></ul></div>
+
+  <h2 id="eletronicos">Como Embalar Televisão e Eletrodomésticos?</h2>
+  <p>A caixa original, quando íntegra e com suportes internos, costuma ser útil. Sem ela, proteja tela, cantos e superfícies com materiais compatíveis. Remova bases e acessórios quando recomendado e guarde cabos identificados sem dobrá-los de forma agressiva.</p>
+  <p>Esvazie equipamentos que armazenam alimentos ou água. Geladeiras e freezers exigem descongelamento, limpeza e secagem. Consulte o manual para saber quando desligar, em que posição transportar e quanto esperar antes de religar. Máquinas de lavar também podem exigir drenagem e travas próprias.</p>
+  <aside class="tip-box"><strong>Atenção ao fabricante</strong>As orientações variam conforme marca e modelo. O manual do equipamento deve orientar preparação, posição de transporte e religamento.</aside>
+
+  <h2 id="caixas">Como Organizar e Identificar as Caixas?</h2>
+  <p>Separe objetos por cômodo e por tipo. Use caixas menores para livros, louças e itens densos; reserve as maiores para roupas, almofadas e peças leves. Reforce o fundo de acordo com o peso e feche sem deixar objetos ultrapassando as bordas.</p>
+  <p>Escreva o cômodo, uma descrição curta e o número do volume. Marque frágeis em lados diferentes. Uma lista no celular ajuda a localizar itens sem abrir todas as caixas. O guia sobre <a href="/como-organizar-uma-mudanca/">como organizar uma mudança</a> apresenta um inventário completo.</p>
+
+  <h2 id="desmontagem">Quando um Móvel Precisa ser Desmontado?</h2>
+  <p>Um móvel pode precisar de desmontagem quando não passa pelos acessos, quando a peça montada fica instável ou quando componentes salientes aumentam o risco de dano. Meça o móvel e confira portas, escadas, corredores e elevadores nos dois endereços.</p>
+  <p>Guarda-roupas, camas, mesas e estantes possuem sistemas diferentes. Informe fotos e medidas antes do orçamento. Se o serviço for necessário, consulte a página de <a href="/montagem-e-desmontagem-de-moveis-rj/">montagem e desmontagem de móveis</a>.</p>
+
+  <InlineArticleCTA title="Quer avaliar embalagem e desmontagem juntas?" text="Envie fotos dos móveis, medidas aproximadas e informações dos acessos pelo WhatsApp." href="https://wa.me/5521976810442?text=Vim%20do%20Site%20Mudan%C3%A7as%20RJ%20e%20Quero%20or%C3%A7amento%20de%20Mudan%C3%A7a" label="Falar pelo WhatsApp" whatsapp />
+
+  <h2 id="erros">Quais Erros de Embalagem Devem ser Evitados?</h2>
+  <p>Usar o mesmo material em todos os itens, aplicar fita diretamente no móvel, embalar superfícies úmidas e sobrecarregar caixas são falhas comuns. Também é arriscado deixar prateleiras soltas, cabos pendurados ou peças sem identificação.</p>
+  <p>Outro erro é começar a proteger o móvel antes de confirmar se ele passa pelos acessos. Se a desmontagem for necessária, parte da embalagem terá de ser refeita. Planeje a sequência: medir, desmontar quando aplicável, separar componentes, proteger e identificar.</p>
+
+  <h2 id="checklist">Checklist de Proteção Antes do Carregamento</h2>
+  <div class="checklist-box"><h3>Conferência final</h3><ul><li>superfícies limpas e secas;</li><li>gavetas e armários vazios;</li><li>prateleiras e partes soltas retiradas;</li><li>quinas, pés e telas protegidos;</li><li>ferragens separadas e identificadas;</li><li>caixas fechadas sem excesso de peso;</li><li>itens frágeis claramente marcados;</li><li>eletrodomésticos preparados conforme o manual.</li></ul></div>
+  <p>Combine previamente quais materiais e etapas fazem parte do atendimento. A página de <a href="/servicos/">serviços de mudança</a> reúne embalagem, transporte e outros apoios disponíveis.</p>
+
+  <section class="faq-article" id="perguntas-frequentes"><h2>Perguntas Frequentes sobre Embalagem de Móveis</h2>{faq.map(([q,a],i)=><details open={i===0}><summary>{q}</summary><p>{a}</p></details>)}</section>
+</ArticleLayout>

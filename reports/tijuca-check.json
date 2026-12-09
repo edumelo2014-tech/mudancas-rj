@@ -1,0 +1,55 @@
+{
+  "title": "Mudança na Tijuca RJ | Empresa de Mudanças e Orçamento",
+  "titleLength": 54,
+  "description": "Mudança na Tijuca RJ para casas, apartamentos e empresas. Serviço planejado, cuidado no transporte e orçamento rápido. Solicite pelo WhatsApp.",
+  "descriptionLength": 142,
+  "h1": "Mudança na Tijuca RJ para Casas, Apartamentos e Empresas",
+  "h1Count": 1,
+  "h2Count": 18,
+  "h3Count": 24,
+  "canonical": "https://mudancasnorj.com.br/mudanca-na-tijuca-rj/",
+  "robots": "index, follow",
+  "schemaTypes": [
+    "WebSite",
+    "Service",
+    "FAQPage",
+    "BreadcrumbList"
+  ],
+  "serviceArea": "Tijuca, Rio de Janeiro, RJ",
+  "faqCount": 7,
+  "internalLinks": [
+    "/",
+    "/sobre/",
+    "/servicos/",
+    "/areas-atendidas/",
+    "/blog/",
+    "/contato/",
+    "/mudanca-residencial-rj/",
+    "/mudanca-comercial-rj/",
+    "/fretes-rj/",
+    "/embalagem-de-moveis-rj/",
+    "/montagem-e-desmontagem-de-moveis-rj/",
+    "/como-organizar-uma-mudanca/",
+    "/servicos/#residencial",
+    "/servicos/#comercial",
+    "/servicos/#interestadual",
+    "/servicos/#fretes",
+    "/servicos/#embalagem",
+    "/politica-de-privacidade/",
+    "/termos-de-uso/",
+    "/aviso-legal/"
+  ],
+  "whatsappMessages": [
+    "Vim do Site Mudanças RJ e Quero orçamento de Mudança em Tijuca"
+  ],
+  "image": {
+    "src": "/images/hero-mudanca-rj.avif",
+    "srcset": "/images/hero-mudanca-rj-480.avif 480w, /images/hero-mudanca-rj-800.avif 800w, /images/hero-mudanca-rj.avif 1672w",
+    "sizes": "(max-width: 900px) calc(100vw - 2rem), 560px",
+    "width": "1672",
+    "height": "941",
+    "loading": "eager (padrão)",
+    "fetchpriority": "high"
+  },
+  "sitemap": true
+}

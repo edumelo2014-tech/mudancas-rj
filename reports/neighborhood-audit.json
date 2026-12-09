@@ -1,0 +1,41 @@
+{
+  "generatedNeighborhoods": 155,
+  "failures": [],
+  "missingTargets": [],
+  "zoneSummaries": [
+    {
+      "slug": "zona-norte-rj",
+      "titleLength": 55,
+      "descriptionLength": 141,
+      "words": 2347,
+      "h1": 1,
+      "neighborhoodLinks": 87
+    },
+    {
+      "slug": "zona-oeste-rj",
+      "titleLength": 55,
+      "descriptionLength": 141,
+      "words": 1389,
+      "h1": 1,
+      "neighborhoodLinks": 41
+    },
+    {
+      "slug": "zona-sul-rj",
+      "titleLength": 53,
+      "descriptionLength": 145,
+      "words": 1075,
+      "h1": 1,
+      "neighborhoodLinks": 15
+    },
+    {
+      "slug": "centro-rj",
+      "titleLength": 51,
+      "descriptionLength": 143,
+      "words": 1064,
+      "h1": 1,
+      "neighborhoodLinks": 15
+    }
+  ],
+  "minWords": 1404,
+  "maxWords": 1594
+}

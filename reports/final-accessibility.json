@@ -1,0 +1,63 @@
+[
+  {
+    "url": "/",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".area-panel > b"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.46 (foreground color: #316f79, background color: #0d5661, font size: 72.0pt (96px), font weight: bold). Expected contrast ratio of 3:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/servicos/",
+    "violations": []
+  },
+  {
+    "url": "/mudanca-residencial-rj/",
+    "violations": []
+  },
+  {
+    "url": "/mudancas-com-icamento-rj/",
+    "violations": []
+  },
+  {
+    "url": "/mudanca-na-tijuca-rj/",
+    "violations": []
+  },
+  {
+    "url": "/areas-atendidas/",
+    "violations": []
+  },
+  {
+    "url": "/blog/",
+    "violations": []
+  },
+  {
+    "url": "/como-organizar-uma-mudanca/",
+    "violations": []
+  },
+  {
+    "url": "/contato/",
+    "violations": []
+  },
+  {
+    "test": "filter-blog",
+    "visible": 1
+  },
+  {
+    "test": "skip-link",
+    "focused": true
+  },
+  {
+    "test": "mobile-menu",
+    "expanded": "true"
+  }
+]

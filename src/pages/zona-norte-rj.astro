@@ -1,0 +1,245 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import CTA from '../components/CTA.astro';
+import SectionWhatsApp from '../components/SectionWhatsApp.astro';
+import { responsiveImage } from '../data/images.js';
+import { neighborhoods } from '../data/neighborhoods.js';
+
+const title = 'Mudança na Zona Norte RJ | Empresa de Mudanças e Fretes';
+const description = 'Mudança na Zona Norte RJ para casas, apartamentos e empresas. Planejamento de acessos, transporte cuidadoso e orçamento rápido pelo WhatsApp.';
+const canonical = '/zona-norte-rj/';
+const whatsappMessage = 'Vim do Site Mudanças RJ e Quero orçamento de Mudança na Zona Norte';
+const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(whatsappMessage)}`;
+const root = Astro.site ?? Astro.url.origin;
+const url = new URL(canonical, root).href;
+
+const bairros = [
+  { name: 'Tijuca', text: 'Casas, apartamentos, condomínios e empresas, com avaliação dos acessos e do trajeto.', href: '/mudanca-na-tijuca-rj/' },
+  { name: 'Vila Isabel', text: 'Planejamento conforme volume, tipo de imóvel, ponto de parada e condições de carregamento.' },
+  { name: 'Andaraí', text: 'Levantamento dos itens e dos acessos na origem e no destino antes da confirmação.' },
+  { name: 'Maracanã', text: 'Organização para residências, apartamentos e operações comerciais conforme disponibilidade.' },
+  { name: 'Méier', text: 'Atendimento avaliado a partir do trajeto completo, do volume e dos serviços necessários.' },
+  { name: 'Grajaú', text: 'Cuidados com corredores, escadas, elevadores e distância entre o veículo e o imóvel.' },
+  { name: 'Cachambi', text: 'Transporte planejado para diferentes volumes, com informações claras dos dois endereços.' },
+  { name: 'Engenho Novo', text: 'Avaliação de móveis, caixas, eletrodomésticos, acesso e necessidade de desmontagem.' },
+];
+const zoneBairros = neighborhoods.filter(item => item.zone.slug === 'zona-norte-rj');
+
+const faq = [
+  ['Quanto custa uma mudança na Zona Norte do RJ?', 'O valor depende do volume, da distância, dos acessos nos dois imóveis, da data e de serviços como embalagem ou desmontagem. Envie essas informações para solicitar uma cotação.'],
+  ['Quais bairros da Zona Norte são atendidos?', 'A disponibilidade deve ser confirmada para a origem e o destino. Informe os endereços completos pelo WhatsApp para que o trajeto e as condições do serviço sejam avaliados.'],
+  ['Vocês fazem mudança de apartamento na Zona Norte?', 'O atendimento pode incluir apartamentos. Informe andar, elevador de serviço, escadas, corredores, regras do condomínio e a distância entre a entrada e o ponto de parada.'],
+  ['Como pedir um orçamento de mudança?', 'Envie origem, destino, data prevista, lista aproximada de itens e fotos dos móveis e acessos. Esses dados ajudam a definir transporte, equipe e serviços complementares.'],
+  ['A mudança pode incluir embalagem dos móveis?', 'A necessidade de embalagem e os materiais podem ser avaliados no orçamento. Informe superfícies delicadas, vidros, eletrônicos e outros objetos que exijam proteção específica.'],
+  ['É possível incluir desmontagem e montagem?', 'Fotos e medidas dos móveis, portas, corredores e elevadores ajudam a identificar se a desmontagem e a montagem devem fazer parte do escopo do serviço.'],
+  ['Posso solicitar o orçamento pelo WhatsApp?', 'Sim. Envie os dois endereços, a data desejada, fotos, os principais itens e detalhes sobre os acessos para facilitar a avaliação.'],
+];
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Mudança na Zona Norte RJ',
+  description,
+  url,
+  serviceType: 'Serviço de mudança',
+  areaServed: { '@type': 'AdministrativeArea', name: 'Zona Norte, Rio de Janeiro, RJ' },
+  provider: {
+    '@type': 'Organization',
+    name: 'Mudanças RJ',
+    url: new URL('/', root).href,
+    telephone: '+55 21 97681-0442',
+  },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(([question, answer]) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
+---
+
+<BaseLayout {title} {description} {canonical} schema={[serviceSchema, faqSchema]} {whatsappMessage}>
+  <section class="zone-hero">
+    <Breadcrumb items={[{href:'/areas-atendidas/',label:'Áreas atendidas'},{label:'Zona Norte'}]} light />
+    <div class="container zone-hero-grid">
+      <div class="zone-hero-copy">
+        <span class="eyebrow">Zona Norte do Rio de Janeiro</span>
+        <h1>Mudança na Zona Norte RJ para Casas, Apartamentos e Empresas</h1>
+        <a class="btn" href={whatsappHref} rel="nofollow">Solicitar Orçamento pelo WhatsApp</a>
+      </div>
+      <div class="zone-hero-media">
+        <img src="/images/caminhao-estrada.avif" alt="Caminhão utilizado em transporte de mudança no Rio de Janeiro" fetchpriority="high" {...responsiveImage('/images/caminhao-estrada.avif', '(max-width: 900px) calc(100vw - 2rem), 560px')} />
+        <div class="image-title" aria-hidden="true"><span>Mudança na</span><strong>Zona Norte</strong></div>
+      </div>
+    </div>
+    <p class="container zone-hero-subheadline">Planeje sua mudança a partir do volume, dos acessos e do trajeto completo. Envie os dados da origem e do destino e solicite seu orçamento pelo WhatsApp.</p>
+  </section>
+
+  <article>
+    <section class="quick-wrap">
+      <div class="container quick-answer" data-reveal>
+        <span>Visão geral</span>
+        <h2>Empresa de Mudanças na Zona Norte para Diferentes Necessidades</h2>
+        <p>Uma mudança na Zona Norte do Rio exige informações precisas sobre os dois endereços. Quantidade de móveis e caixas, tipo de imóvel, elevadores, escadas, corredores, regras de condomínio e distância até o caminhão ajudam a definir a operação. O atendimento pode envolver casas, apartamentos, escritórios, lojas ou volumes menores. Para pedir orçamento, informe o bairro de origem, o destino, a data prevista e envie fotos dos itens e dos acessos.</p>
+      </div>
+    </section>
+
+    <section class="section how">
+      <div class="container split">
+        <div data-reveal>
+          <span class="eyebrow">Do primeiro contato ao transporte</span>
+          <h2>Como Funciona uma Mudança na Zona Norte?</h2>
+          <p>O planejamento começa pelo inventário. Uma lista dos principais móveis, eletrodomésticos e caixas permite compreender o volume. Fotos ajudam a observar dimensões, fragilidade e possíveis necessidades de proteção ou desmontagem.</p>
+          <p>Depois, devem ser avaliados os acessos da origem e do destino. Em apartamentos, entram na análise o andar, o elevador de serviço, as escadas e as regras informadas pelo condomínio. Em casas, portões, corredores, desníveis e a aproximação possível do veículo podem alterar o percurso de carregamento.</p>
+          <p>O trajeto completo também importa. Uma mudança entre bairros próximos pode ter acessos muito diferentes, enquanto um deslocamento para outra região exige considerar distância e organização da rota. Reunir essas informações antes da data reduz improvisos e torna o escopo mais claro.</p>
+        </div>
+        <ol class="steps" data-reveal>
+          <li><b>01</b><div><h3>Informe Origem e Destino</h3><p>Envie os dois endereços e a data desejada.</p></div></li>
+          <li><b>02</b><div><h3>Mostre os Itens e Acessos</h3><p>Liste o volume e compartilhe fotos de móveis, entradas e circulação.</p></div></li>
+          <li><b>03</b><div><h3>Defina o Escopo do Serviço</h3><p>Transporte, embalagem e desmontagem ficam alinhados antes da confirmação.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="container inline-whatsapp"><SectionWhatsApp label="Pedir orçamento na Zona Norte" href={whatsappHref} /></div>
+
+    <section class="section neighborhoods">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Páginas locais</span>
+          <h2>Mudanças nos Bairros da Zona Norte do Rio</h2>
+          <p class="lead">Consulte as páginas locais e veja informações específicas sobre planejamento, acessos e mudanças em cada bairro da Zona Norte.</p>
+        </div>
+        <div class="neighborhood-grid">
+          {zoneBairros.map((bairro, index) => <article class="neighborhood-card active" data-reveal><span>{String(index + 1).padStart(2, '0')}</span><h3>{bairro.name}</h3><p>Planejamento local para casas, apartamentos e empresas.</p><a href={`/${bairro.slug}/`}>Ver mudança {bairro.prep} {bairro.name} <b>→</b></a></article>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="section route-planning">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Origem e destino</span>
+          <h2>Planejamento de Mudanças entre Bairros da Zona Norte</h2>
+          <p class="lead">Mesmo quando os bairros são próximos, a operação depende das condições de cada endereço. O planejamento deve acompanhar todo o percurso: retirada, movimentação até o veículo, transporte, descarga e entrada no novo imóvel.</p>
+        </div>
+        <div class="route-grid">
+          <article data-reveal><span aria-hidden="true">↔</span><h3>Do Endereço de Origem ao Destino</h3><p>Uma mudança da Tijuca para Vila Isabel, do Méier para o Cachambi ou entre outros pontos da Zona Norte não deve ser calculada apenas pela proximidade. Informe os endereços completos para avaliar o deslocamento, o volume e a sequência mais adequada de retirada e entrega.</p></article>
+          <article data-reveal><span aria-hidden="true">⇅</span><h3>Acessos Podem Ser Muito Diferentes</h3><p>A origem pode ter elevador e garagem, enquanto o destino pode exigir escadas ou um percurso maior desde o caminhão. Fotos, medidas e informações dos dois imóveis ajudam a identificar desmontagem, proteção e recursos necessários antes do dia da mudança.</p></article>
+          <article data-reveal><span aria-hidden="true">◷</span><h3>Horários Precisam Ser Compatíveis</h3><p>Em mudanças entre condomínios, confirme os períodos autorizados nos dois locais. A reserva do elevador, a liberação da entrada e a presença dos responsáveis devem estar coordenadas para que carregamento, transporte e descarga sigam o escopo combinado.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services">
+      <div class="container">
+        <div class="section-heading center" data-reveal>
+          <span class="eyebrow">Modalidades relacionadas</span>
+          <h2>Serviços de Mudança para Casas, Apartamentos e Empresas</h2>
+          <p class="lead">O tipo de atendimento depende do imóvel, do volume e dos cuidados necessários. Cada modalidade possui uma página própria com detalhes adicionais.</p>
+        </div>
+        <div class="service-grid">
+          <article data-reveal><span aria-hidden="true">⌂</span><h3>Mudança Residencial</h3><p>Organização de móveis, caixas e eletrodomésticos entre casas ou apartamentos.</p><a href="/mudanca-residencial-rj/">Conhecer o serviço residencial</a></article>
+          <article data-reveal><span aria-hidden="true">▦</span><h3>Mudança Comercial</h3><p>Planejamento por setor para escritórios, lojas e outras operações empresariais.</p><a href="/mudanca-comercial-rj/">Conhecer mudança comercial</a></article>
+          <article data-reveal><span aria-hidden="true">▣</span><h3>Fretes e Pequenos Volumes</h3><p>Coleta e entrega de móveis, eletrodomésticos, caixas ou volumes menores.</p><a href="/fretes-rj/">Conhecer as opções de frete</a></article>
+          <article data-reveal><span aria-hidden="true">◇</span><h3>Embalagem e Desmontagem</h3><p>Serviços complementares avaliados conforme materiais, dimensões e acessos.</p><a href="/embalagem-de-moveis-rj/">Ver cuidados de embalagem</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section access">
+      <div class="container split">
+        <div class="media-card" data-reveal><img src="/images/descarregamento.avif" loading="lazy" alt="Equipe descarregando caixas e móveis protegidos" {...responsiveImage('/images/descarregamento.avif', '(max-width: 980px) calc(100vw - 2rem), 540px')} /></div>
+        <div data-reveal>
+          <span class="eyebrow">Logística urbana</span>
+          <h2>O Acesso ao Imóvel Pode Mudar o Planejamento</h2>
+          <p>O nome do bairro ajuda a situar o trajeto, mas não revela como será a movimentação dos itens. O caminhão pode ficar próximo da entrada ou exigir um percurso maior; um móvel pode passar pelo elevador ou precisar de desmontagem; uma escada pode ter curvas e dimensões que alteram o manuseio.</p>
+          <p>Na Zona Norte, endereços em regiões como Tijuca, Vila Isabel, Méier, Maracanã, Andaraí ou Grajaú devem ser analisados individualmente. Não se deve presumir regras permanentes de parada, circulação ou condomínio apenas pelo bairro.</p>
+          <ul class="check-list"><li>Informe o ponto de parada mais próximo.</li><li>Meça portas, corredores e elevadores.</li><li>Avise sobre escadas, rampas e desníveis.</li><li>Confirme regras atuais com o condomínio.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section apartments">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="eyebrow">Prédios e condomínios</span><h2>Mudança de Apartamento na Zona Norte com Planejamento</h2><p class="lead">As regras devem ser verificadas nos dois edifícios antes de confirmar o serviço. Origem e destino podem adotar procedimentos diferentes.</p></div>
+        <div class="info-grid">
+          <article data-reveal><span>01</span><h3>Horário Autorizado</h3><p>Consulte os dias e períodos permitidos para entrada da equipe e movimentação dos itens.</p></article>
+          <article data-reveal><span>02</span><h3>Reserva de Elevador</h3><p>Verifique disponibilidade, medidas e orientações para uso do elevador de serviço.</p></article>
+          <article data-reveal><span>03</span><h3>Proteção das Áreas Comuns</h3><p>Confirme quais cuidados são solicitados para elevadores, paredes, pisos e corredores.</p></article>
+          <article data-reveal><span>04</span><h3>Acesso do Caminhão</h3><p>Informe o ponto de parada, a entrada indicada e a distância do percurso de carregamento.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quote-cta">
+      <div class="container quote-box" data-reveal><div><span>Orçamento mais claro</span><h2>Envie Fotos dos Móveis e dos Dois Acessos</h2><p>Mostre entradas, corredores, escadas, elevadores e o caminho entre o imóvel e o ponto de parada.</p></div><a class="btn green" href={whatsappHref} rel="nofollow">Solicitar cotação</a></div>
+    </section>
+
+    <section class="section pricing">
+      <div class="container">
+        <div class="section-heading center" data-reveal><span class="eyebrow">Composição do serviço</span><h2>O Que Influencia o Orçamento da Mudança?</h2><p class="lead">O valor não depende apenas da região. A avaliação considera o conjunto de condições informado pelo cliente.</p></div>
+        <div class="factor-grid">
+          <article data-reveal><b>01</b><h3>Volume</h3><p>Quantidade e dimensões de móveis, caixas e eletrodomésticos.</p></article>
+          <article data-reveal><b>02</b><h3>Distância</h3><p>Trajeto completo entre o endereço de origem e o destino.</p></article>
+          <article data-reveal><b>03</b><h3>Acessos</h3><p>Andares, elevadores, escadas e percurso até o veículo.</p></article>
+          <article data-reveal><b>04</b><h3>Data e Horário</h3><p>Disponibilidade e períodos autorizados nos dois imóveis.</p></article>
+          <article data-reveal><b>05</b><h3>Serviços Adicionais</h3><p>Embalagem, materiais, desmontagem e montagem, quando incluídos.</p></article>
+        </div>
+        <p class="internal-copy">Entenda com mais detalhes <a href="/o-que-influencia-o-valor-de-uma-mudanca/">o que influencia o valor de uma mudança</a>.</p>
+      </div>
+    </section>
+
+    <section class="section protection">
+      <div class="container split">
+        <div data-reveal>
+          <span class="eyebrow">Preparação da carga</span>
+          <h2>Cuidados com Móveis, Caixas e Objetos Frágeis</h2>
+          <p>O tipo de proteção deve acompanhar o material, o acabamento, o formato e a fragilidade de cada item. Superfícies, quinas, vidros, telas e componentes sensíveis podem exigir materiais e formas de embalagem diferentes.</p>
+          <p>Caixas identificadas por ambiente facilitam a conferência e a organização no destino. Documentos, medicamentos, chaves, valores e itens de uso imediato devem permanecer separados e sob responsabilidade do cliente.</p>
+          <p>Para aprofundar essa etapa, consulte o guia de <a href="/como-embalar-moveis-para-mudanca/">como embalar móveis para mudança</a>.</p>
+        </div>
+        <div class="media-card" data-reveal><img src="/images/atendimento-embalagem.avif" loading="lazy" alt="Materiais de proteção preparados para uma mudança" {...responsiveImage('/images/atendimento-embalagem.avif', '(max-width: 980px) calc(100vw - 2rem), 540px')} /></div>
+      </div>
+    </section>
+
+    <section class="section preparation">
+      <div class="container split">
+        <div data-reveal><span class="eyebrow">Antes do dia marcado</span><h2>Como Preparar a Mudança na Zona Norte</h2><p>Revise a lista de itens, confirme os responsáveis pela origem e pelo destino e deixe corredores e entradas livres. Avise se houver mudança no volume, novos móveis ou qualquer limitação de acesso que não tenha sido informada no orçamento.</p><p>Prepare eletrodomésticos conforme as orientações do fabricante, identifique caixas por cômodo e separe objetos pessoais. Um roteiro antecipado ajuda a evitar decisões de última hora. Veja também <a href="/como-organizar-uma-mudanca/">como organizar uma mudança por etapas</a>.</p></div>
+        <ol class="day-list" data-reveal><li>Confirme data, horários e responsáveis</li><li>Revise o inventário e as fotos</li><li>Identifique caixas por ambiente</li><li>Separe documentos e itens pessoais</li><li>Libere entradas e corredores</li><li>Reconfirme as regras dos imóveis</li></ol>
+      </div>
+    </section>
+
+    <section class="section linking">
+      <div class="container split">
+        <div data-reveal><span class="eyebrow">Navegação por região</span><h2>Consulte a Zona Norte e Outras Áreas Atendidas</h2><p>Esta página organiza as informações da Zona Norte. Para uma necessidade específica no bairro, consulte a página de <a href="/mudanca-na-tijuca-rj/">mudança na Tijuca</a>. Novos bairros serão conectados aqui conforme suas páginas locais forem publicadas.</p><p>Para conhecer outras regiões, acesse <a href="/areas-atendidas/">áreas atendidas no Rio de Janeiro</a>. Para uma visão geral da empresa e das modalidades disponíveis, visite a <a href="/">página principal</a> ou consulte todos os <a href="/servicos/">serviços de mudança</a>.</p></div>
+        <aside class="zone-card" data-reveal><span>Zona Norte</span><strong>Tijuca · Vila Isabel · Andaraí · Maracanã · Méier · Grajaú</strong><p>Confirme a disponibilidade para o endereço de origem e o destino.</p></aside>
+      </div>
+    </section>
+
+    <div class="container inline-whatsapp before-faq"><SectionWhatsApp label="Falar pelo WhatsApp e pedir orçamento" href={whatsappHref} /></div>
+
+    <section class="section faq-section">
+      <div class="container">
+        <div class="section-heading center" data-reveal><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas sobre Mudança na Zona Norte RJ</h2></div>
+        <div class="faq-grid">{faq.map(([question, answer], index) => <details open={index === 0} data-reveal><summary>{question}</summary><p>{answer}</p></details>)}</div>
+      </div>
+    </section>
+  </article>
+
+  <CTA title="Solicite seu Orçamento de Mudança na Zona Norte" text="Envie origem, destino, data, lista aproximada de itens e informações dos acessos para solicitar uma avaliação." href={whatsappHref} label="Pedir Orçamento pelo WhatsApp" centered />
+</BaseLayout>
+
+<style>
+  .zone-hero{padding:0 0 clamp(2.2rem,5vw,4.5rem);background:linear-gradient(135deg,var(--teal-dark),var(--teal));color:#fff;overflow:hidden}.zone-hero :global(.breadcrumb){padding-top:.55rem}.zone-hero-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(420px,1.05fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding-top:clamp(1rem,2.2vw,1.8rem)}.zone-hero h1{font-size:clamp(2.8rem,5.2vw,5rem);max-width:14ch;margin-bottom:1.4rem}.zone-hero-subheadline{color:#d4e8e9;font-size:1.14rem;max-width:68ch;margin-top:clamp(1.5rem,3vw,2.5rem);margin-bottom:0}.zone-hero-media{position:relative;aspect-ratio:16/11;overflow:hidden;border-radius:30px;box-shadow:0 30px 70px rgba(0,20,24,.35)}.zone-hero-media:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(3,38,43,.8))}.zone-hero-media img{width:100%;height:100%;object-fit:cover}.image-title{position:absolute;z-index:2;left:clamp(1.3rem,4vw,2.5rem);bottom:clamp(1.2rem,4vw,2.3rem);display:grid;text-shadow:0 2px 16px rgba(0,0,0,.45)}.image-title span{text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:900}.image-title strong{font-size:clamp(2.3rem,5vw,4.4rem);line-height:1}
+  .quick-wrap{padding-top:2rem}.quick-answer{padding:clamp(1.6rem,4vw,2.8rem);border-radius:26px;background:#e1f3f4}.quick-answer>span,.quote-box span{color:var(--coral-text);font-weight:900;text-transform:uppercase;letter-spacing:.1em;font-size:.76rem}.quick-answer h2{font-size:clamp(1.7rem,3vw,2.7rem);margin:.55rem 0 .8rem}.quick-answer p{max-width:100ch;margin:0}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.85fr);gap:clamp(2.5rem,6vw,6rem);align-items:center}.section-heading{max-width:800px;margin-bottom:2.6rem}.section-heading.center{text-align:center;margin-inline:auto}.section-heading.center .eyebrow{justify-content:center}.steps{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}.steps li{display:grid;grid-template-columns:48px 1fr;gap:1rem;padding:1.2rem;border:1px solid var(--line);border-radius:18px}.steps b,.factor-grid b{color:var(--coral-text)}.steps h3{font-size:1.08rem;margin-bottom:.35rem}.steps p{margin:0}.inline-whatsapp{display:flex;justify-content:center;padding-block:clamp(1.2rem,3vw,2rem)}.inline-whatsapp :global(.section-whatsapp){margin:0}.neighborhoods{background:var(--ice)}.neighborhood-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.neighborhood-card{display:flex;flex-direction:column;min-height:245px;padding:1.35rem;border:1px solid var(--line);border-radius:20px;background:#fff}.neighborhood-card.active{border-color:var(--teal);box-shadow:0 14px 34px rgba(9,87,93,.12)}.neighborhood-card>span{color:var(--coral-text);font-weight:900}.neighborhood-card h3{font-size:1.2rem;margin:1.4rem 0 .6rem}.neighborhood-card p{font-size:.9rem}.neighborhood-card a{margin-top:auto;color:var(--teal);font-weight:900}.neighborhood-card small{margin-top:auto;color:var(--muted);font-weight:800}.services{background:#fff}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.service-grid article,.info-grid article,.factor-grid article{padding:1.35rem;border:1px solid var(--line);border-radius:20px}.service-grid article>span{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#e1f3f4;color:var(--teal);font-size:1.35rem}.service-grid h3,.info-grid h3{font-size:1.08rem;margin-top:1.3rem}.service-grid p,.info-grid p,.factor-grid p{font-size:.9rem}.service-grid a,.internal-copy a,.protection a,.preparation a,.linking a{color:var(--teal);font-weight:900}.access{background:#eef7f7}.media-card{overflow:hidden;border-radius:28px;box-shadow:var(--shadow)}.media-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.check-list{list-style:none;padding:0;margin:1.5rem 0}.check-list li{padding:.7rem 0;border-bottom:1px solid var(--line)}.apartments{background:#fff4ef}.info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.info-grid article{background:#fff}.info-grid article>span{color:var(--coral-text);font-weight:900}.quote-cta{padding-top:0;background:#fff}.quote-box{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:clamp(2rem,5vw,3.5rem);border-radius:28px;background:var(--teal-dark);color:#fff}.quote-box h2{font-size:clamp(1.8rem,3vw,2.8rem);margin:.5rem 0}.quote-box p{color:#d5e8ea;margin:0}.quote-box .green{background:#20b85a;color:#062c21}.pricing{background:#f1f8f8}.factor-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem}.factor-grid article{background:#fff}.factor-grid h3{font-size:1rem;margin-top:1.2rem}.internal-copy{margin:2rem 0 0}.protection{background:var(--teal-dark);color:#fff}.protection .eyebrow{color:#ff9d87}.protection p{color:#cbe0e2}.protection a{color:#fff}.preparation{background:#eef7f7}.day-list{list-style:none;counter-reset:day;padding:1.5rem;border-radius:24px;background:#fff}.day-list li{counter-increment:day;padding:.8rem;border-bottom:1px solid var(--line);font-weight:800}.day-list li:before{content:counter(day,decimal-leading-zero);color:var(--coral-text);margin-right:1rem}.linking{background:#fff}.zone-card{padding:2rem;border-radius:28px;background:linear-gradient(145deg,#e1f3f4,#fff);border:1px solid var(--line)}.zone-card span{display:block;color:var(--teal);font-size:clamp(2.3rem,5vw,4rem);font-weight:900}.zone-card strong{display:block;margin:1rem 0;line-height:1.7}.before-faq{padding-bottom:clamp(2rem,4vw,3.5rem)}.faq-section{background:var(--teal-dark);color:#fff}.faq-section .eyebrow{color:#ff9d87}.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem}.faq-grid details{padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.16)}.faq-grid summary{cursor:pointer;font-weight:900}.faq-grid p{color:#cbe0e2;padding-top:.7rem}
+  @media(max-width:980px){.zone-hero-grid,.split{grid-template-columns:1fr}.zone-hero-media{max-height:520px}.neighborhood-grid,.service-grid,.info-grid{grid-template-columns:1fr 1fr}.factor-grid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:640px){.zone-hero{padding-bottom:2.5rem}.zone-hero :global(.breadcrumb){padding-top:.45rem}.zone-hero-grid{gap:1.25rem;padding-top:1rem}.zone-hero h1{font-size:clamp(2.35rem,10.8vw,3.25rem);margin-bottom:1rem}.zone-hero-copy .btn{width:100%}.zone-hero-media{border-radius:22px;aspect-ratio:4/3}.zone-hero-subheadline{margin-top:1.25rem;font-size:1rem}.quick-answer{border-radius:20px}.neighborhood-grid,.service-grid,.info-grid,.factor-grid,.faq-grid{grid-template-columns:1fr}.quote-box{align-items:stretch;flex-direction:column}.quote-box .btn{width:100%}.inline-whatsapp{padding-inline:1rem}.inline-whatsapp :global(.section-whatsapp){width:100%}.neighborhood-card{min-height:0}}
+  .route-planning{background:#eaf7f7}.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.route-grid article{padding:1.5rem;border:1px solid rgba(9,87,93,.14);border-radius:22px;background:#fff}.route-grid article>span{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--teal);color:#fff;font-size:1.25rem;font-weight:900}.route-grid h3{font-size:1.1rem;margin-top:1.4rem}.route-grid p{font-size:.92rem;margin-bottom:0}
+  @media(max-width:780px){.route-grid{grid-template-columns:1fr}}
+</style>

@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CTA from '../components/CTA.astro';
+import { neighborhoods, neighborhoodZones } from '../data/neighborhoods.js';
+
+const areas = [
+  ['Zona Norte', 'Atendimento em bairros residenciais e comerciais, conforme disponibilidade, acesso e trajeto.'],
+  ['Zona Sul', 'Planejamento atento a edifícios, horários de condomínio e pontos de carga e descarga.'],
+  ['Zona Oeste', 'Atendimento para diferentes volumes e distâncias, com avaliação dos acessos de origem e destino.'],
+  ['Centro', 'Organização prévia de horários, estacionamento e circulação para mudanças residenciais e comerciais.'],
+  ['Baixada Fluminense', 'Consulte o atendimento entre municípios da Baixada e outras regiões do estado.'],
+  ['Região Metropolitana', 'Mudanças entre a capital e cidades da Região Metropolitana mediante programação.'],
+  ['Niterói e Região Oceânica', 'Atendimento sujeito à disponibilidade e à avaliação completa do trajeto.'],
+];
+
+const zoneLinks = {
+  'Zona Norte': '/zona-norte-rj/',
+  'Zona Sul': '/zona-sul-rj/',
+  'Zona Oeste': '/zona-oeste-rj/',
+  Centro: '/centro-rj/',
+};
+
+const zones = [
+  neighborhoodZones.norte,
+  neighborhoodZones.oeste,
+  neighborhoodZones.sul,
+  neighborhoodZones.centro,
+].map(zone => ({
+  ...zone,
+  neighborhoods: neighborhoods.filter(item => item.zone.slug === zone.slug),
+}));
+---
+
+<BaseLayout
+  title="Áreas Atendidas no Rio de Janeiro | Mudanças RJ"
+  description="Consulte as áreas atendidas no Rio de Janeiro e acesse as páginas de cada bairro das zonas Norte, Sul, Oeste e Centro para planejar sua mudança."
+>
+  <PageHero
+    eyebrow="Cobertura"
+    title="Áreas atendidas pela Mudanças RJ"
+    description="Consulte a disponibilidade para o endereço de origem e o destino. Conheça as regiões atendidas e informe os detalhes do trajeto."
+    items={[{ label: 'Áreas atendidas' }]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        {areas.map(([title, description], index) => (
+          <article class="card area-card" data-reveal>
+            <div class="icon">{String(index + 1).padStart(2, '0')}</div>
+            <h2>{title}</h2>
+            <p>{description}</p>
+            {zoneLinks[title] && <a href={zoneLinks[title]}>Conhecer mudanças em {title}</a>}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section neighborhood-directory" aria-labelledby="bairros-atendidos">
+    <div class="container">
+      <span class="eyebrow">Páginas locais</span>
+      <h2 id="bairros-atendidos">Bairros atendidos no Rio de Janeiro</h2>
+      <p class="directory-intro">Selecione um bairro para consultar informações sobre planejamento, acessos e orçamento de mudança na região.</p>
+
+      <div class="zone-directory">
+        {zones.map(zone => (
+          <section class="zone-group" aria-labelledby={`bairros-${zone.slug}`}>
+            <div class="zone-heading">
+              <div>
+                <h3 id={`bairros-${zone.slug}`}>{zone.name}</h3>
+                <p>{zone.neighborhoods.length} bairros com página local</p>
+              </div>
+              <a class="zone-link" href={`/${zone.slug}/`}>Ver página da região</a>
+            </div>
+            <ul class="neighborhood-list">
+              {zone.neighborhoods.map(item => (
+                <li><a href={`/${item.slug}/`}>{item.name}</a></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow">Antes do orçamento</span>
+        <h2>Informe o trajeto completo</h2>
+        <p>Além dos bairros ou municípios, envie detalhes sobre escadas, elevadores, garagens e restrições de parada. Essas informações ajudam a avaliar a operação.</p>
+      </div>
+      <div class="card">
+        <h3>O que enviar</h3>
+        <ul class="list-check">
+          <li>Bairro ou cidade de origem</li>
+          <li>Bairro ou cidade de destino</li>
+          <li>Data desejada</li>
+          <li>Principais itens e fotos</li>
+          <li>Condições de acesso dos dois locais</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <CTA title="Consulte o atendimento para sua região" />
+</BaseLayout>
+
+<style>
+  .area-card h2{font-size:1.55rem}
+  .area-card{min-height:260px}
+  .area-card a,.zone-link{color:var(--teal);font-weight:900}
+  .neighborhood-directory{background:#f4f8fb}
+  .directory-intro{max-width:760px;margin-bottom:2rem}
+  .zone-directory{display:grid;gap:1.5rem}
+  .zone-group{background:#fff;border:1px solid rgba(10,48,73,.12);border-radius:20px;padding:clamp(1.25rem,3vw,2rem);box-shadow:0 12px 35px rgba(10,48,73,.07)}
+  .zone-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;padding-bottom:1rem;border-bottom:1px solid rgba(10,48,73,.12)}
+  .zone-heading h3{margin:0 0 .2rem;font-size:clamp(1.4rem,2.5vw,1.8rem)}
+  .zone-heading p{margin:0;color:var(--muted)}
+  .zone-link{white-space:nowrap}
+  .neighborhood-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem 1rem;margin:0;padding:0;list-style:none}
+  .neighborhood-list a{display:block;padding:.7rem .8rem;border-radius:10px;background:#f6fafb;color:var(--navy);font-weight:750;line-height:1.25;text-decoration:none;transition:background .2s ease,color .2s ease,transform .2s ease}
+  .neighborhood-list a:hover,.neighborhood-list a:focus-visible{background:var(--teal);color:#fff;transform:translateY(-1px)}
+  @media(max-width:900px){.neighborhood-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:640px){.zone-heading{align-items:flex-start;flex-direction:column}.neighborhood-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}.neighborhood-list a{padding:.72rem .65rem}.zone-link{white-space:normal}}
+</style>

@@ -1,0 +1,4256 @@
+{
+  "summary": {
+    "checkedAt": "2026-09-26T00:18:46.816Z",
+    "total": 530,
+    "statusCounts": {
+      "200": 530
+    },
+    "redirects": 0,
+    "errors": [],
+    "canonicalMismatches": [],
+    "noindex": [],
+    "emptyOrTiny": []
+  },
+  "results": [
+    {
+      "url": "https://mudancasnorj.com.br/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/",
+      "robots": "index, follow",
+      "bytes": 51667
+    },
+    {
+      "url": "https://mudancasnorj.com.br/areas-atendidas/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/areas-atendidas/",
+      "robots": "index, follow",
+      "bytes": 36137
+    },
+    {
+      "url": "https://mudancasnorj.com.br/aviso-legal/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/aviso-legal/",
+      "robots": "index, follow",
+      "bytes": 10777
+    },
+    {
+      "url": "https://mudancasnorj.com.br/blog/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/blog/",
+      "robots": "index, follow",
+      "bytes": 21958
+    },
+    {
+      "url": "https://mudancasnorj.com.br/centro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/centro-rj/",
+      "robots": "index, follow",
+      "bytes": 36319
+    },
+    {
+      "url": "https://mudancasnorj.com.br/como-embalar-moveis-para-mudanca/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/como-embalar-moveis-para-mudanca/",
+      "robots": "index, follow",
+      "bytes": 32901
+    },
+    {
+      "url": "https://mudancasnorj.com.br/como-organizar-uma-mudanca/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/como-organizar-uma-mudanca/",
+      "robots": "index, follow",
+      "bytes": 34563
+    },
+    {
+      "url": "https://mudancasnorj.com.br/contato/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/contato/",
+      "robots": "index, follow",
+      "bytes": 14243
+    },
+    {
+      "url": "https://mudancasnorj.com.br/embalagem-de-moveis-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/embalagem-de-moveis-rj/",
+      "robots": "index, follow",
+      "bytes": 25335
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-acari-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-acari-rj/",
+      "robots": "index, follow",
+      "bytes": 33329
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-agua-santa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-agua-santa-rj/",
+      "robots": "index, follow",
+      "bytes": 33607
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-anchieta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-anchieta-rj/",
+      "robots": "index, follow",
+      "bytes": 33452
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-bangu-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-bangu-rj/",
+      "robots": "index, follow",
+      "bytes": 33345
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-barra-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-barra-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 33899
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-barros-filho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-barros-filho-rj/",
+      "robots": "index, follow",
+      "bytes": 33623
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-benfica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-benfica-rj/",
+      "robots": "index, follow",
+      "bytes": 33403
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-bento-ribeiro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-bento-ribeiro-rj/",
+      "robots": "index, follow",
+      "bytes": 33660
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-bonsucesso-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-bonsucesso-rj/",
+      "robots": "index, follow",
+      "bytes": 33548
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-botafogo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-botafogo-rj/",
+      "robots": "index, follow",
+      "bytes": 33434
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-bras-de-pina-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-bras-de-pina-rj/",
+      "robots": "index, follow",
+      "bytes": 33662
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-campinho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-campinho-rj/",
+      "robots": "index, follow",
+      "bytes": 33456
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-campo-grande-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-campo-grande-rj/",
+      "robots": "index, follow",
+      "bytes": 34037
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-cascadura-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-cascadura-rj/",
+      "robots": "index, follow",
+      "bytes": 33501
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-cavalcanti-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-cavalcanti-rj/",
+      "robots": "index, follow",
+      "bytes": 33564
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-cocota-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-cocota-rj/",
+      "robots": "index, follow",
+      "bytes": 33409
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-coelho-neto-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-coelho-neto-rj/",
+      "robots": "index, follow",
+      "bytes": 33595
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-copacabana-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-copacabana-rj/",
+      "robots": "index, follow",
+      "bytes": 33530
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-cordovil-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-cordovil-rj/",
+      "robots": "index, follow",
+      "bytes": 33462
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-cosmos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-cosmos-rj/",
+      "robots": "index, follow",
+      "bytes": 33368
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-costa-barros-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-costa-barros-rj/",
+      "robots": "index, follow",
+      "bytes": 33621
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-curicica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-curicica-rj/",
+      "robots": "index, follow",
+      "bytes": 33452
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-del-castilho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-del-castilho-rj/",
+      "robots": "index, follow",
+      "bytes": 33615
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-deodoro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-deodoro-rj/",
+      "robots": "index, follow",
+      "bytes": 33443
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-engenheiro-leal-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-engenheiro-leal-rj/",
+      "robots": "index, follow",
+      "bytes": 33760
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-gericino-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-gericino-rj/",
+      "robots": "index, follow",
+      "bytes": 33487
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-grumari-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-grumari-rj/",
+      "robots": "index, follow",
+      "bytes": 33413
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-guadalupe-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-guadalupe-rj/",
+      "robots": "index, follow",
+      "bytes": 33505
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 33515
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-higienopolis-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-higienopolis-rj/",
+      "robots": "index, follow",
+      "bytes": 33646
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-honorio-gurgel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-honorio-gurgel-rj/",
+      "robots": "index, follow",
+      "bytes": 33732
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-ingleses-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-ingleses-rj/",
+      "robots": "index, follow",
+      "bytes": 33454
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-inhauma-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-inhauma-rj/",
+      "robots": "index, follow",
+      "bytes": 33440
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-inhoaiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-inhoaiba-rj/",
+      "robots": "index, follow",
+      "bytes": 33491
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-ipanema-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-ipanema-rj/",
+      "robots": "index, follow",
+      "bytes": 33409
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-iraja-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-iraja-rj/",
+      "robots": "index, follow",
+      "bytes": 33356
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-jacarepagua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-jacarepagua-rj/",
+      "robots": "index, follow",
+      "bytes": 33630
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-laranjeiras-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-laranjeiras-rj/",
+      "robots": "index, follow",
+      "bytes": 33563
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-lins-de-vasconcelos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-lins-de-vasconcelos-rj/",
+      "robots": "index, follow",
+      "bytes": 33930
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-madureira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-madureira-rj/",
+      "robots": "index, follow",
+      "bytes": 33497
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-magalhaes-bastos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-magalhaes-bastos-rj/",
+      "robots": "index, follow",
+      "bytes": 33822
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-manguinhos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-manguinhos-rj/",
+      "robots": "index, follow",
+      "bytes": 33546
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-marechal-hermes-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-marechal-hermes-rj/",
+      "robots": "index, follow",
+      "bytes": 33754
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-maria-da-graca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-maria-da-graca-rj/",
+      "robots": "index, follow",
+      "bytes": 33742
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-olaria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-olaria-rj/",
+      "robots": "index, follow",
+      "bytes": 33376
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-oswaldo-cruz-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-oswaldo-cruz-rj/",
+      "robots": "index, follow",
+      "bytes": 33627
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-paciencia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-paciencia-rj/",
+      "robots": "index, follow",
+      "bytes": 33540
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-padre-miguel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-padre-miguel-rj/",
+      "robots": "index, follow",
+      "bytes": 33615
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-paqueta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-paqueta-rj/",
+      "robots": "index, follow",
+      "bytes": 33444
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-parada-de-lucas-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-parada-de-lucas-rj/",
+      "robots": "index, follow",
+      "bytes": 33770
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-pedra-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-pedra-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 33889
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-piedade-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-piedade-rj/",
+      "robots": "index, follow",
+      "bytes": 33409
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-pilares-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-pilares-rj/",
+      "robots": "index, follow",
+      "bytes": 33419
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-pitangueiras-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-pitangueiras-rj/",
+      "robots": "index, follow",
+      "bytes": 33603
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-quintino-bocaiuva-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-quintino-bocaiuva-rj/",
+      "robots": "index, follow",
+      "bytes": 33822
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-ramos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-ramos-rj/",
+      "robots": "index, follow",
+      "bytes": 33327
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-realengo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-realengo-rj/",
+      "robots": "index, follow",
+      "bytes": 33486
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-ricardo-de-albuquerque-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-ricardo-de-albuquerque-rj/",
+      "robots": "index, follow",
+      "bytes": 34033
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-rocha-miranda-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-rocha-miranda-rj/",
+      "robots": "index, follow",
+      "bytes": 33654
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-santa-cruz-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-santa-cruz-rj/",
+      "robots": "index, follow",
+      "bytes": 33558
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-santa-teresa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-santa-teresa-rj/",
+      "robots": "index, follow",
+      "bytes": 33621
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-santissimo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-santissimo-rj/",
+      "robots": "index, follow",
+      "bytes": 33587
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-sao-conrado-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-sao-conrado-rj/",
+      "robots": "index, follow",
+      "bytes": 33608
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-sao-cristovao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-sao-cristovao-rj/",
+      "robots": "index, follow",
+      "bytes": 33755
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-sao-francisco-xavier-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-sao-francisco-xavier-rj/",
+      "robots": "index, follow",
+      "bytes": 33998
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-senador-camara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-senador-camara-rj/",
+      "robots": "index, follow",
+      "bytes": 33756
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-senador-vasconcelos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-senador-vasconcelos-rj/",
+      "robots": "index, follow",
+      "bytes": 33914
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-sepetiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-sepetiba-rj/",
+      "robots": "index, follow",
+      "bytes": 33450
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-todos-os-santos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-todos-os-santos-rj/",
+      "robots": "index, follow",
+      "bytes": 33764
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-tomas-coelho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-tomas-coelho-rj/",
+      "robots": "index, follow",
+      "bytes": 33646
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-turiacu-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-turiacu-rj/",
+      "robots": "index, follow",
+      "bytes": 33446
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-vargem-grande-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-vargem-grande-rj/",
+      "robots": "index, follow",
+      "bytes": 33668
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-vargem-pequena-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-vargem-pequena-rj/",
+      "robots": "index, follow",
+      "bytes": 33707
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-vaz-lobo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-vaz-lobo-rj/",
+      "robots": "index, follow",
+      "bytes": 33490
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-vicente-de-carvalho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-vicente-de-carvalho-rj/",
+      "robots": "index, follow",
+      "bytes": 33938
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-vigario-geral-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-vigario-geral-rj/",
+      "robots": "index, follow",
+      "bytes": 33701
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-vila-isabel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-vila-isabel-rj/",
+      "robots": "index, follow",
+      "bytes": 33603
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-em-vista-alegre-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-em-vista-alegre-rj/",
+      "robots": "index, follow",
+      "bytes": 33607
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-abolicao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-abolicao-rj/",
+      "robots": "index, follow",
+      "bytes": 33518
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-barra-da-tijuca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-barra-da-tijuca-rj/",
+      "robots": "index, follow",
+      "bytes": 33768
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-barra-olimpica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-barra-olimpica-rj/",
+      "robots": "index, follow",
+      "bytes": 33732
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-cidade-de-deus-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-cidade-de-deus-rj/",
+      "robots": "index, follow",
+      "bytes": 33705
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-cidade-nova-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-cidade-nova-rj/",
+      "robots": "index, follow",
+      "bytes": 33595
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-cidade-universitaria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-cidade-universitaria-rj/",
+      "robots": "index, follow",
+      "bytes": 33988
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-freguesia-da-ilha-do-governador-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-freguesia-da-ilha-do-governador-rj/",
+      "robots": "index, follow",
+      "bytes": 34411
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-freguesia-de-jacarepagua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-freguesia-de-jacarepagua-rj/",
+      "robots": "index, follow",
+      "bytes": 34170
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-gamboa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-gamboa-rj/",
+      "robots": "index, follow",
+      "bytes": 33364
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-gardenia-azul-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-gardenia-azul-rj/",
+      "robots": "index, follow",
+      "bytes": 33691
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-gavea-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-gavea-rj/",
+      "robots": "index, follow",
+      "bytes": 33342
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-gloria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-gloria-rj/",
+      "robots": "index, follow",
+      "bytes": 33395
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-ilha-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-ilha-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 33842
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-lagoa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-lagoa-rj/",
+      "robots": "index, follow",
+      "bytes": 33315
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-lapa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-lapa-rj/",
+      "robots": "index, follow",
+      "bytes": 33290
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-mangueira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-mangueira-rj/",
+      "robots": "index, follow",
+      "bytes": 33495
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-mare-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-mare-rj/",
+      "robots": "index, follow",
+      "bytes": 33317
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-pavuna-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-pavuna-rj/",
+      "robots": "index, follow",
+      "bytes": 33362
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-pechincha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-pechincha-rj/",
+      "robots": "index, follow",
+      "bytes": 33517
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-penha-circular-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-penha-circular-rj/",
+      "robots": "index, follow",
+      "bytes": 33697
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-penha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-penha-rj/",
+      "robots": "index, follow",
+      "bytes": 33337
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-portuguesa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-portuguesa-rj/",
+      "robots": "index, follow",
+      "bytes": 33558
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-praca-da-bandeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-praca-da-bandeira-rj/",
+      "robots": "index, follow",
+      "bytes": 33895
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-praca-seca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-praca-seca-rj/",
+      "robots": "index, follow",
+      "bytes": 33589
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-praia-da-bandeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-praia-da-bandeira-rj/",
+      "robots": "index, follow",
+      "bytes": 33860
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-regiao-central-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-regiao-central-rj/",
+      "robots": "index, follow",
+      "bytes": 22780
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-ribeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-ribeira-rj/",
+      "robots": "index, follow",
+      "bytes": 33439
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-rocinha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-rocinha-rj/",
+      "robots": "index, follow",
+      "bytes": 33395
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-saude-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-saude-rj/",
+      "robots": "index, follow",
+      "bytes": 33370
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-taquara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-taquara-rj/",
+      "robots": "index, follow",
+      "bytes": 33421
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-tijuca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-tijuca-rj/",
+      "robots": "index, follow",
+      "bytes": 33382
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-urca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-urca-rj/",
+      "robots": "index, follow",
+      "bytes": 33264
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-vila-da-penha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-vila-da-penha-rj/",
+      "robots": "index, follow",
+      "bytes": 33676
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-vila-kennedy-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-vila-kennedy-rj/",
+      "robots": "index, follow",
+      "bytes": 33609
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-vila-kosmos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-vila-kosmos-rj/",
+      "robots": "index, follow",
+      "bytes": 33605
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-vila-militar-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-vila-militar-rj/",
+      "robots": "index, follow",
+      "bytes": 33625
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-vila-valqueire-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-vila-valqueire-rj/",
+      "robots": "index, follow",
+      "bytes": 33707
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-zona-norte-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-zona-norte-rj/",
+      "robots": "index, follow",
+      "bytes": 32052
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-zona-oeste-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-zona-oeste-rj/",
+      "robots": "index, follow",
+      "bytes": 26426
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-na-zona-sul-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-na-zona-sul-rj/",
+      "robots": "index, follow",
+      "bytes": 22810
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-alto-da-boa-vista-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-alto-da-boa-vista-rj/",
+      "robots": "index, follow",
+      "bytes": 33856
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-andarai-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-andarai-rj/",
+      "robots": "index, follow",
+      "bytes": 33448
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-anil-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-anil-rj/",
+      "robots": "index, follow",
+      "bytes": 33276
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-argentino-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-argentino-rj/",
+      "robots": "index, follow",
+      "bytes": 33501
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-cachambi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-cachambi-rj/",
+      "robots": "index, follow",
+      "bytes": 33450
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-cacuia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-cacuia-rj/",
+      "robots": "index, follow",
+      "bytes": 33368
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-caju-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-caju-rj/",
+      "robots": "index, follow",
+      "bytes": 33280
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-camorim-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-camorim-rj/",
+      "robots": "index, follow",
+      "bytes": 33429
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-campo-dos-afonsos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-campo-dos-afonsos-rj/",
+      "robots": "index, follow",
+      "bytes": 33850
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-catete-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-catete-rj/",
+      "robots": "index, follow",
+      "bytes": 33356
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-catumbi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-catumbi-rj/",
+      "robots": "index, follow",
+      "bytes": 33407
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-centro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-centro-rj/",
+      "robots": "index, follow",
+      "bytes": 33374
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-colegio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-colegio-rj/",
+      "robots": "index, follow",
+      "bytes": 33446
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-complexo-do-alemao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-complexo-do-alemao-rj/",
+      "robots": "index, follow",
+      "bytes": 33912
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-cosme-velho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-cosme-velho-rj/",
+      "robots": "index, follow",
+      "bytes": 33581
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-encantado-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-encantado-rj/",
+      "robots": "index, follow",
+      "bytes": 33511
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-engenho-da-rainha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-engenho-da-rainha-rj/",
+      "robots": "index, follow",
+      "bytes": 33860
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-engenho-de-dentro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-engenho-de-dentro-rj/",
+      "robots": "index, follow",
+      "bytes": 33850
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-engenho-novo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-engenho-novo-rj/",
+      "robots": "index, follow",
+      "bytes": 33659
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-estacio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-estacio-rj/",
+      "robots": "index, follow",
+      "bytes": 33442
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-flamengo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-flamengo-rj/",
+      "robots": "index, follow",
+      "bytes": 33432
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-galeao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-galeao-rj/",
+      "robots": "index, follow",
+      "bytes": 33399
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-grajau-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-grajau-rj/",
+      "robots": "index, follow",
+      "bytes": 33405
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-humaita-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-humaita-rj/",
+      "robots": "index, follow",
+      "bytes": 33428
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-itanhanga-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-itanhanga-rj/",
+      "robots": "index, follow",
+      "bytes": 33538
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jabour-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jabour-rj/",
+      "robots": "index, follow",
+      "bytes": 33380
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jacare-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jacare-rj/",
+      "robots": "index, follow",
+      "bytes": 33415
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jacarezinho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jacarezinho-rj/",
+      "robots": "index, follow",
+      "bytes": 33603
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jardim-america-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jardim-america-rj/",
+      "robots": "index, follow",
+      "bytes": 33746
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jardim-botanico-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jardim-botanico-rj/",
+      "robots": "index, follow",
+      "bytes": 33755
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jardim-carioca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jardim-carioca-rj/",
+      "robots": "index, follow",
+      "bytes": 33715
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jardim-guanabara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jardim-guanabara-rj/",
+      "robots": "index, follow",
+      "bytes": 33807
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-jardim-sulacap-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-jardim-sulacap-rj/",
+      "robots": "index, follow",
+      "bytes": 33689
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-joa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-joa-rj/",
+      "robots": "index, follow",
+      "bytes": 33290
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-leblon-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-leblon-rj/",
+      "robots": "index, follow",
+      "bytes": 33344
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-leme-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-leme-rj/",
+      "robots": "index, follow",
+      "bytes": 33272
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-maracana-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-maracana-rj/",
+      "robots": "index, follow",
+      "bytes": 33503
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-meier-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-meier-rj/",
+      "robots": "index, follow",
+      "bytes": 33356
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-monero-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-monero-rj/",
+      "robots": "index, follow",
+      "bytes": 33399
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-parque-anchieta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-parque-anchieta-rj/",
+      "robots": "index, follow",
+      "bytes": 33756
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-parque-columbia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-parque-columbia-rj/",
+      "robots": "index, follow",
+      "bytes": 33773
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-recreio-dos-bandeirantes-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-recreio-dos-bandeirantes-rj/",
+      "robots": "index, follow",
+      "bytes": 34129
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-riachuelo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-riachuelo-rj/",
+      "robots": "index, follow",
+      "bytes": 33495
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-rio-comprido-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-rio-comprido-rj/",
+      "robots": "index, follow",
+      "bytes": 33621
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-rocha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-rocha-rj/",
+      "robots": "index, follow",
+      "bytes": 33335
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-sampaio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-sampaio-rj/",
+      "robots": "index, follow",
+      "bytes": 33435
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-santo-cristo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-santo-cristo-rj/",
+      "robots": "index, follow",
+      "bytes": 33623
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-tanque-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-tanque-rj/",
+      "robots": "index, follow",
+      "bytes": 33366
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-taua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-taua-rj/",
+      "robots": "index, follow",
+      "bytes": 33313
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-vasco-da-gama-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-vasco-da-gama-rj/",
+      "robots": "index, follow",
+      "bytes": 33672
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-vidigal-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-vidigal-rj/",
+      "robots": "index, follow",
+      "bytes": 33393
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-no-zumbi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-no-zumbi-rj/",
+      "robots": "index, follow",
+      "bytes": 33329
+    },
+    {
+      "url": "https://mudancasnorj.com.br/frete-nos-bancarios-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/frete-nos-bancarios-rj/",
+      "robots": "index, follow",
+      "bytes": 33579
+    },
+    {
+      "url": "https://mudancasnorj.com.br/fretes-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/fretes-rj/",
+      "robots": "index, follow",
+      "bytes": 33562
+    },
+    {
+      "url": "https://mudancasnorj.com.br/guarda-moveis-rio-de-janeiro/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/guarda-moveis-rio-de-janeiro/",
+      "robots": "index, follow",
+      "bytes": 25887
+    },
+    {
+      "url": "https://mudancasnorj.com.br/montagem-e-desmontagem-de-moveis-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/montagem-e-desmontagem-de-moveis-rj/",
+      "robots": "index, follow",
+      "bytes": 25281
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-comercial-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-comercial-rj/",
+      "robots": "index, follow",
+      "bytes": 25524
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-de-equipamentos-medicos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-de-equipamentos-medicos-rj/",
+      "robots": "index, follow",
+      "bytes": 25841
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-de-obras-de-arte-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-de-obras-de-arte-rj/",
+      "robots": "index, follow",
+      "bytes": 25672
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-acari-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-acari-rj/",
+      "robots": "index, follow",
+      "bytes": 40775
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-agua-santa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-agua-santa-rj/",
+      "robots": "index, follow",
+      "bytes": 41076
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-anchieta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-anchieta-rj/",
+      "robots": "index, follow",
+      "bytes": 40865
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-bangu-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-bangu-rj/",
+      "robots": "index, follow",
+      "bytes": 40762
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-barra-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-barra-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 41395
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-barros-filho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-barros-filho-rj/",
+      "robots": "index, follow",
+      "bytes": 41131
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-benfica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-benfica-rj/",
+      "robots": "index, follow",
+      "bytes": 40796
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-bento-ribeiro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-bento-ribeiro-rj/",
+      "robots": "index, follow",
+      "bytes": 41136
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-bonsucesso-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-bonsucesso-rj/",
+      "robots": "index, follow",
+      "bytes": 41017
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-botafogo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-botafogo-rj/",
+      "robots": "index, follow",
+      "bytes": 40879
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-bras-de-pina-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-bras-de-pina-rj/",
+      "robots": "index, follow",
+      "bytes": 41170
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-campinho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-campinho-rj/",
+      "robots": "index, follow",
+      "bytes": 40901
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-campo-grande-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-campo-grande-rj/",
+      "robots": "index, follow",
+      "bytes": 41081
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-cascadura-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-cascadura-rj/",
+      "robots": "index, follow",
+      "bytes": 40962
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-cavalcanti-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-cavalcanti-rj/",
+      "robots": "index, follow",
+      "bytes": 41033
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-cocota-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-cocota-rj/",
+      "robots": "index, follow",
+      "bytes": 40826
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-coelho-neto-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-coelho-neto-rj/",
+      "robots": "index, follow",
+      "bytes": 41032
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-copacabana-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-copacabana-rj/",
+      "robots": "index, follow",
+      "bytes": 40999
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-cordovil-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-cordovil-rj/",
+      "robots": "index, follow",
+      "bytes": 40907
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-cosmos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-cosmos-rj/",
+      "robots": "index, follow",
+      "bytes": 40815
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-costa-barros-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-costa-barros-rj/",
+      "robots": "index, follow",
+      "bytes": 41093
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-curicica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-curicica-rj/",
+      "robots": "index, follow",
+      "bytes": 40905
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-del-castilho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-del-castilho-rj/",
+      "robots": "index, follow",
+      "bytes": 41123
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-deodoro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-deodoro-rj/",
+      "robots": "index, follow",
+      "bytes": 40899
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-engenheiro-leal-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-engenheiro-leal-rj/",
+      "robots": "index, follow",
+      "bytes": 41272
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-gericino-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-gericino-rj/",
+      "robots": "index, follow",
+      "bytes": 40932
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-grumari-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-grumari-rj/",
+      "robots": "index, follow",
+      "bytes": 40878
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-guadalupe-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-guadalupe-rj/",
+      "robots": "index, follow",
+      "bytes": 40926
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 40976
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-higienopolis-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-higienopolis-rj/",
+      "robots": "index, follow",
+      "bytes": 41118
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-honorio-gurgel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-honorio-gurgel-rj/",
+      "robots": "index, follow",
+      "bytes": 41212
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-inhauma-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-inhauma-rj/",
+      "robots": "index, follow",
+      "bytes": 40905
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-inhoaiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-inhoaiba-rj/",
+      "robots": "index, follow",
+      "bytes": 40936
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-ipanema-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-ipanema-rj/",
+      "robots": "index, follow",
+      "bytes": 40874
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-iraja-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-iraja-rj/",
+      "robots": "index, follow",
+      "bytes": 40813
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-jacarepagua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-jacarepagua-rj/",
+      "robots": "index, follow",
+      "bytes": 41107
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-laranjeiras-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-laranjeiras-rj/",
+      "robots": "index, follow",
+      "bytes": 41040
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-lins-de-vasconcelos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-lins-de-vasconcelos-rj/",
+      "robots": "index, follow",
+      "bytes": 41470
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-madureira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-madureira-rj/",
+      "robots": "index, follow",
+      "bytes": 40958
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-magalhaes-bastos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-magalhaes-bastos-rj/",
+      "robots": "index, follow",
+      "bytes": 41342
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-marechal-hermes-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-marechal-hermes-rj/",
+      "robots": "index, follow",
+      "bytes": 41265
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-maria-da-graca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-maria-da-graca-rj/",
+      "robots": "index, follow",
+      "bytes": 41262
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-olaria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-olaria-rj/",
+      "robots": "index, follow",
+      "bytes": 40833
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-oswaldo-cruz-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-oswaldo-cruz-rj/",
+      "robots": "index, follow",
+      "bytes": 41139
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-paciencia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-paciencia-rj/",
+      "robots": "index, follow",
+      "bytes": 41001
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-padre-miguel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-padre-miguel-rj/",
+      "robots": "index, follow",
+      "bytes": 41123
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-parada-de-lucas-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-parada-de-lucas-rj/",
+      "robots": "index, follow",
+      "bytes": 41282
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-pedra-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-pedra-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 41425
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-piedade-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-piedade-rj/",
+      "robots": "index, follow",
+      "bytes": 40874
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-pilares-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-pilares-rj/",
+      "robots": "index, follow",
+      "bytes": 40875
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-pitangueiras-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-pitangueiras-rj/",
+      "robots": "index, follow",
+      "bytes": 41075
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-quintino-bocaiuva-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-quintino-bocaiuva-rj/",
+      "robots": "index, follow",
+      "bytes": 41351
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-ramos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-ramos-rj/",
+      "robots": "index, follow",
+      "bytes": 40773
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-realengo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-realengo-rj/",
+      "robots": "index, follow",
+      "bytes": 40939
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-ricardo-de-albuquerque-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-ricardo-de-albuquerque-rj/",
+      "robots": "index, follow",
+      "bytes": 41583
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-rocha-miranda-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-rocha-miranda-rj/",
+      "robots": "index, follow",
+      "bytes": 41167
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-santa-cruz-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-santa-cruz-rj/",
+      "robots": "index, follow",
+      "bytes": 41027
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-santa-teresa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-santa-teresa-rj/",
+      "robots": "index, follow",
+      "bytes": 41101
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-santissimo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-santissimo-rj/",
+      "robots": "index, follow",
+      "bytes": 41050
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-sao-conrado-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-sao-conrado-rj/",
+      "robots": "index, follow",
+      "bytes": 41085
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-sao-cristovao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-sao-cristovao-rj/",
+      "robots": "index, follow",
+      "bytes": 41236
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-sao-francisco-xavier-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-sao-francisco-xavier-rj/",
+      "robots": "index, follow",
+      "bytes": 41498
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-senador-camara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-senador-camara-rj/",
+      "robots": "index, follow",
+      "bytes": 41236
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-senador-vasconcelos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-senador-vasconcelos-rj/",
+      "robots": "index, follow",
+      "bytes": 41414
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-sepetiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-sepetiba-rj/",
+      "robots": "index, follow",
+      "bytes": 40863
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-todos-os-santos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-todos-os-santos-rj/",
+      "robots": "index, follow",
+      "bytes": 41275
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-tomas-coelho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-tomas-coelho-rj/",
+      "robots": "index, follow",
+      "bytes": 41118
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-turiacu-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-turiacu-rj/",
+      "robots": "index, follow",
+      "bytes": 40902
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-vargem-grande-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-vargem-grande-rj/",
+      "robots": "index, follow",
+      "bytes": 41184
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-vargem-pequena-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-vargem-pequena-rj/",
+      "robots": "index, follow",
+      "bytes": 41225
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-vaz-lobo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-vaz-lobo-rj/",
+      "robots": "index, follow",
+      "bytes": 40935
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-vicente-de-carvalho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-vicente-de-carvalho-rj/",
+      "robots": "index, follow",
+      "bytes": 41478
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-vigario-geral-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-vigario-geral-rj/",
+      "robots": "index, follow",
+      "bytes": 41217
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-vila-isabel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-vila-isabel-rj/",
+      "robots": "index, follow",
+      "bytes": 41080
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-em-vista-alegre-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-em-vista-alegre-rj/",
+      "robots": "index, follow",
+      "bytes": 41079
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-exclusiva-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-exclusiva-rj/",
+      "robots": "index, follow",
+      "bytes": 25599
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-interestadual-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-interestadual-rj/",
+      "robots": "index, follow",
+      "bytes": 25256
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-abolicao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-abolicao-rj/",
+      "robots": "index, follow",
+      "bytes": 40971
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-barra-da-tijuca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-barra-da-tijuca-rj/",
+      "robots": "index, follow",
+      "bytes": 41279
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-barra-olimpica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-barra-olimpica-rj/",
+      "robots": "index, follow",
+      "bytes": 41212
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-cidade-nova-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-cidade-nova-rj/",
+      "robots": "index, follow",
+      "bytes": 41035
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-cidade-universitaria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-cidade-universitaria-rj/",
+      "robots": "index, follow",
+      "bytes": 41532
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-freguesia-de-jacarepagua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-freguesia-de-jacarepagua-rj/",
+      "robots": "index, follow",
+      "bytes": 41736
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-freguesia-ilha-do-governador-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-freguesia-ilha-do-governador-rj/",
+      "robots": "index, follow",
+      "bytes": 42028
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-gamboa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-gamboa-rj/",
+      "robots": "index, follow",
+      "bytes": 40789
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-gardenia-azul-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-gardenia-azul-rj/",
+      "robots": "index, follow",
+      "bytes": 41204
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-gavea-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-gavea-rj/",
+      "robots": "index, follow",
+      "bytes": 40788
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-gloria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-gloria-rj/",
+      "robots": "index, follow",
+      "bytes": 40820
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-ilha-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-ilha-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 41330
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-lagoa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-lagoa-rj/",
+      "robots": "index, follow",
+      "bytes": 40732
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-lapa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-lapa-rj/",
+      "robots": "index, follow",
+      "bytes": 40695
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-pavuna-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-pavuna-rj/",
+      "robots": "index, follow",
+      "bytes": 40779
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-pechincha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-pechincha-rj/",
+      "robots": "index, follow",
+      "bytes": 40978
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-penha-circular-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-penha-circular-rj/",
+      "robots": "index, follow",
+      "bytes": 41215
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-penha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-penha-rj/",
+      "robots": "index, follow",
+      "bytes": 40754
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-portuguesa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-portuguesa-rj/",
+      "robots": "index, follow",
+      "bytes": 41027
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-praca-da-bandeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-praca-da-bandeira-rj/",
+      "robots": "index, follow",
+      "bytes": 41383
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-praca-seca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-praca-seca-rj/",
+      "robots": "index, follow",
+      "bytes": 41018
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-praia-da-bandeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-praia-da-bandeira-rj/",
+      "robots": "index, follow",
+      "bytes": 41388
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-ribeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-ribeira-rj/",
+      "robots": "index, follow",
+      "bytes": 40895
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-saude-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-saude-rj/",
+      "robots": "index, follow",
+      "bytes": 40755
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-taquara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-taquara-rj/",
+      "robots": "index, follow",
+      "bytes": 40846
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-tijuca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-tijuca-rj/",
+      "robots": "index, follow",
+      "bytes": 44220
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-urca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-urca-rj/",
+      "robots": "index, follow",
+      "bytes": 40703
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-vila-da-penha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-vila-da-penha-rj/",
+      "robots": "index, follow",
+      "bytes": 41192
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-vila-kosmos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-vila-kosmos-rj/",
+      "robots": "index, follow",
+      "bytes": 41082
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-vila-militar-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-vila-militar-rj/",
+      "robots": "index, follow",
+      "bytes": 41133
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-na-vila-valqueire-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-na-vila-valqueire-rj/",
+      "robots": "index, follow",
+      "bytes": 41171
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-alto-da-boa-vista-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-alto-da-boa-vista-rj/",
+      "robots": "index, follow",
+      "bytes": 41385
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-andarai-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-andarai-rj/",
+      "robots": "index, follow",
+      "bytes": 40873
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-anil-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-anil-rj/",
+      "robots": "index, follow",
+      "bytes": 40713
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-argentino-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-argentino-rj/",
+      "robots": "index, follow",
+      "bytes": 40955
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-cachambi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-cachambi-rj/",
+      "robots": "index, follow",
+      "bytes": 40863
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-cacuia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-cacuia-rj/",
+      "robots": "index, follow",
+      "bytes": 40815
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-caju-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-caju-rj/",
+      "robots": "index, follow",
+      "bytes": 40685
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-camorim-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-camorim-rj/",
+      "robots": "index, follow",
+      "bytes": 40854
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-campo-dos-afonsos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-campo-dos-afonsos-rj/",
+      "robots": "index, follow",
+      "bytes": 41378
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-catete-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-catete-rj/",
+      "robots": "index, follow",
+      "bytes": 40773
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-catumbi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-catumbi-rj/",
+      "robots": "index, follow",
+      "bytes": 40840
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-centro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-centro-rj/",
+      "robots": "index, follow",
+      "bytes": 40789
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-colegio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-colegio-rj/",
+      "robots": "index, follow",
+      "bytes": 40902
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-cosme-velho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-cosme-velho-rj/",
+      "robots": "index, follow",
+      "bytes": 41053
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-encantado-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-encantado-rj/",
+      "robots": "index, follow",
+      "bytes": 40972
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-engenho-da-rainha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-engenho-da-rainha-rj/",
+      "robots": "index, follow",
+      "bytes": 41388
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-engenho-de-dentro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-engenho-de-dentro-rj/",
+      "robots": "index, follow",
+      "bytes": 41378
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-engenho-novo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-engenho-novo-rj/",
+      "robots": "index, follow",
+      "bytes": 41168
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-estacio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-estacio-rj/",
+      "robots": "index, follow",
+      "bytes": 40866
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-flamengo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-flamengo-rj/",
+      "robots": "index, follow",
+      "bytes": 40845
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-galeao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-galeao-rj/",
+      "robots": "index, follow",
+      "bytes": 40856
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-grajau-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-grajau-rj/",
+      "robots": "index, follow",
+      "bytes": 40862
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-humaita-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-humaita-rj/",
+      "robots": "index, follow",
+      "bytes": 40893
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-itanhanga-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-itanhanga-rj/",
+      "robots": "index, follow",
+      "bytes": 40959
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-jacare-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-jacare-rj/",
+      "robots": "index, follow",
+      "bytes": 40862
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-jardim-america-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-jardim-america-rj/",
+      "robots": "index, follow",
+      "bytes": 41266
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-jardim-botanico-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-jardim-botanico-rj/",
+      "robots": "index, follow",
+      "bytes": 41267
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-jardim-carioca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-jardim-carioca-rj/",
+      "robots": "index, follow",
+      "bytes": 41233
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-jardim-guanabara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-jardim-guanabara-rj/",
+      "robots": "index, follow",
+      "bytes": 41287
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-jardim-sulacap-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-jardim-sulacap-rj/",
+      "robots": "index, follow",
+      "bytes": 41209
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-joa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-joa-rj/",
+      "robots": "index, follow",
+      "bytes": 40731
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-leblon-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-leblon-rj/",
+      "robots": "index, follow",
+      "bytes": 40791
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-leme-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-leme-rj/",
+      "robots": "index, follow",
+      "bytes": 40721
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-maracana-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-maracana-rj/",
+      "robots": "index, follow",
+      "bytes": 40956
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-meier-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-meier-rj/",
+      "robots": "index, follow",
+      "bytes": 40773
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-monero-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-monero-rj/",
+      "robots": "index, follow",
+      "bytes": 40856
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-parque-anchieta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-parque-anchieta-rj/",
+      "robots": "index, follow",
+      "bytes": 41228
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-parque-columbia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-parque-columbia-rj/",
+      "robots": "index, follow",
+      "bytes": 41285
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-recreio-dos-bandeirantes-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-recreio-dos-bandeirantes-rj/",
+      "robots": "index, follow",
+      "bytes": 41655
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-riachuelo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-riachuelo-rj/",
+      "robots": "index, follow",
+      "bytes": 40956
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-rio-comprido-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-rio-comprido-rj/",
+      "robots": "index, follow",
+      "bytes": 41061
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-rocha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-rocha-rj/",
+      "robots": "index, follow",
+      "bytes": 40781
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-sampaio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-sampaio-rj/",
+      "robots": "index, follow",
+      "bytes": 40891
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-santo-cristo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-santo-cristo-rj/",
+      "robots": "index, follow",
+      "bytes": 41099
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-tanque-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-tanque-rj/",
+      "robots": "index, follow",
+      "bytes": 40813
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-taua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-taua-rj/",
+      "robots": "index, follow",
+      "bytes": 40750
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-vasco-da-gama-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-vasco-da-gama-rj/",
+      "robots": "index, follow",
+      "bytes": 41112
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-no-zumbi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-no-zumbi-rj/",
+      "robots": "index, follow",
+      "bytes": 40782
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-nos-bancarios-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-nos-bancarios-rj/",
+      "robots": "index, follow",
+      "bytes": 41040
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-para-idosos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-para-idosos-rj/",
+      "robots": "index, follow",
+      "bytes": 25779
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-acari-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-acari-rj/",
+      "robots": "index, follow",
+      "bytes": 34172
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-agua-santa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-agua-santa-rj/",
+      "robots": "index, follow",
+      "bytes": 34561
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-anchieta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-anchieta-rj/",
+      "robots": "index, follow",
+      "bytes": 34354
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-bangu-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-bangu-rj/",
+      "robots": "index, follow",
+      "bytes": 34237
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-barra-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-barra-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 34995
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-barros-filho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-barros-filho-rj/",
+      "robots": "index, follow",
+      "bytes": 34637
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-benfica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-benfica-rj/",
+      "robots": "index, follow",
+      "bytes": 34323
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-bento-ribeiro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-bento-ribeiro-rj/",
+      "robots": "index, follow",
+      "bytes": 34697
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-bonsucesso-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-bonsucesso-rj/",
+      "robots": "index, follow",
+      "bytes": 34531
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-botafogo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-botafogo-rj/",
+      "robots": "index, follow",
+      "bytes": 34372
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-bras-de-pina-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-bras-de-pina-rj/",
+      "robots": "index, follow",
+      "bytes": 34679
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-campinho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-campinho-rj/",
+      "robots": "index, follow",
+      "bytes": 34368
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-campo-grande-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-campo-grande-rj/",
+      "robots": "index, follow",
+      "bytes": 35579
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-cascadura-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-cascadura-rj/",
+      "robots": "index, follow",
+      "bytes": 34478
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-cavalcanti-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-cavalcanti-rj/",
+      "robots": "index, follow",
+      "bytes": 34497
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-cocota-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-cocota-rj/",
+      "robots": "index, follow",
+      "bytes": 34296
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-coelho-neto-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-coelho-neto-rj/",
+      "robots": "index, follow",
+      "bytes": 34568
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-copacabana-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-copacabana-rj/",
+      "robots": "index, follow",
+      "bytes": 34455
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-cordovil-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-cordovil-rj/",
+      "robots": "index, follow",
+      "bytes": 34364
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-cosmos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-cosmos-rj/",
+      "robots": "index, follow",
+      "bytes": 34269
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-costa-barros-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-costa-barros-rj/",
+      "robots": "index, follow",
+      "bytes": 34625
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-curicica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-curicica-rj/",
+      "robots": "index, follow",
+      "bytes": 34375
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-del-castilho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-del-castilho-rj/",
+      "robots": "index, follow",
+      "bytes": 34629
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-deodoro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-deodoro-rj/",
+      "robots": "index, follow",
+      "bytes": 34301
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-engenheiro-leal-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-engenheiro-leal-rj/",
+      "robots": "index, follow",
+      "bytes": 34862
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-gericino-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-gericino-rj/",
+      "robots": "index, follow",
+      "bytes": 34423
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-grumari-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-grumari-rj/",
+      "robots": "index, follow",
+      "bytes": 34313
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-guadalupe-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-guadalupe-rj/",
+      "robots": "index, follow",
+      "bytes": 34430
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 34447
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-higienopolis-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-higienopolis-rj/",
+      "robots": "index, follow",
+      "bytes": 34669
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-honorio-gurgel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-honorio-gurgel-rj/",
+      "robots": "index, follow",
+      "bytes": 34783
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-ingleses-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-ingleses-rj/",
+      "robots": "index, follow",
+      "bytes": 34350
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-inhauma-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-inhauma-rj/",
+      "robots": "index, follow",
+      "bytes": 34376
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-inhoaiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-inhoaiba-rj/",
+      "robots": "index, follow",
+      "bytes": 34399
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-ipanema-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-ipanema-rj/",
+      "robots": "index, follow",
+      "bytes": 34282
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-iraja-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-iraja-rj/",
+      "robots": "index, follow",
+      "bytes": 34220
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-jacarepagua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-jacarepagua-rj/",
+      "robots": "index, follow",
+      "bytes": 34589
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-laranjeiras-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-laranjeiras-rj/",
+      "robots": "index, follow",
+      "bytes": 34582
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-lins-de-vasconcelos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-lins-de-vasconcelos-rj/",
+      "robots": "index, follow",
+      "bytes": 35066
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-madureira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-madureira-rj/",
+      "robots": "index, follow",
+      "bytes": 34428
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-magalhaes-bastos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-magalhaes-bastos-rj/",
+      "robots": "index, follow",
+      "bytes": 34915
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-manguinhos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-manguinhos-rj/",
+      "robots": "index, follow",
+      "bytes": 34475
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-marechal-hermes-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-marechal-hermes-rj/",
+      "robots": "index, follow",
+      "bytes": 34832
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-maria-da-graca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-maria-da-graca-rj/",
+      "robots": "index, follow",
+      "bytes": 34845
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-olaria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-olaria-rj/",
+      "robots": "index, follow",
+      "bytes": 34258
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-oswaldo-cruz-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-oswaldo-cruz-rj/",
+      "robots": "index, follow",
+      "bytes": 34643
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-paciencia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-paciencia-rj/",
+      "robots": "index, follow",
+      "bytes": 34459
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-padre-miguel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-padre-miguel-rj/",
+      "robots": "index, follow",
+      "bytes": 34656
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-paqueta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-paqueta-rj/",
+      "robots": "index, follow",
+      "bytes": 34335
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-parada-de-lucas-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-parada-de-lucas-rj/",
+      "robots": "index, follow",
+      "bytes": 34884
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-pedra-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-pedra-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 35061
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-piedade-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-piedade-rj/",
+      "robots": "index, follow",
+      "bytes": 34290
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-pilares-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-pilares-rj/",
+      "robots": "index, follow",
+      "bytes": 34310
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-pitangueiras-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-pitangueiras-rj/",
+      "robots": "index, follow",
+      "bytes": 34605
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-quintino-bocaiuva-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-quintino-bocaiuva-rj/",
+      "robots": "index, follow",
+      "bytes": 34916
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-ramos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-ramos-rj/",
+      "robots": "index, follow",
+      "bytes": 34190
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-realengo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-realengo-rj/",
+      "robots": "index, follow",
+      "bytes": 34371
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-ricardo-de-albuquerque-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-ricardo-de-albuquerque-rj/",
+      "robots": "index, follow",
+      "bytes": 35243
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-rocha-miranda-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-rocha-miranda-rj/",
+      "robots": "index, follow",
+      "bytes": 34673
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-santa-cruz-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-santa-cruz-rj/",
+      "robots": "index, follow",
+      "bytes": 34528
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-santa-teresa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-santa-teresa-rj/",
+      "robots": "index, follow",
+      "bytes": 34662
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-santissimo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-santissimo-rj/",
+      "robots": "index, follow",
+      "bytes": 34602
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-sao-conrado-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-sao-conrado-rj/",
+      "robots": "index, follow",
+      "bytes": 34600
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-sao-cristovao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-sao-cristovao-rj/",
+      "robots": "index, follow",
+      "bytes": 34774
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-sao-francisco-xavier-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-sao-francisco-xavier-rj/",
+      "robots": "index, follow",
+      "bytes": 35183
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-senador-camara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-senador-camara-rj/",
+      "robots": "index, follow",
+      "bytes": 34790
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-senador-vasconcelos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-senador-vasconcelos-rj/",
+      "robots": "index, follow",
+      "bytes": 35069
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-sepetiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-sepetiba-rj/",
+      "robots": "index, follow",
+      "bytes": 34363
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-todos-os-santos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-todos-os-santos-rj/",
+      "robots": "index, follow",
+      "bytes": 34822
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-tomas-coelho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-tomas-coelho-rj/",
+      "robots": "index, follow",
+      "bytes": 34677
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-turiacu-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-turiacu-rj/",
+      "robots": "index, follow",
+      "bytes": 34388
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-vargem-grande-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-vargem-grande-rj/",
+      "robots": "index, follow",
+      "bytes": 34664
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-vargem-pequena-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-vargem-pequena-rj/",
+      "robots": "index, follow",
+      "bytes": 34748
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-vaz-lobo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-vaz-lobo-rj/",
+      "robots": "index, follow",
+      "bytes": 34378
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-vicente-de-carvalho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-vicente-de-carvalho-rj/",
+      "robots": "index, follow",
+      "bytes": 35078
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-vigario-geral-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-vigario-geral-rj/",
+      "robots": "index, follow",
+      "bytes": 34731
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-vila-isabel-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-vila-isabel-rj/",
+      "robots": "index, follow",
+      "bytes": 34620
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-em-vista-alegre-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-em-vista-alegre-rj/",
+      "robots": "index, follow",
+      "bytes": 34611
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-abolicao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-abolicao-rj/",
+      "robots": "index, follow",
+      "bytes": 34480
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-barra-da-tijuca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-barra-da-tijuca-rj/",
+      "robots": "index, follow",
+      "bytes": 34831
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-barra-olimpica-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-barra-olimpica-rj/",
+      "robots": "index, follow",
+      "bytes": 34800
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-cidade-de-deus-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-cidade-de-deus-rj/",
+      "robots": "index, follow",
+      "bytes": 34816
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-cidade-nova-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-cidade-nova-rj/",
+      "robots": "index, follow",
+      "bytes": 34571
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-cidade-universitaria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-cidade-universitaria-rj/",
+      "robots": "index, follow",
+      "bytes": 35135
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-freguesia-de-jacarepagua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-freguesia-de-jacarepagua-rj/",
+      "robots": "index, follow",
+      "bytes": 35443
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-freguesia-ilha-do-governador-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-freguesia-ilha-do-governador-rj/",
+      "robots": "index, follow",
+      "bytes": 35687
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-gamboa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-gamboa-rj/",
+      "robots": "index, follow",
+      "bytes": 34225
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-gardenia-azul-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-gardenia-azul-rj/",
+      "robots": "index, follow",
+      "bytes": 34722
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-gavea-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-gavea-rj/",
+      "robots": "index, follow",
+      "bytes": 34242
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-gloria-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-gloria-rj/",
+      "robots": "index, follow",
+      "bytes": 34273
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-ilha-de-guaratiba-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-ilha-de-guaratiba-rj/",
+      "robots": "index, follow",
+      "bytes": 34979
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-lagoa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-lagoa-rj/",
+      "robots": "index, follow",
+      "bytes": 34172
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-lapa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-lapa-rj/",
+      "robots": "index, follow",
+      "bytes": 34097
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-mangueira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-mangueira-rj/",
+      "robots": "index, follow",
+      "bytes": 34463
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-mare-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-mare-rj/",
+      "robots": "index, follow",
+      "bytes": 34168
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-pavuna-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-pavuna-rj/",
+      "robots": "index, follow",
+      "bytes": 34238
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-pechincha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-pechincha-rj/",
+      "robots": "index, follow",
+      "bytes": 34433
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-penha-circular-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-penha-circular-rj/",
+      "robots": "index, follow",
+      "bytes": 34777
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-penha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-penha-rj/",
+      "robots": "index, follow",
+      "bytes": 34212
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-portuguesa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-portuguesa-rj/",
+      "robots": "index, follow",
+      "bytes": 34517
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-praca-da-bandeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-praca-da-bandeira-rj/",
+      "robots": "index, follow",
+      "bytes": 35048
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-praca-seca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-praca-seca-rj/",
+      "robots": "index, follow",
+      "bytes": 34554
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-praia-da-bandeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-praia-da-bandeira-rj/",
+      "robots": "index, follow",
+      "bytes": 34942
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-regiao-central-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-regiao-central-rj/",
+      "robots": "index, follow",
+      "bytes": 18789
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-ribeira-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-ribeira-rj/",
+      "robots": "index, follow",
+      "bytes": 34370
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-rocinha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-rocinha-rj/",
+      "robots": "index, follow",
+      "bytes": 34292
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-saude-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-saude-rj/",
+      "robots": "index, follow",
+      "bytes": 34223
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-taquara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-taquara-rj/",
+      "robots": "index, follow",
+      "bytes": 34355
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-tijuca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-tijuca-rj/",
+      "robots": "index, follow",
+      "bytes": 34264
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-urca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-urca-rj/",
+      "robots": "index, follow",
+      "bytes": 34092
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-da-penha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-da-penha-rj/",
+      "robots": "index, follow",
+      "bytes": 34699
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-kennedy-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-kennedy-rj/",
+      "robots": "index, follow",
+      "bytes": 34624
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-kosmos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-kosmos-rj/",
+      "robots": "index, follow",
+      "bytes": 34578
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-militar-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-militar-rj/",
+      "robots": "index, follow",
+      "bytes": 34650
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-valqueire-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-vila-valqueire-rj/",
+      "robots": "index, follow",
+      "bytes": 34764
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-zona-norte-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-zona-norte-rj/",
+      "robots": "index, follow",
+      "bytes": 29836
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-zona-oeste-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-zona-oeste-rj/",
+      "robots": "index, follow",
+      "bytes": 22953
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-na-zona-sul-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-na-zona-sul-rj/",
+      "robots": "index, follow",
+      "bytes": 18601
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-alto-da-boa-vista-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-alto-da-boa-vista-rj/",
+      "robots": "index, follow",
+      "bytes": 34960
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-andarai-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-andarai-rj/",
+      "robots": "index, follow",
+      "bytes": 34384
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-anil-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-anil-rj/",
+      "robots": "index, follow",
+      "bytes": 34135
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-argentino-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-argentino-rj/",
+      "robots": "index, follow",
+      "bytes": 34428
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-cachambi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-cachambi-rj/",
+      "robots": "index, follow",
+      "bytes": 34356
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-cacuia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-cacuia-rj/",
+      "robots": "index, follow",
+      "bytes": 34234
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-caju-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-caju-rj/",
+      "robots": "index, follow",
+      "bytes": 34113
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-camorim-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-camorim-rj/",
+      "robots": "index, follow",
+      "bytes": 34329
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-campo-dos-afonsos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-campo-dos-afonsos-rj/",
+      "robots": "index, follow",
+      "bytes": 35009
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-catete-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-catete-rj/",
+      "robots": "index, follow",
+      "bytes": 34224
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-catumbi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-catumbi-rj/",
+      "robots": "index, follow",
+      "bytes": 34275
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-centro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-centro-rj/",
+      "robots": "index, follow",
+      "bytes": 34229
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-colegio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-colegio-rj/",
+      "robots": "index, follow",
+      "bytes": 34382
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-complexo-do-alemao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-complexo-do-alemao-rj/",
+      "robots": "index, follow",
+      "bytes": 35050
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-cosme-velho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-cosme-velho-rj/",
+      "robots": "index, follow",
+      "bytes": 34548
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-encantado-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-encantado-rj/",
+      "robots": "index, follow",
+      "bytes": 34454
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-engenho-da-rainha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-engenho-da-rainha-rj/",
+      "robots": "index, follow",
+      "bytes": 34952
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-engenho-de-dentro-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-engenho-de-dentro-rj/",
+      "robots": "index, follow",
+      "bytes": 34952
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-engenho-novo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-engenho-novo-rj/",
+      "robots": "index, follow",
+      "bytes": 34660
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-estacio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-estacio-rj/",
+      "robots": "index, follow",
+      "bytes": 34351
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-flamengo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-flamengo-rj/",
+      "robots": "index, follow",
+      "bytes": 34348
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-galeao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-galeao-rj/",
+      "robots": "index, follow",
+      "bytes": 34332
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-grajau-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-grajau-rj/",
+      "robots": "index, follow",
+      "bytes": 34272
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-humaita-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-humaita-rj/",
+      "robots": "index, follow",
+      "bytes": 34318
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-itanhanga-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-itanhanga-rj/",
+      "robots": "index, follow",
+      "bytes": 34493
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jabour-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jabour-rj/",
+      "robots": "index, follow",
+      "bytes": 34259
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jacare-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jacare-rj/",
+      "robots": "index, follow",
+      "bytes": 34286
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jacarezinho-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jacarezinho-rj/",
+      "robots": "index, follow",
+      "bytes": 34584
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-america-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-america-rj/",
+      "robots": "index, follow",
+      "bytes": 34795
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-botanico-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-botanico-rj/",
+      "robots": "index, follow",
+      "bytes": 34812
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-carioca-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-carioca-rj/",
+      "robots": "index, follow",
+      "bytes": 34777
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-guanabara-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-guanabara-rj/",
+      "robots": "index, follow",
+      "bytes": 34928
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-sulacap-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-jardim-sulacap-rj/",
+      "robots": "index, follow",
+      "bytes": 34764
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-joa-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-joa-rj/",
+      "robots": "index, follow",
+      "bytes": 34157
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-leblon-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-leblon-rj/",
+      "robots": "index, follow",
+      "bytes": 34224
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-leme-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-leme-rj/",
+      "robots": "index, follow",
+      "bytes": 34088
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-maracana-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-maracana-rj/",
+      "robots": "index, follow",
+      "bytes": 34398
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-meier-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-meier-rj/",
+      "robots": "index, follow",
+      "bytes": 34204
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-monero-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-monero-rj/",
+      "robots": "index, follow",
+      "bytes": 34280
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-parque-anchieta-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-parque-anchieta-rj/",
+      "robots": "index, follow",
+      "bytes": 34824
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-parque-columbia-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-parque-columbia-rj/",
+      "robots": "index, follow",
+      "bytes": 34834
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-recreio-dos-bandeirantes-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-recreio-dos-bandeirantes-rj/",
+      "robots": "index, follow",
+      "bytes": 35361
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-riachuelo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-riachuelo-rj/",
+      "robots": "index, follow",
+      "bytes": 34422
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-rio-comprido-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-rio-comprido-rj/",
+      "robots": "index, follow",
+      "bytes": 34624
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-rocha-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-rocha-rj/",
+      "robots": "index, follow",
+      "bytes": 34182
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-sampaio-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-sampaio-rj/",
+      "robots": "index, follow",
+      "bytes": 34338
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-santo-cristo-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-santo-cristo-rj/",
+      "robots": "index, follow",
+      "bytes": 34596
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-tanque-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-tanque-rj/",
+      "robots": "index, follow",
+      "bytes": 34285
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-taua-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-taua-rj/",
+      "robots": "index, follow",
+      "bytes": 34146
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-vasco-da-gama-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-vasco-da-gama-rj/",
+      "robots": "index, follow",
+      "bytes": 34688
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-vidigal-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-vidigal-rj/",
+      "robots": "index, follow",
+      "bytes": 34268
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-no-zumbi-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-no-zumbi-rj/",
+      "robots": "index, follow",
+      "bytes": 34186
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-nos-bancarios-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-nos-bancarios-rj/",
+      "robots": "index, follow",
+      "bytes": 34515
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudanca-residencial-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudanca-residencial-rj/",
+      "robots": "index, follow",
+      "bytes": 26599
+    },
+    {
+      "url": "https://mudancasnorj.com.br/mudancas-com-icamento-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/mudancas-com-icamento-rj/",
+      "robots": "index, follow",
+      "bytes": 25788
+    },
+    {
+      "url": "https://mudancasnorj.com.br/o-que-influencia-o-valor-de-uma-mudanca/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/o-que-influencia-o-valor-de-uma-mudanca/",
+      "robots": "index, follow",
+      "bytes": 33380
+    },
+    {
+      "url": "https://mudancasnorj.com.br/politica-de-privacidade/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/politica-de-privacidade/",
+      "robots": "index, follow",
+      "bytes": 11398
+    },
+    {
+      "url": "https://mudancasnorj.com.br/servicos/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/servicos/",
+      "robots": "index, follow",
+      "bytes": 38345
+    },
+    {
+      "url": "https://mudancasnorj.com.br/sobre/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/sobre/",
+      "robots": "index, follow",
+      "bytes": 30909
+    },
+    {
+      "url": "https://mudancasnorj.com.br/termos-de-uso/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/termos-de-uso/",
+      "robots": "index, follow",
+      "bytes": 11095
+    },
+    {
+      "url": "https://mudancasnorj.com.br/transporte-de-acervos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/transporte-de-acervos-rj/",
+      "robots": "index, follow",
+      "bytes": 25639
+    },
+    {
+      "url": "https://mudancasnorj.com.br/transporte-de-cofres-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/transporte-de-cofres-rj/",
+      "robots": "index, follow",
+      "bytes": 25450
+    },
+    {
+      "url": "https://mudancasnorj.com.br/transporte-de-equipamentos-eletronicos-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/transporte-de-equipamentos-eletronicos-rj/",
+      "robots": "index, follow",
+      "bytes": 25689
+    },
+    {
+      "url": "https://mudancasnorj.com.br/transporte-de-instrumentos-musicais-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/transporte-de-instrumentos-musicais-rj/",
+      "robots": "index, follow",
+      "bytes": 25758
+    },
+    {
+      "url": "https://mudancasnorj.com.br/transporte-de-moveis-de-alto-padrao-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/transporte-de-moveis-de-alto-padrao-rj/",
+      "robots": "index, follow",
+      "bytes": 25665
+    },
+    {
+      "url": "https://mudancasnorj.com.br/zona-norte-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/zona-norte-rj/",
+      "robots": "index, follow",
+      "bytes": 69387
+    },
+    {
+      "url": "https://mudancasnorj.com.br/zona-oeste-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/zona-oeste-rj/",
+      "robots": "index, follow",
+      "bytes": 45744
+    },
+    {
+      "url": "https://mudancasnorj.com.br/zona-sul-rj/",
+      "status": 200,
+      "location": null,
+      "canonical": "https://mudancasnorj.com.br/zona-sul-rj/",
+      "robots": "index, follow",
+      "bytes": 36400
+    }
+  ]
+}

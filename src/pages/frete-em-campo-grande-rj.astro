@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import SectionWhatsApp from '../components/SectionWhatsApp.astro';
+
+const title = 'Frete em Campo Grande RJ | Móveis e Pequenos Volumes';
+const description = 'Frete em Campo Grande RJ para móveis, eletrodomésticos, caixas e compras. Informe coleta, entrega e acessos para solicitar orçamento.';
+const canonical = '/frete-em-campo-grande-rj/';
+const root = Astro.site ?? Astro.url.origin;
+const url = new URL(canonical, root).href;
+const whatsappMessage = 'Olá, gostaria de solicitar um orçamento de frete em Campo Grande RJ.';
+const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(whatsappMessage)}`;
+
+const faq = [
+  ['Quanto custa um frete em Campo Grande RJ?', 'O valor depende dos itens, dimensões, peso, distância, acessos de coleta e entrega e do apoio necessário. Fotos e informações completas ajudam a preparar uma avaliação adequada.'],
+  ['Vocês fazem frete de sofá, cama ou mesa?', 'Móveis avulsos podem ser avaliados. Envie fotos, medidas aproximadas e informações sobre escadas, elevadores, corredores e distância até o veículo.'],
+  ['É possível transportar geladeira ou máquina de lavar?', 'Eletrodomésticos podem ser avaliados conforme dimensões, peso, preparação e acessos. Informe o modelo quando conhecido e envie fotos do item e dos percursos.'],
+  ['Retiram compras em lojas ou depósitos?', 'Sim, conforme horário de retirada, liberação do produto, dimensões, responsável no local e condições informadas para a entrega.'],
+  ['O frete atende apenas Campo Grande?', 'A coleta ou a entrega pode envolver Campo Grande e outros bairros, conforme disponibilidade, distância e condições dos dois endereços.'],
+  ['Preciso informar se há escadas ou elevador?', 'Sim. Andar, elevador, escadas, portaria, corredores e distância da vaga até a entrada influenciam a organização do transporte.'],
+  ['O item precisa estar embalado?', 'A necessidade de proteção depende da superfície, fragilidade e condição do item. Envie fotos para que o cuidado necessário seja avaliado.'],
+  ['Como solicitar orçamento de frete?', 'Envie origem, destino, data, fotos, lista de itens, medidas aproximadas e informações de acesso pelo WhatsApp.'],
+];
+
+const serviceSchema = {
+  '@context':'https://schema.org', '@type':'Service', name:'Frete em Campo Grande RJ', description, url,
+  serviceType:'Frete para móveis, caixas e eletrodomésticos',
+  areaServed:{'@type':'Place',name:'Campo Grande, Rio de Janeiro, RJ'},
+  provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97681-0442'}
+};
+const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))};
+---
+
+<BaseLayout {title} {description} {canonical} schema={[serviceSchema,faqSchema]} {whatsappMessage} localFooter>
+  <section class="local-hero">
+    <Breadcrumb items={[{href:'/servicos/',label:'Serviços'},{href:'/fretes-rj/',label:'Fretes'},{label:'Campo Grande RJ'}]} light />
+    <div class="container hero-grid">
+      <div class="hero-copy" data-reveal>
+        <span class="eyebrow">FRETE EM CAMPO GRANDE RJ</span>
+        <h1>Frete em Campo Grande RJ para Móveis, Caixas e Eletrodomésticos</h1>
+        <p class="hero-description">Coleta e entrega de itens avulsos e pequenos volumes, com avaliação dos acessos, das dimensões e do trajeto antes da confirmação.</p>
+        <div class="hero-actions"><a class="btn" href={whatsappHref} rel="nofollow">Solicitar orçamento</a><a class="text-link" href={whatsappHref} rel="nofollow">Falar pelo WhatsApp <span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="hero-media" data-reveal><img src="/images/imagens frete rj/equipe-mudanca.avif" alt="Equipe preparada para frete em Campo Grande RJ" title="Frete em Campo Grande RJ" width="1200" height="896" loading="eager" decoding="async" fetchpriority="high" /></div>
+    </div>
+  </section>
+
+  <article>
+    <section class="section responsible"><div class="container split">
+      <div data-reveal><span class="eyebrow">Organização do atendimento</span><h2>Atendimento de frete em Campo Grande RJ</h2></div>
+      <div data-reveal><p>O atendimento começa pela identificação dos itens, dos dois endereços e das condições de acesso. Um móvel, eletrodoméstico, caixa ou compra retirada em loja pode exigir cuidados diferentes conforme peso, dimensões e percurso.</p><p>Fotos do item e do caminho entre a entrada e o veículo ajudam a avaliar portões, escadas, elevadores, corredores e a distância de carregamento. Essas informações tornam a coleta e a entrega mais claras antes da data.</p><p>Para conhecer o serviço que orienta esta página local, consulte nossos <a href="/fretes-rj/">fretes no RJ</a>.</p></div>
+    </div></section>
+
+    <section class="section local-service"><div class="container">
+      <div class="section-heading" data-reveal><span class="eyebrow">Atendimento na região</span><h2>Empresa de Frete em Campo Grande RJ com Atendimento Local</h2><p>Campo Grande reúne casas, condomínios, edifícios, lojas e vias com condições diferentes para parada, retirada e entrega. Endereços próximos à Avenida Cesário de Melo, Estrada do Monteiro e Estrada do Mendanha podem exigir conferência prévia do percurso e do local de aproximação.</p><p>O nome do bairro não substitui a avaliação do endereço. Informações sobre portaria, elevador, escadas, recuos, portões e horários permitidos ajudam a organizar o atendimento para a data desejada.</p></div>
+      <div class="grid-4 service-cards">
+        <article class="card image-card" data-reveal><img src="/images/imagens frete rj/transporte-movel.avif" alt="Transporte de móvel por frete em Campo Grande RJ" title="Frete em Campo Grande RJ" width="1200" height="896" loading="lazy" decoding="async" /><div><span>01</span><h3>Frete de móveis em Campo Grande RJ</h3><p>Sofás, camas, mesas, armários e outros móveis são avaliados conforme dimensões, peso e acessos de coleta e entrega.</p></div></article>
+        <article class="card image-card" data-reveal><img src="/images/imagens frete rj/transporte-eletrodomestico.avif" alt="Transporte de eletrodoméstico por frete" title="Frete em Campo Grande RJ" width="1200" height="896" loading="lazy" decoding="async" /><div><span>02</span><h3>Transporte de caixas e pequenos volumes</h3><p>Caixas, peças e poucos itens precisam de uma lista objetiva, fotos e indicação de fragilidade ou dimensões especiais.</p></div></article>
+        <article class="card image-card" data-reveal><img src="/images/imagens frete rj/carregamento-caminhao.avif" alt="Retirada organizada de item para frete" title="Frete em Campo Grande RJ" width="1200" height="896" loading="lazy" decoding="async" /><div><span>03</span><h3>Retirada de eletrodomésticos e compras</h3><p>Compras em lojas, depósitos ou endereços particulares exigem confirmação de horário, liberação e responsável pela retirada.</p></div></article>
+        <article class="card cta-card" data-reveal><span>Orçamento</span><h3>Precisa de orçamento para frete em Campo Grande RJ?</h3><p>Envie os itens e os dados de coleta e entrega para avaliação.</p><a class="btn" href={whatsappHref} rel="nofollow">Solicitar orçamento</a></article>
+      </div>
+    </div></section>
+
+    <section class="section services-deep"><div class="container">
+      <div class="section-heading" data-reveal><span class="eyebrow">Escopo do serviço</span><h2>Serviços de frete em Campo Grande RJ</h2><p>O transporte é definido pelas características reais dos itens e dos endereços. Uma peça pesada em prédio sem elevador exige uma análise diferente de caixas com acesso direto.</p></div>
+      <div class="grid-3 deep-grid">
+        <article data-reveal><div class="number">01</div><h3>Frete de sofá, cama, mesa e outros móveis</h3><p>Medidas de portas, corredores, elevadores e curvas ajudam a antecipar a forma de movimentação de peças maiores.</p></article>
+        <article data-reveal><div class="number">02</div><h3>Frete de geladeira, máquina e eletrodomésticos</h3><p>Informe modelo, dimensões, peso conhecido e condição do aparelho. A preparação deve seguir as recomendações do fabricante.</p></article>
+        <article data-reveal><div class="number">03</div><h3>Frete para retirada em loja, depósito ou endereço particular</h3><p>Confirme o horário, a liberação do item, quem acompanhará a coleta e as condições informadas para o destino.</p></article>
+      </div>
+      <SectionWhatsApp label="Falar com a equipe pelo WhatsApp" href={whatsappHref} />
+    </div></section>
+
+    <section class="section process dark"><div class="container">
+      <div class="section-heading" data-reveal><span class="eyebrow">Passo a passo</span><h2>Como funciona o frete em Campo Grande RJ</h2><p>O processo organiza as informações necessárias para a coleta e a entrega dos itens.</p></div>
+      <ol class="process-grid"><li data-reveal><span>01</span><h3>Envio das informações</h3><p>Informe itens, fotos, endereços, data e condições de acesso.</p></li><li data-reveal><span>02</span><h3>Avaliação dos itens e acessos</h3><p>Dimensões, peso, escadas, elevadores e percurso ajudam a definir o atendimento.</p></li><li data-reveal><span>03</span><h3>Confirmação da coleta</h3><p>Horário, responsáveis e detalhes da retirada são alinhados previamente.</p></li><li data-reveal><span>04</span><h3>Retirada e entrega</h3><p>Os itens seguem para o destino conforme as condições confirmadas.</p></li></ol>
+    </div></section>
+
+    <section class="section coverage"><div class="container split">
+      <div data-reveal><span class="eyebrow">Contexto geográfico</span><h2>Atendimento de frete em Campo Grande RJ</h2><p>Em Campo Grande, a mesma coleta pode variar bastante conforme o imóvel e o ponto de parada. Casas com entrada direta, condomínios com portaria e apartamentos com elevador ou escadas exigem percursos diferentes.</p><p>Para itens maiores, informe se há degraus, curvas, corredores estreitos e distância entre o veículo e a entrada. No destino, a análise deve considerar as mesmas condições.</p><p>O frete pode atender origens ou destinos em Campo Grande e em outras regiões, conforme disponibilidade e avaliação dos endereços.</p><p>Para consultar outro bairro da mesma região, veja o <a href="/frete-em-bangu-rj/">frete em Bangu RJ</a>. A lista completa de bairros atendidos está no hub de <a href="/frete-na-zona-oeste-rj/">frete na Zona Oeste RJ</a>.</p></div>
+      <div class="local-image" data-reveal><img src="/images/imagens frete rj/equipe-caminhao.avif" alt="Equipe organizando frete para entrega" title="Frete em Campo Grande RJ" width="1200" height="896" loading="lazy" decoding="async" /></div>
+    </div></section>
+
+    <section class="section useful"><div class="container useful-grid">
+      <div class="check-card" data-reveal><span class="eyebrow">Informações para avaliação</span><div class="visual-title">O que informar antes de pedir orçamento?</div><ul><li>endereços de coleta e entrega</li><li>fotos de todos os itens</li><li>medidas ou peso conhecido</li><li>andar, escadas ou elevador</li><li>data e horário desejados</li><li>loja, depósito ou endereço particular</li><li>distância até o veículo</li><li>itens frágeis ou pesados</li></ul><SectionWhatsApp label="Enviar informações pelo WhatsApp" href={whatsappHref} /></div>
+      <div class="budget-card" data-reveal><span class="eyebrow">ORÇAMENTO</span><div class="visual-title">O que pode influenciar o valor do frete?</div><p>Quantidade de itens, dimensões, peso, distância e condições dos acessos fazem parte da avaliação. Uma única peça grande pode exigir mais organização do que diversos volumes leves.</p><p>Escadas, elevadores, corredores, portões e a distância entre a vaga e o imóvel alteram o percurso. Não há preço fixo, pois cada coleta e entrega possui condições próprias.</p></div>
+    </div></section>
+
+    <section class="section preparation"><div class="container split">
+      <div data-reveal><span class="eyebrow">Preparação antes da coleta</span><h2>Como organizar seu frete em Campo Grande RJ com mais clareza</h2><p>Uma solicitação completa começa pela identificação de tudo o que será transportado. Para móveis, informe se a peça está montada, se possui gavetas, portas, vidros, pés removíveis ou partes soltas. Para eletrodomésticos, envie fotos da frente, lateral e traseira quando possível, além do modelo e das dimensões aproximadas. Em caixas, indique quantidade, tamanho e se há objetos frágeis. Esse levantamento evita que itens importantes fiquem fora da avaliação inicial.</p><p>Também vale fotografar o caminho que cada volume percorre. Registre a entrada, os portões, os corredores, as escadas, o elevador e a distância até o local onde o veículo poderá parar. Em prédios e condomínios, confirme horário de circulação, reserva de elevador, entrada autorizada e procedimentos da portaria. Na entrega, faça a mesma conferência: os acessos podem ser completamente diferentes dos encontrados na coleta.</p><p>Quando houver retirada em loja, depósito ou endereço particular, confirme antes se o item foi liberado, qual é o horário disponível e quem acompanhará a saída. Tenha em mãos o comprovante ou a informação solicitada pelo estabelecimento. Se houver alteração na lista de itens, na data ou nos acessos, avise antes da confirmação para que as condições sejam revisadas.</p></div>
+      <div class="preparation-image" data-reveal><img src="/images/imagens frete rj/pequenos-fretes.avif" alt="Organização de itens para frete em Campo Grande RJ" title="Frete em Campo Grande RJ" width="1200" height="896" loading="lazy" decoding="async" /></div>
+    </div></section>
+
+    <section class="section faq"><div class="container">
+      <div class="section-heading center" data-reveal><span class="eyebrow">Dúvidas comuns</span><h2>Perguntas frequentes sobre frete em Campo Grande RJ</h2><p>As respostas orientam o primeiro contato. A confirmação depende dos dados e condições informados.</p></div>
+      <div class="faq-grid">{faq.map(([question,answer],index)=><details open={index===0} data-reveal><summary>{question}</summary><p>{answer}</p></details>)}</div>
+    </div></section>
+
+    <section class="section experience"><div class="container split">
+      <div data-reveal><span class="eyebrow">Processo e cuidado</span><h2>Cuidado no transporte por frete em Campo Grande RJ</h2><p>O cuidado começa antes da coleta. Fotografias, medidas e informações sobre os acessos ajudam a identificar itens frágeis, pesados ou com dimensões que exigem atenção durante o manuseio.</p><p>Na retirada em loja ou depósito, é importante confirmar previamente a liberação do produto e o responsável pelo atendimento. Em residências, quem acompanha a coleta e quem recebe no destino precisam estar definidos.</p><p>Documentos, valores e itens pessoais devem permanecer sob responsabilidade do cliente. Qualquer alteração na lista ou nos acessos deve ser informada antes da data.</p><p>Antes da coleta, deixe corredores e entradas desobstruídos e separe o que não seguirá no transporte. Se o item possuir peças removíveis, acessórios ou instruções específicas de preparo, identifique essas informações junto com as fotos. Essa conferência final ajuda a manter a retirada organizada e permite que o destino esteja preparado para receber os volumes no local combinado.</p></div>
+      <div class="experience-list" data-reveal><div><b>01</b><strong>Itens</strong><p>Fotos e medidas para avaliação.</p></div><div><b>02</b><strong>Acessos</strong><p>Percurso analisado nos dois locais.</p></div><div><b>03</b><strong>Coleta</strong><p>Horário e responsáveis confirmados.</p></div><div><b>04</b><strong>Entrega</strong><p>Destino preparado para receber.</p></div></div>
+    </div></section>
+
+    <section class="section final-cta"><div class="container final-box" data-reveal><div class="final-copy"><span class="eyebrow">FRETE EM CAMPO GRANDE</span><h2>Precisa de frete em Campo Grande RJ com atendimento rápido?</h2><p>Envie os dados dos itens, a coleta e a entrega para solicitar uma avaliação.</p><a class="btn" href={whatsappHref} rel="nofollow">Solicitar orçamento pelo WhatsApp</a></div></div></section>
+  </article>
+</BaseLayout>
+
+<style>
+  .local-hero{padding:0 0 clamp(3rem,7vw,6rem);background:linear-gradient(135deg,#073f48,#0d6671);color:#fff}.local-hero :global(.breadcrumb){padding-top:1rem}.hero-grid,.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding-top:clamp(2rem,4vw,3.5rem)}.hero-copy h1{max-width:18ch;color:#fff;font-size:clamp(2.45rem,5vw,4.8rem);line-height:1.02}.hero-description{max-width:62ch;color:#d8eaec;font-size:1.08rem}.hero-actions{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin-top:1.8rem}.text-link{color:#fff;font-weight:900;text-decoration:none}.text-link span{color:#ff9d87}.hero-media{overflow:hidden;aspect-ratio:4/3;border-radius:28px;box-shadow:0 28px 60px rgba(0,0,0,.28)}.hero-media img,.local-image img,.preparation-image img{display:block;width:100%;height:100%;object-fit:cover}.section-heading{max-width:820px;margin-bottom:2.5rem}.section-heading.center{text-align:center;margin-inline:auto}.section-heading.center .eyebrow{justify-content:center}.responsible{background:#fff}.responsible a{color:var(--teal);font-weight:900}.local-service{background:var(--ice)}.service-cards .card{height:100%;display:flex;flex-direction:column;overflow:hidden}.service-cards article span{color:var(--coral-text);font-size:.78rem;font-weight:900;text-transform:uppercase}.service-cards h3{font-size:1.05rem}.image-card{padding:0!important}.image-card>img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.image-card>div{padding:1.25rem}.cta-card{background:var(--teal)!important;color:#fff}.cta-card h3,.cta-card p{color:#fff}.cta-card .btn{width:100%;margin-top:auto}.services-deep{background:#fff}.deep-grid article{height:100%;padding:1.5rem;border:1px solid var(--line);border-radius:22px}.deep-grid .number{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--coral);font-weight:900}.deep-grid h3{font-size:1.12rem;margin-top:1.3rem}.process .section-heading p,.process-grid p{color:#cbe0e2}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0}.process-grid li{padding:1.4rem;border:1px solid rgba(255,255,255,.16);border-radius:20px}.process-grid span{color:#ff9d87;font-weight:900}.process-grid h3{color:#fff;font-size:1.08rem;margin-top:1.5rem}.coverage{background:#f4fafa}.local-image,.preparation-image{overflow:hidden;aspect-ratio:4/3;border-radius:26px;box-shadow:0 18px 44px rgba(4,49,55,.15)}.useful{background:#fff}.useful-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;align-items:stretch}.check-card,.budget-card{padding:clamp(1.5rem,4vw,2.6rem);border-radius:26px}.check-card{background:#e7f6f6}.budget-card{background:#fff0eb}.visual-title{font-family:var(--font-display);font-size:clamp(1.65rem,3vw,2.6rem);line-height:1.12;font-weight:900;margin:.7rem 0 1.2rem}.check-card ul{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;list-style:none;padding:0}.check-card li{position:relative;padding-left:1.5rem;font-weight:800}.check-card li:before{content:'✓';position:absolute;left:0;color:var(--coral-text);font-weight:900}.faq{background:var(--teal-dark);color:#fff}.faq .eyebrow{color:#ff9d87}.faq .section-heading p,.faq-grid p{color:#cbe0e2}.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem}.faq-grid details{padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.16)}.faq-grid summary{cursor:pointer;font-weight:900}.faq-grid p{padding-top:.7rem}.experience{background:#fff}.experience-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.experience-list>div{padding:1.25rem;border:1px solid var(--line);border-radius:18px}.experience-list b{display:block;color:var(--coral-text);margin-bottom:1rem}.experience-list strong{font-size:1.05rem}.experience-list p{font-size:.9rem;margin:.45rem 0 0}.final-cta{padding-block:3rem;background:#f1f8f8}.final-box{max-width:820px;display:flex;justify-content:center;padding:2.25rem;border:1px solid #c7e3e5;border-radius:24px;background:#dff1f2;box-shadow:0 14px 32px rgba(4,49,55,.08)}.final-copy{max-width:700px;text-align:center}.final-copy .eyebrow{justify-content:center}.final-box h2{max-width:25ch;margin:.65rem auto 1rem;font-size:clamp(1.8rem,2.8vw,2.55rem);line-height:1.08}.final-box p{max-width:58ch;margin:.75rem auto;color:var(--muted)}.final-copy .btn{margin-top:.5rem}
+  @media(max-width:980px){.hero-grid,.split,.useful-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr 1fr}.hero-copy h1{max-width:22ch}.local-image{max-height:520px}}
+  @media(max-width:700px){.local-hero{padding:0 0 1.7rem}.local-hero :global(.breadcrumb){padding-top:.65rem}.local-hero :global(.breadcrumb ol){flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:.15rem;scrollbar-width:none;font-size:.78rem}.local-hero :global(.breadcrumb li:nth-child(2)){display:none}.hero-grid{gap:.85rem;padding-top:.9rem}.hero-copy .eyebrow,.text-link{display:none}.hero-copy h1{max-width:none;margin:0;font-size:clamp(2rem,9vw,2.7rem);line-height:1}.hero-description{margin:.2rem 0 0;font-size:.98rem;line-height:1.55}.hero-actions{width:100%;margin-top:1rem}.hero-actions .btn{width:100%;min-height:50px}.hero-media{aspect-ratio:16/9;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.24)}.service-cards,.deep-grid,.process-grid,.faq-grid,.experience-list,.check-card ul{grid-template-columns:1fr}.final-box .btn{width:100%}:global(.whatsapp-float){display:none!important}}
+</style>

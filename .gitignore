@@ -1,0 +1,14 @@
+node_modules/
+.astro/
+.sites-runtime/
+.DS_Store
+
+dist/
+.npm-cache/
+.audit-browser/
+live-home.html
+
+.vercel
+.env*
+.env*
+.vercel/

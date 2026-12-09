@@ -1,0 +1,13 @@
+---
+const { label = 'Pedir orçamento no WhatsApp', href = 'https://wa.me/5521976810442?text=Vim%20do%20Site%20Mudan%C3%A7as%20RJ%20e%20Quero%20or%C3%A7amento%20de%20Mudan%C3%A7a' } = Astro.props;
+---
+<div class="section-whatsapp" data-reveal>
+  <a href={href} rel="nofollow" aria-label={label}>
+    <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3A13 13 0 0 0 5 23l-2 6 6-2A13 13 0 1 0 16 3Zm7 18c-.3.9-1.8 1.7-2.5 1.8-.7.1-1.5.1-2.4-.2-3.8-1.2-6.5-4.3-7.8-6.2-1.3-1.9-2.7-5.2-.1-7.6.6-.6 1.4-.6 1.8-.6h.7c.3 0 .6 0 .9.7l1.2 2.9c.1.3.1.7-.1 1l-.7 1c-.2.3-.4.6-.2.9.7 1.2 1.6 2.2 2.7 3 .4.3.7.2 1-.1l1.1-1.3c.3-.3.6-.4 1-.2l2.8 1.3c.4.2.7.3.8.5.1.2.1 1.2-.2 2.1Z"/></svg>
+    <span>{label}</span>
+  </a>
+</div>
+
+<style>
+  .section-whatsapp{margin-top:2rem}.section-whatsapp a{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:54px;padding:.82rem 1.35rem;border-radius:999px;background:#20b85a;color:var(--ink);text-decoration:none;font-weight:900;box-shadow:0 12px 28px rgba(15,99,48,.24);transition:transform .2s,background .2s,box-shadow .2s}.section-whatsapp a:hover{transform:translateY(-2px);background:#159d49;box-shadow:0 15px 32px rgba(15,99,48,.3)}.section-whatsapp svg{width:25px;height:25px;fill:currentColor;flex:0 0 auto}@media(max-width:640px){.section-whatsapp a{width:100%}}
+</style>

@@ -1,0 +1,19 @@
+---
+const { title = 'Planejando sua mudança?', text = 'Envie os endereços, a data prevista e uma lista dos itens para receber orientação pelo WhatsApp.', centered = false, href = 'https://wa.me/5521976810442?text=Vim%20do%20Site%20Mudan%C3%A7as%20RJ%20e%20Quero%20or%C3%A7amento%20de%20Mudan%C3%A7a', label = 'Solicitar orçamento' } = Astro.props;
+---
+<section class="section-sm">
+  <div class:list={['container','cta-band',{ centered }]} data-reveal>
+    <div><h2>{title}</h2><p>{text}</p></div>
+    <a class="btn" {href} rel="nofollow">{label}</a>
+  </div>
+</section>
+
+<style>
+  @media(min-width:901px){
+    .cta-band.centered{flex-direction:column;justify-content:center;text-align:center;padding-block:clamp(3rem,5vw,4.5rem)}
+    .cta-band.centered>div{display:grid;justify-items:center}
+    .cta-band.centered h2{max-width:19ch}
+    .cta-band.centered p{max-width:64ch;margin-top:1rem}
+    .cta-band.centered .btn{min-width:230px;margin-top:.25rem}
+  }
+</style>

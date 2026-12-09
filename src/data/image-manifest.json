@@ -1,0 +1,104 @@
+[
+  {
+    "file": "atendimento-embalagem.avif",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 77624
+  },
+  {
+    "file": "caminhao-estrada.avif",
+    "width": 1672,
+    "height": 941,
+    "bytes": 70536
+  },
+  {
+    "file": "descarregamento.avif",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 142267
+  },
+  {
+    "file": "equipe-embalando.avif",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 142673
+  },
+  {
+    "file": "hero-acervos.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 83946
+  },
+  {
+    "file": "hero-cofres.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 92388
+  },
+  {
+    "file": "hero-eletronicos.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 105170
+  },
+  {
+    "file": "hero-equipamentos-medicos.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 107480
+  },
+  {
+    "file": "hero-guarda-moveis.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 127170
+  },
+  {
+    "file": "hero-icamento.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 138852
+  },
+  {
+    "file": "hero-instrumentos.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 146895
+  },
+  {
+    "file": "hero-moveis-alto-padrao.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 114749
+  },
+  {
+    "file": "hero-mudanca-exclusiva.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 140821
+  },
+  {
+    "file": "hero-mudanca-idosos.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 123828
+  },
+  {
+    "file": "hero-mudanca-rj.avif",
+    "width": 1672,
+    "height": 941,
+    "bytes": 181855
+  },
+  {
+    "file": "hero-obras-arte.avif",
+    "width": 1200,
+    "height": 800,
+    "bytes": 108279
+  },
+  {
+    "file": "mudanca-comercial.avif",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 152241
+  }
+]
