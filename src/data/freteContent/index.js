@@ -15,7 +15,12 @@ import oeste5 from './oeste5.js';
 import oeste6 from './oeste6.js';
 import sul2 from './sul2.js';
 import centro2 from './centro2.js';
-import reforco from './reforco.js';
+import reforco1 from './reforco1.js';
+import reforco2 from './reforco2.js';
+import reforco3 from './reforco3.js';
+import reforco4 from './reforco4.js';
+import reforco5 from './reforco5.js';
+import reforco6 from './reforco6.js';
 import campoGrande from './campoGrande.js';
 import norte3 from './norte3.js';
 import oeste1 from './oeste1.js';
@@ -26,7 +31,10 @@ import dicas from './dicas.js';
 import { freteNeighborhoods } from '../freteNeighborhoods.js';
 import { isRedirected } from '../consolidation.js';
 
-export const freteContent = Object.assign({}, norte1, norte1b, norte2, norte2b, norte2c, norte3, norte3b, norte4, norte5, oeste1, oeste2, oeste3, oeste4, oeste5, oeste6, sul, sul2, centro, centro2, campoGrande, reforco);
+export const freteContent = Object.assign({}, norte1, norte1b, norte2, norte2b, norte2c, norte3, norte3b, norte4, norte5, oeste1, oeste2, oeste3, oeste4, oeste5, oeste6, sul, sul2, centro, centro2, campoGrande);
+
+// Reforço de texto por bairro (09/12/2026): soma um parágrafo de contexto e perguntas extras, sem substituir nada.
+export const reforco = Object.assign({}, reforco1, reforco2, reforco3, reforco4, reforco5, reforco6);
 
 const activeFreteByName = Object.fromEntries(
   freteNeighborhoods.filter((item) => !isRedirected(item.slug)).map((item) => [item.name, item]),
@@ -37,7 +45,8 @@ export const getFreteContent = (name) => {
   const data = freteContent[name];
   if (!data) return undefined;
   return {
-    frete: { resumo: data.resumo, itens: data.itens, polos: data.polos, acesso: data.acesso, faq: data.faq, dica: data.dica ?? dicas[name] },
+    frete: { resumo: data.resumo, itens: data.itens, polos: data.polos, acesso: data.acesso, faq: [...data.faq, ...(reforco[name]?.faq ?? [])], dica: data.dica ?? dicas[name] },
+    contexto: reforco[name]?.contexto,
     relevo: data.ruas,
     regioes: data.regioes,
     trajetos: data.trajetos,
