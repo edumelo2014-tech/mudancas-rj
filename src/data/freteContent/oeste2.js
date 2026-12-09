@@ -1,1 +1,87 @@
-export default {};
+// Frete por bairro — Zona Oeste (parte 2).
+export default {
+  'Curicica': {
+    resumo: 'Curicica fica em Jacarepaguá, entre a Taquara, a Barra Olímpica e a Cidade de Deus, cortada pela Transolímpica e pela Estrada dos Bandeirantes. Tem condomínios, casas e galpões, e o frete do bairro leva compras da Barra e atende mudanças dentro de Jacarepaguá.',
+    itens: 'Sofá, cama box, guarda-roupa, geladeira, máquina de lavar e móveis de quem sai de casa para condomínio.',
+    polos: 'O Shopping Metropolitano Barra e o Barra Shopping ficam a poucos minutos; o Largo da Taquara tem comércio de rua.',
+    acesso: 'A Estrada dos Bandeirantes tem trânsito pesado nos horários de pico; nos condomínios, a carga é pela garagem com cadastro na portaria.',
+    ruas: 'Bairro plano, com condomínios novos perto das avenidas e ruas residenciais mais antigas no interior.',
+    dica: 'Evite a Estrada dos Bandeirantes no início da manhã e no fim da tarde, quando o trânsito trava. Se o destino é a Barra, a Transolímpica costuma ser o caminho mais rápido.',
+    trajetos: [['Taquara', 'pela Estrada dos Bandeirantes'], ['Barra Olímpica', 'pela Transolímpica'], ['Deodoro', 'pela Transolímpica']],
+    vizinhos: ['Taquara', 'Barra Olímpica', 'Cidade de Deus', 'Camorim'],
+    faq: [
+      ['Fazem frete de Curicica para a Barra?', 'Fazemos. Informe o condomínio de destino e as regras de portaria e elevador.'],
+      ['Qual o melhor horário para frete em Curicica?', 'O meio da manhã e o início da tarde, fora do pico da Estrada dos Bandeirantes.'],
+    ],
+  },
+  'Deodoro': {
+    resumo: 'Deodoro reúne quartéis, a estação de trem e o Complexo Esportivo, entre a Vila Militar, Marechal Hermes e Ricardo de Albuquerque. O frete atende famílias de militares, casas da região e compras feitas em Madureira e Bangu.',
+    itens: 'Cama, guarda-roupa, geladeira, fogão, sofá e mudanças de família transferida.',
+    polos: 'Madureira, o Bangu Shopping e o Shopping Jardim Guadalupe ficam perto.',
+    acesso: 'Áreas militares têm acesso controlado; nas ruas residenciais, o utilitário para em frente à casa.',
+    ruas: 'Bairro plano, entre a Avenida Brasil e a linha do trem, com a Transolímpica chegando ao bairro.',
+    dica: 'Se o endereço fica em área militar, peça a autorização de entrada com antecedência. Para mudanças de transferência, separe o que vai para o novo endereço e o que fica guardado.',
+    trajetos: [['Vila Militar', 'pela Avenida Duque de Caxias'], ['Marechal Hermes', 'pela Avenida Brasil'], ['Barra Olímpica', 'pela Transolímpica']],
+    vizinhos: ['Vila Militar', 'Marechal Hermes', 'Ricardo de Albuquerque', 'Campo dos Afonsos'],
+    faq: [
+      ['Fazem frete em Deodoro para área militar?', 'Fazemos, com autorização da guarita. Passe os dados da equipe e do veículo.'],
+      ['Levam de Deodoro para a Barra?', 'Levamos, pela Transolímpica.'],
+    ],
+  },
+  'Freguesia de Jacarepaguá': {
+    resumo: 'A Freguesia é o centro comercial de Jacarepaguá, com a Estrada dos Três Rios, a Avenida Geremário Dantas e muitos condomínios. O frete do bairro leva compras do comércio local e da Barra para os prédios e atende mudanças de apartamento.',
+    itens: 'Sofá, cama box, guarda-roupa, geladeira, máquina de lavar, móveis planejados e mudanças completas.',
+    polos: 'As lojas da Estrada dos Três Rios e da Geremário Dantas; o Shopping Metropolitano e o Barra Shopping ficam a poucos minutos.',
+    acesso: 'Ruas movimentadas e com pouca vaga; muitos prédios exigem agendamento da mudança e do elevador de serviço.',
+    ruas: 'Bairro plano no centro e com ladeiras rumo ao maciço da Tijuca, com condomínios e casas.',
+    dica: 'Na Freguesia, quase todo condomínio tem horário de mudança e reserva de elevador. Agende com a administração e confirme se o veículo pode entrar na garagem para a carga.',
+    trajetos: [['Pechincha', 'pela Avenida Geremário Dantas'], ['Barra da Tijuca', 'pela Avenida Ayrton Senna'], ['Méier', 'pela Linha Amarela']],
+    vizinhos: ['Pechincha', 'Anil', 'Tanque', 'Taquara'],
+    faq: [
+      ['Fazem frete na Freguesia de Jacarepaguá?', 'Fazemos. Mande as fotos, os endereços e as regras do condomínio.'],
+      ['Buscam compra na Estrada dos Três Rios?', 'Buscamos. Combine com a loja o horário de retirada.'],
+    ],
+  },
+  'Gardênia Azul': {
+    resumo: 'A Gardênia Azul fica entre o Anil, a Cidade de Deus e a Barra, colada à Linha Amarela e à Avenida Ayrton Senna. O frete atende casas e prédios baixos, com compras no Barra Shopping e no Metropolitano.',
+    itens: 'Cama, guarda-roupa, geladeira, fogão, sofá e mudanças de casa.',
+    polos: 'O Barra Shopping e o Shopping Metropolitano Barra ficam a poucos minutos.',
+    acesso: 'Ruas internas estreitas; o utilitário para onde há espaço e a equipe segue a pé.',
+    ruas: 'Bairro plano, de casas, vilas e prédios baixos, entre grandes vias expressas.',
+    dica: 'Como a Gardênia fica ao lado da Linha Amarela, um frete para o Méier ou para a Tijuca é rápido fora do pico. Diga o melhor horário nos dois endereços.',
+    trajetos: [['Barra da Tijuca', 'pela Avenida Ayrton Senna'], ['Anil', 'pela Estrada de Jacarepaguá'], ['Méier', 'pela Linha Amarela']],
+    vizinhos: ['Anil', 'Cidade de Deus', 'Freguesia de Jacarepaguá', 'Jacarepaguá'],
+    faq: [
+      ['Fazem frete na Gardênia Azul?', 'Fazemos. Mande fotos e o endereço.'],
+      ['Levam para a Zona Norte pela Linha Amarela?', 'Levamos. Informe o destino.'],
+    ],
+  },
+  'Gericinó': {
+    resumo: 'Gericinó fica entre Bangu, Padre Miguel e a divisa com Nilópolis e Mesquita, ao pé da serra de mesmo nome. Tem áreas residenciais e grandes áreas institucionais, e o frete atende casas da região com compras em Bangu.',
+    itens: 'Cama, guarda-roupa, fogão, geladeira e mudanças de família.',
+    polos: 'O Bangu Shopping e o calçadão de Bangu são as compras mais próximas.',
+    acesso: 'Ruas residenciais planas e algumas sem asfalto; o utilitário atende a maior parte.',
+    ruas: 'Bairro plano perto da Avenida Brasil, com casas e conjuntos, e a serra ao fundo.',
+    dica: 'Mande a localização exata e uma foto da rua, principalmente se ela for de terra. Em dias de chuva forte, pode ser melhor remarcar.',
+    trajetos: [['Bangu', 'pela Avenida Brasil'], ['Padre Miguel', 'pelas ruas internas'], ['Nilópolis', 'pela divisa']],
+    vizinhos: ['Bangu', 'Padre Miguel', 'Realengo', 'Senador Camará'],
+    faq: [
+      ['Fazem frete em Gericinó?', 'Fazemos. Mande a localização e uma foto da rua.'],
+      ['Levam para a Baixada?', 'Levamos. Diga a cidade de destino.'],
+    ],
+  },
+  'Grumari': {
+    resumo: 'Grumari é uma área de preservação com praias, sítios e restaurantes entre o Recreio e a Barra de Guaratiba, acessada por uma estrada estreita e sinuosa. O frete aqui é de casas, sítios e restaurantes, com veículo do porte certo para a estrada.',
+    itens: 'Móveis de varanda, mesas e cadeiras de restaurante, geladeira, freezer e móveis rústicos.',
+    polos: 'As compras vêm do Recreio, da Barra da Tijuca e de Vargem Grande.',
+    acesso: 'A Estrada do Grumari tem curvas fechadas e subidas fortes; caminhões grandes não passam. Usamos utilitário ou caminhão pequeno.',
+    ruas: 'Área de mata atlântica e praia, com poucas construções e acessos de terra.',
+    dica: 'Nos fins de semana de sol, a estrada fica cheia de carros de praia. Marque o frete em dia útil e cedo.',
+    trajetos: [['Recreio dos Bandeirantes', 'pela Estrada do Grumari'], ['Barra de Guaratiba', 'pela Estrada do Grumari'], ['Vargem Grande', 'pela Estrada dos Bandeirantes']],
+    vizinhos: ['Recreio dos Bandeirantes', 'Barra de Guaratiba', 'Vargem Grande', 'Guaratiba'],
+    faq: [
+      ['O caminhão passa na Estrada do Grumari?', 'Caminhão grande, não. Usamos veículo menor e, se preciso, mais de uma viagem.'],
+      ['Fazem frete para restaurante em Grumari?', 'Fazemos, em dia útil e fora do movimento de praia.'],
+    ],
+  },
+};
