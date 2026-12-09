@@ -2,15 +2,16 @@
 // "Ficha do bairro": bloco de conteúdo local das páginas reescritas (auditoria 8.3).
 // O elemento de destaque é a linha de trajeto, desenhada como uma linha de trem/BRT:
 // o bairro é a estação de origem e cada destino comum é uma parada, com a via usada.
-const { local, name, location, variant = 'mudanca' } = Astro.props;
+const { local, name, location, variant = 'mudanca', fatos, origem = 'saindo' } = Astro.props;
 const isFrete = variant === 'frete';
 const heading = isFrete ? `Como é o frete ${location} RJ` : `Como é fazer mudança ${location} RJ`;
-const facts = isFrete
+const facts = fatos ?? (isFrete
   ? [['Fretes mais pedidos', local.frete.itens], ['Onde se compra perto', local.frete.polos], ['Veículo e parada', local.frete.acesso]]
-  : [['Imóveis do bairro', local.imoveis], ['Ruas e relevo', local.relevo], ['Fique atento', local.atencao]];
-const neighbours = local.vizinhos
-  .map((item) => ({ name: item.name, href: isFrete ? item.frete : item.mudanca }))
-  .filter((item) => item.href);
+  : [['Imóveis do bairro', local.imoveis], ['Ruas e relevo', local.relevo], ['Fique atento', local.atencao]]);
+// Vizinhos em texto, sem link: a linkagem entre bairros é feita só pelo cinturão (src/data/linkagem.js),
+// em que cada bairro linka para o próximo e nunca de volta.
+const neighbours = local.vizinhos.map((item) => item.name);
+const listaVizinhos = neighbours.length > 1 ? `${neighbours.slice(0, -1).join(', ')} e ${neighbours.at(-1)}` : neighbours[0];
 ---
 <section class="ficha" aria-labelledby={`ficha-${variant}`}>
   <div class="container ficha-grid">
@@ -21,7 +22,7 @@ const neighbours = local.vizinhos
       </dl>
     </div>
     <figure class="linha">
-      <figcaption>Trajetos mais comuns {isFrete ? 'de frete' : 'de mudança'} saindo {location}</figcaption>
+      <figcaption>Trajetos mais comuns {isFrete ? 'de frete' : 'de mudança'} {origem} {location}</figcaption>
       <ol>
         <li class="origem"><strong>{name}</strong><span>ponto de partida</span></li>
         {local.trajetos.map(([destino, via]) => <li><strong>{destino}</strong><span>{via}</span></li>)}
@@ -29,10 +30,7 @@ const neighbours = local.vizinhos
     </figure>
   </div>
   {neighbours.length > 0 && (
-    <nav class="container vizinhos" aria-label={`Bairros vizinhos de ${name}`}>
-      <p>{isFrete ? 'Frete nos bairros vizinhos:' : 'Também atendemos os bairros vizinhos:'}</p>
-      <ul>{neighbours.map((item) => <li><a href={item.href}>{item.name}</a></li>)}</ul>
-    </nav>
+    <p class="container vizinhos">{isFrete ? `Fazemos frete ${location} e nos bairros vizinhos: ${listaVizinhos}.` : `Também atendemos os bairros vizinhos: ${listaVizinhos}.`}</p>
   )}
 </section>
 
@@ -59,12 +57,7 @@ const neighbours = local.vizinhos
   .linha span{color:#b9d9dc;font-size:.9rem;line-height:1.45}
   .linha li.origem span{color:#ffb3a3}
 
-  .vizinhos{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem;margin-top:clamp(2rem,4vw,3rem)}
-  .vizinhos p{margin:0;font-weight:700;color:var(--ink)}
-  .vizinhos ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:0;padding:0}
-  .vizinhos a{color:var(--teal);font-weight:700;text-underline-offset:3px}
-  .vizinhos a:hover{color:var(--coral-dark)}
-  .vizinhos a:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+  .vizinhos{margin-top:clamp(2rem,4vw,3rem);color:var(--muted, #4a5d61);max-width:75ch}
 
   @media(max-width:900px){.ficha-grid{grid-template-columns:1fr}}
   @media(max-width:560px){.ficha-fatos div{grid-template-columns:1fr;gap:.3rem}}

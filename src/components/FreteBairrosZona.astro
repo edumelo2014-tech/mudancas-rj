@@ -1,0 +1,45 @@
+---
+// Lista de bairros de uma zona, agrupada por sub-região, para as páginas "Frete na Zona X RJ"
+// e para a parte regional de "Frete no Centro RJ".
+import { freteNeighborhoods } from '../data/freteNeighborhoods.js';
+import { isRedirected } from '../data/consolidation.js';
+const { titulo, intro, grupos, excluir = '' } = Astro.props;
+const ativos = Object.fromEntries(
+  freteNeighborhoods.filter((item) => !isRedirected(item.slug)).map((item) => [item.name, item]),
+);
+const lista = grupos
+  .map(([nome, texto, bairros]) => [nome, texto, bairros.filter((bairro) => bairro !== excluir && ativos[bairro]).map((bairro) => ativos[bairro])])
+  .filter(([, , bairros]) => bairros.length > 0);
+---
+<section class="section zona-bairros">
+  <div class="container">
+    <div class="zona-bairros-head">
+      <h2>{titulo}</h2>
+      <p>{intro}</p>
+    </div>
+    <div class="zona-grupos">
+      {lista.map(([nome, texto, bairros]) => (
+        <section class="zona-grupo">
+          <h3>{nome}</h3>
+          <p>{texto}</p>
+          <ul>{bairros.map((item) => <li><a href={`/${item.slug}/`}>Frete {item.prep} {item.name} RJ</a></li>)}</ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .zona-bairros{background:#f5fafa}
+  .zona-bairros-head{max-width:70ch;margin-bottom:2rem}
+  .zona-grupos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 3rem}
+  .zona-grupo{border-top:3px solid var(--teal);padding-top:1.1rem}
+  .zona-grupo h3{font-size:1.2rem;margin:0 0 .4rem}
+  .zona-grupo p{margin:0 0 .9rem;max-width:60ch}
+  .zona-grupo ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.5rem}
+  .zona-grupo li{break-inside:avoid;margin:0 0 .45rem}
+  .zona-grupo a{color:var(--teal);font-weight:700;text-underline-offset:3px}
+  .zona-grupo a:hover{color:var(--coral-dark)}
+  .zona-grupo a:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+  @media (max-width:800px){.zona-grupos{grid-template-columns:1fr}.zona-grupo ul{columns:1}}
+</style>

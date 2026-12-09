@@ -4,6 +4,9 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import CTA from '../components/CTA.astro';
 import SectionWhatsApp from '../components/SectionWhatsApp.astro';
 import { responsiveImage } from '../data/images.js';
+import { proximaMudanca } from '../data/linkagem.js';
+// Cinturão de links da Zona Norte: a Tijuca linka para o próximo bairro do anel.
+const proximo = proximaMudanca('Tijuca');
 
 const title = 'Mudança na Tijuca RJ | Serviço Profissional com Cuidado';
 const description = 'Mudança na Tijuca RJ para casas, apartamentos e empresas. Serviço planejado, cuidado no transporte e orçamento rápido. Solicite pelo WhatsApp.';
@@ -109,7 +112,7 @@ const faqSchema = {
 
     <section class="section payment"><div class="container split"><div data-reveal><span class="eyebrow">Condições comerciais</span><h2>Formas de Pagamento para o Serviço de Mudança</h2><p>As formas de pagamento disponíveis devem ser informadas na proposta comercial antes da confirmação. Consulte o atendimento para conhecer as opções aplicáveis ao orçamento da sua mudança.</p></div><div class="payment-note" data-reveal><strong>Confirme antes de contratar</strong><p>Valor, forma de pagamento, etapas incluídas, data e responsabilidades devem ficar claros na proposta.</p></div></div></section>
 
-    <section class="section coverage"><div class="container split"><div data-reveal><span class="eyebrow">Origem ou destino no bairro</span><h2>Atendimento de Mudança na Tijuca e Região</h2><p>O atendimento pode ter origem ou destino na Tijuca e seguir para outras regiões do Rio de Janeiro, conforme trajeto, data, volume e disponibilidade. Para conhecer a cobertura regional e as demais páginas locais, consulte <a href="/zona-norte-rj/">mudanças na Zona Norte do RJ</a>.</p><p>Você também pode conhecer a página de <a href="/mudanca-em-vila-isabel-rj/">mudança em Vila Isabel</a> ou acessar a <a href="/">empresa de mudanças no RJ</a> para uma visão geral do atendimento.</p></div><div class="coverage-card" data-reveal><span>Tijuca</span><p>Praça Saens Peña · Conde de Bonfim · Uruguai · Afonso Pena</p></div></div></section>
+    <section class="section coverage"><div class="container split"><div data-reveal><span class="eyebrow">Origem ou destino no bairro</span><h2>Atendimento de Mudança na Tijuca e Região</h2><p>O atendimento pode ter origem ou destino na Tijuca e seguir para outras regiões do Rio de Janeiro, conforme trajeto, data, volume e disponibilidade. Para conhecer a cobertura regional e as demais páginas locais, consulte <a href="/zona-norte-rj/">mudanças na Zona Norte do RJ</a>.</p><p>Daqui atendemos também o bairro vizinho: veja <a href={proximo.path}>mudança {proximo.prep} {proximo.name} RJ</a>. Para uma visão geral do atendimento em todo o Rio de Janeiro, acesse a <a href="/">empresa de mudanças no RJ</a>.</p></div><div class="coverage-card" data-reveal><span>Tijuca</span><p>Praça Saens Peña · Conde de Bonfim · Uruguai · Afonso Pena</p></div></div></section>
 
     <div class="container inline-whatsapp before-faq"><SectionWhatsApp label="Falar pelo WhatsApp e pedir orçamento" href={whatsappHref} /></div>
 

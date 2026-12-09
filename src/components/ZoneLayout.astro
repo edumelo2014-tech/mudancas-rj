@@ -5,10 +5,12 @@ import Breadcrumb from './Breadcrumb.astro';
 import CTA from './CTA.astro';
 import SectionWhatsApp from './SectionWhatsApp.astro';
 import { responsiveImage } from '../data/images.js';
+import { freteDaZona } from '../data/linkagem.js';
 
 const { zone, neighborhoods } = Astro.props;
 const zonePrep = zone.slug === 'centro-rj' ? 'no' : 'na';
 const zoneLocation = `${zonePrep} ${zone.name}`;
+const zoneFrete = freteDaZona(zone.slug);
 const canonical = `/${zone.slug}/`;
 const root = Astro.site ?? Astro.url.origin;
 const url = new URL(canonical, root).href;
@@ -67,7 +69,7 @@ const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:
 
     <section class="section preparation"><div class="container split"><div data-reveal><span class="eyebrow">Antes do dia marcado</span><h2>Como Preparar a Mudança {zoneLocation}</h2><p>Revise a lista de itens, confirme os responsáveis pela origem e pelo destino e deixe corredores e entradas livres. Avise se houver mudança no volume, novos móveis ou qualquer limitação de acesso que não tenha sido informada.</p><p>Prepare eletrodomésticos conforme as orientações do fabricante, identifique caixas por cômodo e separe objetos pessoais. Um roteiro antecipado ajuda a evitar decisões de última hora.</p></div><ol class="day-list" data-reveal><li>Confirme data e responsáveis</li><li>Revise o inventário</li><li>Identifique caixas por ambiente</li><li>Separe documentos pessoais</li><li>Libere entradas e corredores</li><li>Reconfirme as regras dos imóveis</li></ol></div></section>
 
-    <section class="section linking"><div class="container split"><div data-reveal><span class="eyebrow">Navegação regional</span><h2>Consulte os Bairros e a Cobertura da {zone.name}</h2><p>Esta página organiza todos os bairros enviados para a {zone.name}. Cada card conduz a uma landing page local, que por sua vez retorna para esta página-pilar e indica outro bairro da mesma região.</p><p>Para uma visão geral do atendimento, acesse a <a href="/">empresa de mudanças no RJ</a>. Para um caso específico, selecione o bairro desejado ou envie os endereços pelo WhatsApp.</p></div><aside class="zone-card" data-reveal><span>{zone.name}</span><strong>{neighborhoods.slice(0,6).map(item=>item.name).join(' · ')}</strong><p>Consulte a página local do bairro de origem ou destino.</p></aside></div></section>
+    <section class="section linking"><div class="container split"><div data-reveal><span class="eyebrow">Navegação regional</span><h2>Consulte os Bairros e a Cobertura da {zone.name}</h2><p>Acima estão todos os bairros {zoneLocation} que atendemos, cada um com acessos, imóveis e trajetos próprios. Se você precisa transportar só alguns itens, como um móvel, um eletrodoméstico ou uma compra de loja, veja a página de <a href={zoneFrete.path}>{zoneFrete.texto}</a>.</p><p>Para uma visão geral do atendimento, acesse a <a href="/">empresa de mudanças no RJ</a>. Para um caso específico, selecione o bairro desejado ou envie os endereços pelo WhatsApp.</p></div><aside class="zone-card" data-reveal><span>{zone.name}</span><strong>{neighborhoods.slice(0,6).map(item=>item.name).join(' · ')}</strong><p>Consulte a página local do bairro de origem ou destino.</p></aside></div></section>
 
     <div class="container inline-whatsapp before-faq"><SectionWhatsApp label="Falar pelo WhatsApp e pedir orçamento" href={whatsappHref} /></div>
     <section class="section faq-section"><div class="container"><div class="section-heading center" data-reveal><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas sobre Mudança {zoneLocation} RJ</h2></div><div class="faq-grid">{faq.map(([q,a],i)=><details open={i===0} data-reveal><summary>{q}</summary><p>{a}</p></details>)}</div></div></section>

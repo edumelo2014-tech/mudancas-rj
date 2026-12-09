@@ -11,15 +11,18 @@ import { residentialNeighborhoods } from '../data/residentialNeighborhoods.js';
 import { freteNeighborhoods } from '../data/freteNeighborhoods.js';
 import FreteNeighborhoodLayout from '../components/FreteNeighborhoodLayout.astro';
 import { isRedirected } from '../data/consolidation.js';
+import FreteZoneLayout from '../components/FreteZoneLayout.astro';
+import { freteZonas } from '../data/freteZonas.js';
 export function getStaticPaths(){return [
   ...specializedServices.map(service=>({params:{slug:service.slug},props:{service,kind:'specialized'}})),
   ...coreServices.map(service=>({params:{slug:service.slug},props:{service,kind:'core'}})),
   ...neighborhoods.filter(neighborhood=>neighborhood.slug!=='mudanca-na-tijuca-rj').map(neighborhood=>({params:{slug:neighborhood.slug},props:{neighborhood,kind:'neighborhood'}})),
   ...residentialNeighborhoods.filter(neighborhood=>neighborhood.slug!=='mudanca-residencial-em-campo-grande-rj').map(neighborhood=>({params:{slug:neighborhood.slug},props:{neighborhood,kind:'residential-neighborhood'}})),
   ...freteNeighborhoods.filter(neighborhood=>neighborhood.slug!=='frete-em-campo-grande-rj').map(neighborhood=>({params:{slug:neighborhood.slug},props:{neighborhood,kind:'frete-neighborhood'}})),
+  ...Object.values(freteZonas).filter(zona=>zona.slug.startsWith('frete-na-zona-')).map(zona=>({params:{slug:zona.slug},props:{zona,kind:'frete-zone'}})),
   ...Object.values(neighborhoodZones).filter(zone=>zone.slug!=='zona-norte-rj').map(zone=>({params:{slug:zone.slug},props:{zone,zoneNeighborhoods:neighborhoods.filter(item=>item.zone.slug===zone.slug),kind:'zone'}}))
 // Páginas consolidadas (301 no vercel.json) não são geradas nem entram no sitemap.
 ].filter(({params})=>!isRedirected(params.slug));}
-const { service, neighborhood, zone, zoneNeighborhoods, kind } = Astro.props;
+const { service, neighborhood, zone, zoneNeighborhoods, zona, kind } = Astro.props;
 ---
-{kind === 'core' ? <CoreServiceLayout {service} /> : kind === 'neighborhood' ? <NeighborhoodLayout {neighborhood} /> : kind === 'residential-neighborhood' ? <ResidentialNeighborhoodLayout {neighborhood} /> : kind === 'frete-neighborhood' ? <FreteNeighborhoodLayout {neighborhood} /> : kind === 'zone' ? <ZoneLayout {zone} neighborhoods={zoneNeighborhoods} /> : <SpecializedServiceLayout {service} />}
+{kind === 'core' ? <CoreServiceLayout {service} /> : kind === 'neighborhood' ? <NeighborhoodLayout {neighborhood} /> : kind === 'residential-neighborhood' ? <ResidentialNeighborhoodLayout {neighborhood} /> : kind === 'frete-neighborhood' ? <FreteNeighborhoodLayout {neighborhood} /> : kind === 'zone' ? <ZoneLayout {zone} neighborhoods={zoneNeighborhoods} /> : kind === 'frete-zone' ? <FreteZoneLayout {zona} /> : <SpecializedServiceLayout {service} />}

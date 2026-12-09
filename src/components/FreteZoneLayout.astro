@@ -1,0 +1,65 @@
+---
+// Página "Frete na Zona Norte/Sul/Oeste RJ": conteúdo próprio da zona (src/data/freteZonas.js),
+// bairros agrupados por sub-região e links para o pilar /fretes-rj/ e para o hub de mudança da zona.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import SectionWhatsApp from './SectionWhatsApp.astro';
+import LocalProfile from './LocalProfile.astro';
+import FreteBairrosZona from './FreteBairrosZona.astro';
+const { zona } = Astro.props;
+const { nome, prep, slug, hub, destaque, resumo, vias, compras, imoveis, dica, trajetos, grupos } = zona;
+const location = `${prep} ${nome}`;
+const keyword = `Frete ${location} RJ`;
+const total = grupos.reduce((sum, [, , bairros]) => sum + bairros.length, 0);
+const title = `${keyword} | Móveis, Caixas e Eletrodomésticos`;
+const description = `${keyword} para móveis, eletrodomésticos e compras de loja, ${destaque}. Mande fotos e os endereços pelo WhatsApp.`;
+const canonical = `/${slug}/`;
+const root = Astro.site ?? Astro.url.origin;
+const url = new URL(canonical, root).href;
+const message = `Olá, gostaria de solicitar um orçamento de frete ${location} RJ.`;
+const href = `https://wa.me/5521976810442?text=${encodeURIComponent(message)}`;
+const baseFaq = [
+  ['Quanto custa um frete?', 'O valor depende dos itens, das dimensões, do peso, da distância e dos acessos de coleta e entrega. Com fotos e os dois endereços, o orçamento sai mais preciso.'],
+  ['Preciso desmontar os móveis?', 'Depende do móvel e do caminho até o veículo. Mande as medidas da peça, das portas e do elevador; se a desmontagem for necessária, ela é combinada no orçamento.'],
+];
+const faq = [...zona.faq, ...baseFaq];
+const schema = [
+  {'@context':'https://schema.org','@type':'Service',name:keyword,description,url,serviceType:'Frete para móveis, caixas e eletrodomésticos',areaServed:{'@type':'Place',name:`${nome}, Rio de Janeiro, RJ`},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97681-0442'}},
+  {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
+];
+const perfil = { trajetos, vizinhos: [] };
+const fatos = [['Vias e trânsito', vias], ['Onde se compra', compras], ['Imóveis e acessos', imoveis]];
+const planningCards = [
+  ['Lista dos itens', 'Diga o que vai: cada móvel, eletrodoméstico e a quantidade de caixas, com as medidas aproximadas das peças maiores.'],
+  ['Fotos do caminho', `Fotografe a entrada, a escada, o elevador e o trecho até a rua. ${nome === 'Zona Sul' ? 'Em prédio antigo, inclua o interior do elevador.' : 'Em casa de vila ou condomínio, inclua o caminho até o portão.'}`],
+  ['Coleta confirmada', 'Em loja ou depósito, confirme a liberação, o horário e quem acompanha a retirada.'],
+  ['Destino preparado', 'Deixe o acesso livre e diga em que cômodo cada peça deve ficar.'],
+];
+---
+<BaseLayout {title} {description} {canonical} {schema} whatsappMessage={message} localFooter>
+  <section class="hero"><Breadcrumb items={[{href:'/fretes-rj/',label:'Fretes'},{label:`${nome} RJ`}]} light /><div class="container hero-grid"><div><span class="eyebrow">{keyword}</span><h1>{keyword} para Móveis, Caixas e Eletrodomésticos</h1><p>Coleta e entrega de móveis, eletrodomésticos, caixas e compras em {total} bairros, {destaque}, com avaliação dos acessos antes de confirmar.</p><a class="btn" href={href} rel="nofollow">Solicitar orçamento</a></div><img src="/images/imagens frete rj/equipe-caminhao.avif" alt={`Equipe e caminhão para frete ${location} RJ`} width="1200" height="896" loading="eager" /></div></section>
+  <article>
+    <section class="section"><div class="container grid-2"><div><span class="eyebrow">Organização do atendimento</span><h2>Atendimento de frete {location} RJ</h2></div><div><p>{resumo}</p><p>Cada bairro tem a sua página, com os acessos, as compras mais comuns e os trajetos de lá. Para o serviço na cidade inteira, veja a página de <a href="/fretes-rj/">fretes no RJ</a>. Se for a casa inteira, e não só alguns itens, a página de <a href={hub}>mudança {location} RJ</a> explica como funciona.</p></div></div></section>
+
+    <LocalProfile local={perfil} name={nome} location={location} variant="frete" fatos={fatos} origem="saindo da" />
+
+    <FreteBairrosZona titulo={`Frete nos bairros da ${nome} RJ`} intro={`Atendemos os ${total} bairros abaixo, agrupados por região. Escolha o bairro de coleta ou de entrega para ver como funciona o frete lá.`} grupos={grupos} />
+
+    <section class="section soft"><div class="container"><span class="eyebrow">Atendimento local</span><h2>Empresa de Frete {location} RJ com Atendimento Local</h2><p class="lead">O nome do bairro ajuda, mas quem define o frete é o endereço: portão, portaria, elevador, escada e a distância entre o veículo e a porta. Por isso cada pedido é avaliado com os dados dos dois endereços.</p><div class="grid-4 cards"><article><h3>Frete de móveis {location} RJ</h3><p>Sofás, camas, mesas, armários e estantes, conforme as medidas e os acessos.</p></article><article><h3>Eletrodomésticos</h3><p>Geladeiras, máquinas de lavar, fogões e freezers, com o preparo indicado pelo fabricante.</p></article><article><h3>Compras de loja</h3><p>Retirada em loja, shopping ou depósito, com o pedido liberado e o horário confirmado.</p></article><article class="darkcard"><h3>Precisa de orçamento para frete {location} RJ?</h3><a class="btn" href={href} rel="nofollow">Pedir orçamento</a></article></div></div></section>
+
+    <section class="section guide"><div class="container"><div class="section-heading"><span class="eyebrow">Planejamento prático</span><h2>Como preparar um frete {location} RJ</h2><p>Um pedido bem descrito evita surpresa no dia. O que importa é o que vai ser levado, por onde passa e como chega no destino.</p><p class="dica-local"><strong>{location.charAt(0).toUpperCase() + location.slice(1)}:</strong> {dica}</p></div><div class="grid-4 icon-cards">{planningCards.map(([titulo,texto])=><article><h3>{titulo}</h3><p>{texto}</p></article>)}</div></div></section>
+
+    <section class="section dark"><div class="container"><span class="eyebrow">Passo a passo</span><h2>Como funciona o frete {location} RJ</h2><ol class="steps"><li><h3>Envio das informações</h3><p>Itens, fotos, os dois endereços e a data.</p></li><li><h3>Avaliação</h3><p>Medidas, peso, acessos e trajeto.</p></li><li><h3>Confirmação</h3><p>Valor, horário e quem acompanha.</p></li><li><h3>Coleta e entrega</h3><p>Execução no horário combinado.</p></li></ol></div></section>
+
+    <section class="section"><div class="container grid-2"><div><span class="eyebrow">Orçamento</span><h2>O que influencia o valor do frete {location} RJ?</h2><p>Quantidade e tamanho dos itens, peso, distância entre os endereços, horário do trajeto e as condições de acesso nos dois lados. Escada sem elevador, caminho longo até o veículo e peças que precisam de desmontagem também entram na conta.</p></div><div><span class="eyebrow">Informações para avaliação</span><h2>O que informar antes de pedir orçamento?</h2><ul><li>endereços de coleta e entrega</li><li>fotos e medidas dos itens</li><li>andar, escada ou elevador</li><li>data e horário desejados</li></ul></div></div></section>
+
+    <section class="section dark"><div class="container"><span class="eyebrow">Dúvidas comuns</span><h2>Perguntas frequentes sobre frete {location} RJ</h2><div class="faq">{faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</div></div></section>
+
+    <section class="section"><div class="container grid-2"><div><span class="eyebrow">Frete {location}</span><h2>Precisa de frete {location} RJ?</h2><p>Mande pelo WhatsApp os itens, as fotos e os dois endereços. A resposta vem com a avaliação do que é preciso para a coleta e a entrega.</p></div><div><SectionWhatsApp label="Solicitar orçamento pelo WhatsApp" href={href} /></div></div></section>
+  </article>
+</BaseLayout>
+<style>
+.hero{background:linear-gradient(135deg,#073f48,#0d6671);color:#fff;padding:0 0 4rem}.hero-grid,.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding-top:2rem}.hero h1{color:#fff;font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.02}.hero p{color:#d8eaec;font-size:1.1rem}.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:25px}.soft{background:#eaf7f7}.cards,.icon-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}.cards article,.icon-cards article{border:1px solid var(--line);border-radius:20px;padding:1.3rem;background:#fff}.cards h3,.icon-cards h3{font-size:1.05rem}.darkcard{background:#0d5661!important;color:#fff}.darkcard h3{color:#fff}.guide{background:#f7fbfb}.dark{background:#073f48;color:#fff}.dark h2{color:#fff}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:0;list-style:none}.steps li{border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:1.2rem}.steps h3{color:#fff;font-size:1rem}.faq{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}.faq details{padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.2)}.faq summary{font-weight:800;cursor:pointer}.faq p{color:#d8eaec}li{margin:.5rem 0}
+.dica-local{margin-top:1rem;padding:1rem 1.2rem;border-left:4px solid var(--coral);background:#fff;border-radius:0 12px 12px 0;max-width:75ch}
+@media(max-width:800px){.hero-grid,.grid-2,.cards,.icon-cards,.steps,.faq{grid-template-columns:1fr}.hero img{max-height:380px}.hero-grid{gap:1rem}}
+</style>

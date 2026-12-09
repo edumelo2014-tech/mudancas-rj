@@ -4,7 +4,8 @@
 // - Onde existem "mudança em" e "mudança residencial em", fica só a principal do Anexo A.
 //   A outra recebe 301 e sai do build e do sitemap.
 // - Frete continua como página separada em todos os bairros.
-// - As 8 agregadoras de zona (frete e mudança residencial) recebem 301 para os hubs de zona.
+// - As agregadoras de mudança residencial por zona recebem 301 para os hubs de zona.
+// - Frete por zona: páginas próprias (frete-na-zona-norte/sul/oeste-rj); a região central fica em frete-no-centro-rj.
 // - Centro: /centro-rj/ é o hub. "Mudança no Centro" e "mudança residencial no Centro"
 //   recebem 301 para ele; "frete no Centro" continua.
 // - Freguesia (Ilha do Governador): o frete passa a usar o mesmo padrão de endereço
@@ -29,11 +30,10 @@ export const residentialPrincipalNames = new Set([
 const CENTRO_HUB = '/centro-rj/';
 const path = (slug) => `/${slug}/`;
 
+// "Frete na Zona Norte/Sul/Oeste RJ" voltaram como páginas próprias e completas (decisão do cliente, 09/12/2026).
+// A região central usa "Frete no Centro RJ", que já existia como página do bairro e passou a listar a região.
 const zoneAggregators = {
-  'frete-na-zona-norte-rj': '/zona-norte-rj/',
-  'frete-na-zona-oeste-rj': '/zona-oeste-rj/',
-  'frete-na-zona-sul-rj': '/zona-sul-rj/',
-  'frete-na-regiao-central-rj': CENTRO_HUB,
+  'frete-na-regiao-central-rj': '/frete-no-centro-rj/',
   'mudanca-residencial-na-zona-norte-rj': '/zona-norte-rj/',
   'mudanca-residencial-na-zona-oeste-rj': '/zona-oeste-rj/',
   'mudanca-residencial-na-zona-sul-rj': '/zona-sul-rj/',

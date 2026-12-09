@@ -5,9 +5,13 @@ import SectionWhatsApp from '../components/SectionWhatsApp.astro';
 import LocalProfile from '../components/LocalProfile.astro';
 import RegioesBairro from '../components/RegioesBairro.astro';
 import { getFreteContent } from '../data/freteContent/index.js';
+import { proximoFrete, freteDaZona } from '../data/linkagem.js';
 
 // Conteúdo próprio de Campo Grande (src/data/freteContent/campoGrande.js).
 const local = getFreteContent('Campo Grande');
+// Cinturão de links da Zona Oeste: Campo Grande linka para o próximo bairro do anel.
+const proximo = proximoFrete('Campo Grande');
+const zonaFrete = freteDaZona('zona-oeste-rj');
 
 const title = 'Frete em Campo Grande RJ | Móveis e Pequenos Volumes';
 const description = 'Frete em Campo Grande RJ para móveis, eletrodomésticos, caixas e compras. Informe coleta, entrega e acessos para solicitar orçamento.';
@@ -40,7 +44,7 @@ const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:
 
 <BaseLayout {title} {description} {canonical} schema={[serviceSchema,faqSchema]} {whatsappMessage} localFooter>
   <section class="local-hero">
-    <Breadcrumb items={[{href:'/servicos/',label:'Serviços'},{href:'/fretes-rj/',label:'Fretes'},{label:'Campo Grande RJ'}]} light />
+    <Breadcrumb items={[{href:'/servicos/',label:'Serviços'},{href:'/fretes-rj/',label:'Fretes'},{href:zonaFrete.path,label:'Zona Oeste'},{label:'Campo Grande RJ'}]} light />
     <div class="container hero-grid">
       <div class="hero-copy" data-reveal>
         <span class="eyebrow">FRETE EM CAMPO GRANDE RJ</span>
@@ -55,7 +59,7 @@ const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:
   <article>
     <section class="section responsible"><div class="container split">
       <div data-reveal><span class="eyebrow">Organização do atendimento</span><h2>Atendimento de frete em Campo Grande RJ</h2></div>
-      <div data-reveal><p>{local.frete.resumo}</p><p>O atendimento começa pela identificação dos itens, dos dois endereços e das condições de acesso. Um móvel, eletrodoméstico, caixa ou compra retirada em loja pode exigir cuidados diferentes conforme peso, dimensões e percurso.</p><p>Fotos do item e do caminho entre a entrada e o veículo ajudam a avaliar portões, escadas, elevadores, corredores e a distância de carregamento. Essas informações tornam a coleta e a entrega mais claras antes da data.</p><p>Para conhecer o serviço que orienta esta página local, consulte nossos <a href="/fretes-rj/">fretes no RJ</a>.</p></div>
+      <div data-reveal><p>{local.frete.resumo}</p><p>O atendimento começa pela identificação dos itens, dos dois endereços e das condições de acesso. Um móvel, eletrodoméstico, caixa ou compra retirada em loja pode exigir cuidados diferentes conforme peso, dimensões e percurso.</p><p>Fotos do item e do caminho entre a entrada e o veículo ajudam a avaliar portões, escadas, elevadores, corredores e a distância de carregamento. Essas informações tornam a coleta e a entrega mais claras antes da data.</p><p>Daqui o frete segue também para o bairro vizinho: veja <a href={proximo.path}>frete {proximo.prep} {proximo.name} RJ</a>. Os demais bairros da região estão em <a href={zonaFrete.path}>{zonaFrete.texto}</a>, e o serviço em toda a cidade, em <a href="/fretes-rj/">fretes no RJ</a>.</p></div>
     </div></section>
 
     <LocalProfile {local} name="Campo Grande" location="em Campo Grande" variant="frete" />
@@ -90,7 +94,7 @@ const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:
     </div></section>
 
     <section class="section coverage"><div class="container split">
-      <div data-reveal><span class="eyebrow">Contexto geográfico</span><h2>Atendimento de frete em Campo Grande RJ</h2><p>{local.relevo}</p><p>Em Campo Grande, a mesma coleta pode variar bastante conforme o imóvel e o ponto de parada. Casas com entrada direta, condomínios com portaria e apartamentos com elevador ou escadas exigem percursos diferentes.</p><p>Para itens maiores, informe se há degraus, curvas, corredores estreitos e distância entre o veículo e a entrada. No destino, a análise deve considerar as mesmas condições.</p><p>O frete pode atender origens ou destinos em Campo Grande e em outras regiões, conforme disponibilidade e avaliação dos endereços.</p><p>Para consultar outro bairro da mesma região, veja o <a href="/frete-em-bangu-rj/">frete em Bangu RJ</a>. A lista completa de bairros atendidos está no hub de <a href="/zona-oeste-rj/">mudanças e fretes na Zona Oeste RJ</a>.</p></div>
+      <div data-reveal><span class="eyebrow">Contexto geográfico</span><h2>Atendimento de frete em Campo Grande RJ</h2><p>{local.relevo}</p><p>Em Campo Grande, a mesma coleta pode variar bastante conforme o imóvel e o ponto de parada. Casas com entrada direta, condomínios com portaria e apartamentos com elevador ou escadas exigem percursos diferentes.</p><p>Para itens maiores, informe se há degraus, curvas, corredores estreitos e distância entre o veículo e a entrada. No destino, a análise deve considerar as mesmas condições.</p><p>O frete pode atender origens ou destinos em Campo Grande e em outras regiões, conforme disponibilidade e avaliação dos endereços.</p><p>Se o transporte for da casa inteira, e não só de alguns itens, veja a página de <a href="/mudanca-em-campo-grande-rj/">mudança em Campo Grande RJ</a>.</p></div>
       <div class="local-image" data-reveal><img src="/images/imagens frete rj/equipe-caminhao.avif" alt="Equipe organizando frete para entrega" title="Frete em Campo Grande RJ" width="1200" height="896" loading="lazy" decoding="async" /></div>
     </div></section>
 
