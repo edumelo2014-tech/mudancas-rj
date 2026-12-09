@@ -90,6 +90,11 @@ const norte = [
   ['mudanca-na-vila-kosmos-rj','Vila Kosmos','na'],
   ['mudanca-em-vista-alegre-rj','Vista Alegre','em'],
   ['mudanca-no-zumbi-rj','Zumbi','no'],
+  ['mudanca-em-manguinhos-rj','Manguinhos','em'],  // antes só existia a página residencial
+  ['mudanca-no-jacarezinho-rj','Jacarezinho','no'],  // antes só existia a página residencial
+  ['mudanca-no-complexo-do-alemao-rj','Complexo do Alemão','no'],  // antes só existia a página residencial
+  ['mudanca-na-mare-rj','Maré','na'],  // antes só existia a página residencial
+  ['mudanca-em-ingleses-rj','Ingleses','em'],  // antes só existia a página residencial
 ];
 
 const oeste = [
@@ -134,6 +139,9 @@ const oeste = [
   ['mudanca-em-vargem-pequena-rj','Vargem Pequena','em'],
   ['mudanca-na-vila-militar-rj','Vila Militar','na'],
   ['mudanca-na-vila-valqueire-rj','Vila Valqueire','na'],
+  ['mudanca-na-vila-kennedy-rj','Vila Kennedy','na'],  // antes só existia a página residencial
+  ['mudanca-no-jabour-rj','Jabour','no'],  // antes só existia a página residencial
+  ['mudanca-na-cidade-de-deus-rj','Cidade de Deus','na'],  // antes só existia a página residencial
 ];
 
 const sul = [
@@ -152,6 +160,8 @@ const sul = [
   ['mudanca-no-leme-rj','Leme','no'],
   ['mudanca-em-sao-conrado-rj','São Conrado','em'],
   ['mudanca-na-urca-rj','Urca','na'],
+  ['mudanca-no-vidigal-rj','Vidigal','no'],  // antes só existia a página residencial
+  ['mudanca-na-rocinha-rj','Rocinha','na'],  // antes só existia a página residencial
 ];
 
 const centro = [
@@ -170,6 +180,8 @@ const centro = [
   ['mudanca-em-sao-cristovao-rj','São Cristóvão','em'],
   ['mudanca-na-saude-rj','Saúde','na'],
   ['mudanca-no-vasco-da-gama-rj','Vasco da Gama','no'],
+  ['mudanca-na-mangueira-rj','Mangueira','na'],  // antes só existia a página residencial
+  ['mudanca-em-paqueta-rj','Paquetá','em'],  // antes só existia a página residencial
 ];
 
 const buildZone = (items, zoneKey) => items.map(([slug,name,prep], index) => {

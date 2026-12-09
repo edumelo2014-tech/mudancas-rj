@@ -3,9 +3,13 @@ import { resolvePath } from '../data/consolidation.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import SectionWhatsApp from './SectionWhatsApp.astro';
+import LocalProfile from './LocalProfile.astro';
+import GuiaGeral from './GuiaGeral.astro';
+import { getLocalContent } from '../data/localContent/index.js';
 
 const { neighborhood } = Astro.props;
 const { name, keywordName, prep, keyword, title, description, slug, zoneContext, accessNote, planningNote, images, siblingName, siblingPrep, siblingSlug } = neighborhood;
+const local = getLocalContent(name);
 const canonical = `/${slug}/`;
 const root = Astro.site ?? Astro.url.origin;
 const url = new URL(canonical, root).href;
@@ -16,7 +20,7 @@ const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(what
 const heroDescription = `Atendimento residencial para casas, apartamentos e condomínios ${prep} ${name}, com avaliação do volume, dos acessos e do trajeto antes da confirmação.`;
 const siblingKeyword = `mudança residencial ${siblingPrep} ${siblingName} RJ`;
 
-const faq = [
+const baseFaq = [
   [`Quanto custa uma ${keyword.toLocaleLowerCase('pt-BR')}?`, 'O valor depende do volume, da distância, dos acessos, das características dos itens e dos serviços incluídos. Essas informações são avaliadas antes da apresentação do orçamento.'],
   [`Vocês fazem mudança para apartamento ${prep} ${name}?`, 'O atendimento pode ser avaliado para apartamentos. Informe andar, elevador de serviço, escadas, regras do condomínio e a distância entre o imóvel e o ponto de parada.'],
   [`Atendem casas ${prep} ${name} RJ?`, 'Casas podem ser atendidas conforme disponibilidade e avaliação do volume, dos portões, da circulação interna e do acesso do veículo na origem e no destino.'],
@@ -26,6 +30,8 @@ const faq = [
   ['O condomínio precisa autorizar a mudança?', 'As regras variam. Confirme previamente com os condomínios de origem e destino os dias, horários, acessos e procedimentos permitidos.'],
   ['Como solicitar um orçamento?', 'Envie pelo WhatsApp os endereços, a data pretendida, o tipo de imóvel, a lista ou fotos dos itens e as condições de acesso.'],
 ];
+
+const faq = local ? [...local.faq, baseFaq[7]] : baseFaq;
 
 const serviceSchema = {
   '@context': 'https://schema.org', '@type': 'Service', name: keyword, description, url,
@@ -54,11 +60,27 @@ const faqSchema = {'@context': 'https://schema.org', '@type': 'FAQPage', mainEnt
   <article>
     <section class="section responsible"><div class="container split">
       <div data-reveal><span class="eyebrow">Organização do atendimento</span><h2>Responsável pela mudança residencial {prep} {keywordName} RJ</h2></div>
-      <div data-reveal><p>O atendimento é acompanhado pela equipe responsável pela organização da mudança. Antes da execução, são reunidas informações sobre itens, endereços, tipo de imóvel, acessos, origem e destino.</p><p>Essa leitura diferencia uma retirada direta de uma operação com escadas, elevador, desmontagem, percurso interno longo ou regras de condomínio. O objetivo é alinhar o escopo antes da data.</p><p>{planningNote}</p><p>Para conhecer o serviço que orienta esta página local, consulte nossa <a href="/mudanca-residencial-rj/">mudança residencial no RJ</a>.</p></div>
+      <div data-reveal>{local ? <p>{local.resumo}</p> : <><p>O atendimento é acompanhado pela equipe responsável pela organização da mudança. Antes da execução, são reunidas informações sobre itens, endereços, tipo de imóvel, acessos, origem e destino.</p><p>Essa leitura diferencia uma retirada direta de uma operação com escadas, elevador, desmontagem, percurso interno longo ou regras de condomínio. O objetivo é alinhar o escopo antes da data.</p><p>{planningNote}</p></>}<p>Para conhecer o serviço que orienta esta página local, consulte nossa <a href="/mudanca-residencial-rj/">mudança residencial no RJ</a>.</p></div>
     </div></section>
 
+    {local && <LocalProfile {local} {name} location={`${prep} ${name}`} />}
+
+    {local && <>
+    <section class="section local-service"><div class="container"><div class="section-heading"><h2>Empresa de Mudança Residencial {prep} {keywordName} RJ com Atendimento Local</h2><p>{local.parada}</p><p>{local.condominio}</p></div></div></section>
+    <GuiaGeral tone="mist" items={[
+      {title:`Serviços para mudança residencial ${prep} ${keywordName} RJ`, text:'Casas, apartamentos e mudanças pequenas, com desmontagem, embalagem e montagem quando combinadas no orçamento.', links:[{href:'/mudanca-residencial-rj/',label:'Mudança residencial no RJ'},{href:'/montagem-e-desmontagem-de-moveis-rj/',label:'montagem e desmontagem'},{href:'/embalagem-de-moveis-rj/',label:'embalagem'}]},
+      {title:`Como funciona a mudança residencial ${prep} ${keywordName} RJ`, text:'Você manda endereços, data e fotos pelo WhatsApp; definimos equipe, veículo e etapas e confirmamos tudo antes do dia.', links:[{href:'/como-organizar-uma-mudanca/',label:'Guia para organizar a mudança'}]},
+      {title:`Atendimento de mudança residencial ${prep} ${keywordName} RJ`, text:`Saímos ${prep} ${name} para qualquer bairro do Rio e da Baixada; os destinos mais pedidos estão na linha de trajetos acima.`},
+    ]} />
+    <section class="section faq"><div class="container"><div class="section-heading center"><h2>Perguntas frequentes sobre mudança residencial {prep} {keywordName} RJ</h2></div><div class="faq-grid">{faq.map(([question,answer],index)=><details open={index===0}><summary>{question}</summary><p>{answer}</p></details>)}</div></div></section>
+    <GuiaGeral items={[
+      {title:`Experiência e cuidado em mudanças residenciais ${prep} ${keywordName} RJ`, text:'Antes do dia, conferimos o que não passa montado e onde o caminhão para nos dois endereços.', links:[{href:'/como-embalar-moveis-para-mudanca/',label:'Como embalar móveis'},{href:'/o-que-influencia-o-valor-de-uma-mudanca/',label:'o que muda o valor'}]},
+    ]} />
+    </>}
+
+    {!local && <>
     <section class="section local-service"><div class="container">
-      <div class="section-heading" data-reveal><span class="eyebrow">Atendimento na região</span><h2>Empresa de Mudança Residencial {prep} {keywordName} RJ com Atendimento Local</h2><p>{name} possui endereços com condições diferentes para aproximação, parada e movimentação da carga. {zoneContext.intro}</p><p>{zoneContext.route} {accessNote}</p><p>O planejamento considera o endereço exato, e não somente o nome do bairro. As condições precisam ser confirmadas para a data pretendida.</p></div>
+      <div class="section-heading" data-reveal><span class="eyebrow">Atendimento na região</span><h2>Empresa de Mudança Residencial {prep} {keywordName} RJ com Atendimento Local</h2>{local ? <><p>{local.parada}</p><p>{local.condominio}</p></> : <><p>{name} possui endereços com condições diferentes para aproximação, parada e movimentação da carga. {zoneContext.intro}</p><p>{zoneContext.route} {accessNote}</p></>}<p>O planejamento considera o endereço exato, e não somente o nome do bairro. As condições precisam ser confirmadas para a data pretendida.</p></div>
       <div class="grid-4 service-cards">
         <article class="card image-card" data-reveal><img src={`${imageRoot}${images[1]}`} alt={`Carregamento para ${keyword.toLocaleLowerCase('pt-BR')}`} title={keyword} width="1200" height="896" loading="lazy" decoding="async" /><div><span>01</span><h3>Mudança residencial para casas e apartamentos {prep} {keywordName} RJ</h3><p>Casas, apartamentos e condomínios pedem avaliação de portões, elevadores, escadas, corredores e regras para retirada e entrega.</p></div></article>
         <article class="card image-card" data-reveal><img src={`${imageRoot}${images[2]}`} alt={`Proteção de móvel para ${keyword.toLocaleLowerCase('pt-BR')}`} title={keyword} width="1200" height="896" loading="lazy" decoding="async" /><div><span>02</span><h3>Organização de móveis e caixas da residência</h3><p>O inventário e as fotos ajudam a avaliar móveis, eletrodomésticos, caixas, superfícies delicadas e a necessidade de proteção.</p></div></article>
@@ -102,7 +124,7 @@ const faqSchema = {'@context': 'https://schema.org', '@type': 'FAQPage', mainEnt
       <div data-reveal><span class="eyebrow">Processo e cuidado</span><h2>Experiência e cuidado em mudanças residenciais {prep} {keywordName} RJ</h2><p>A experiência aparece no levantamento e na capacidade de antecipar dificuldades. A avaliação identifica móveis que podem não passar montados, acessos estreitos e diferenças entre retirada e entrega.</p><p>A comunicação mantém atualizados inventário, endereços, responsáveis e horários. Mudanças no volume ou nas condições devem ser informadas.</p><p>{planningNote}</p><p>O cuidado começa no planejamento e continua na conferência dos volumes no destino.</p></div>
       <div class="experience-list" data-reveal><div><b>01</b><strong>Avaliação</strong><p>Itens, imóveis e acessos descritos.</p></div><div><b>02</b><strong>Planejamento</strong><p>Recursos conforme a necessidade.</p></div><div><b>03</b><strong>Comunicação</strong><p>Condições alinhadas previamente.</p></div><div><b>04</b><strong>Retirada e entrega</strong><p>Execução conforme o escopo.</p></div></div>
     </div></section>
-
+    </>}
     <section class="section final-cta"><div class="container final-box" data-reveal><div class="final-copy"><span class="eyebrow">Atendimento residencial {prep} {name}</span><h2>Precisa de mudança residencial {prep} {keywordName} RJ com atendimento rápido?</h2><p>Envie as informações da sua residência e solicite uma avaliação para {name}.</p><a class="btn" href={whatsappHref} rel="nofollow">Solicitar orçamento pelo WhatsApp</a></div></div></section>
   </article>
 </BaseLayout>

@@ -1,0 +1,30 @@
+---
+// Versão curta das orientações gerais nas páginas de bairro com conteúdo local (auditoria 8.3).
+// Cada item mantém o H2 original da página; o detalhe fica nas páginas de serviço e nos guias.
+const { items, tone = 'light' } = Astro.props;
+---
+<section class:list={['guia', tone]}>
+  <div class="container guia-grid">
+    {items.map((item) => (
+      <div class="guia-item">
+        <h2>{item.title}</h2>
+        {item.text && <p>{item.text}</p>}
+        {item.links?.length > 0 && <p class="guia-links">{item.links.map((link, index) => <>{index > 0 && ', '}<a href={link.href} rel={link.rel}>{link.label}</a></>)}.</p>}
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .guia{padding:clamp(2.8rem,6vw,4.5rem) 0}
+  .guia.light{background:#fff}
+  .guia.mist{background:#eef7f7}
+  .guia-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,5vw,4.5rem)}
+  .guia-item{padding:1.4rem 0;border-top:1px solid var(--line)}
+  .guia-item h2{font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.3;margin:0 0 .55rem;max-width:34ch}
+  .guia-item p{margin:0;color:var(--muted);max-width:60ch}
+  .guia-item .guia-links{margin-top:.5rem}
+  .guia-links a{color:var(--teal);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+  .guia-links a:focus-visible{outline:3px solid var(--coral);outline-offset:2px;border-radius:2px}
+  @media(max-width:760px){.guia-grid{grid-template-columns:1fr}}
+</style>

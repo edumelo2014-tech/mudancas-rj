@@ -60,8 +60,9 @@ export const redirectMap = (() => {
       continue;
     }
     if (!residential) continue;
-    if (residentialPrincipalNames.has(mudanca.name)) map[mudanca.slug] = path(residential.slug);
-    else map[residential.slug] = path(mudanca.slug);
+    // Decisão do cliente (09/12/2026): a página principal de cada bairro é sempre "Mudança [prep] Bairro RJ".
+    // A página residencial do mesmo bairro redireciona para ela, inclusive nos 40 bairros do Anexo A.
+    map[residential.slug] = path(mudanca.slug);
   }
   return map;
 })();
@@ -80,7 +81,7 @@ export const resolvePath = (href) => {
 export const principalPathForName = (name) => {
   if (name === 'Centro') return CENTRO_HUB;
   const residential = residentialByName[name];
-  if (!mudancaNames.has(name) || residentialPrincipalNames.has(name)) return residential ? path(residential.slug) : undefined;
+  if (!mudancaNames.has(name)) return residential ? path(residential.slug) : undefined;
   const mudanca = neighborhoods.find((item) => item.name === name);
   return path(mudanca.slug);
 };
