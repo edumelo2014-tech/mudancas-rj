@@ -12,3 +12,4 @@ live-home.html
 .env*
 .env*
 .vercel/
+!.env.example

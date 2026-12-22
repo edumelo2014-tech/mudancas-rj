@@ -69,11 +69,11 @@ const validDescriptions = descriptionOptions.filter(value => [...value].length >
 const description = validDescriptions.sort((a,b) => [...b].length - [...a].length)[0] ?? descriptionOptions[0];
 
 const whatsappMessage = `Vim do Site Mudanças RJ e Quero orçamento de Mudança ${location}`;
-const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(whatsappMessage)}`;
+const whatsappHref = `https://wa.me/5521973619589?text=${encodeURIComponent(whatsappMessage)}`;
 const serviceSchema = {
   '@context':'https://schema.org','@type':'Service',name:`Mudança ${location} RJ`,description,url,
   serviceType:'Serviço de mudança',areaServed:{'@type':'Place',name:`${name}, Rio de Janeiro, RJ`},
-  provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97681-0442'}
+  provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97361-9589'}
 };
 
 const baseFaq = [

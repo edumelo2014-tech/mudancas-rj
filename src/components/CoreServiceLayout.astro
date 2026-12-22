@@ -6,7 +6,7 @@ import CTA from './CTA.astro';
 const { service } = Astro.props;
 const root = Astro.site ?? Astro.url.origin;
 const url = new URL(`/${service.slug}/`,root).href;
-const whatsappHref = service.whatsappMessage ? `https://wa.me/5521976810442?text=${encodeURIComponent(service.whatsappMessage)}` : undefined;
+const whatsappHref = service.whatsappMessage ? `https://wa.me/5521973619589?text=${encodeURIComponent(service.whatsappMessage)}` : undefined;
 const serviceSchema={'@context':'https://schema.org','@type':'Service',name:service.h1,description:service.description,url,areaServed:{'@type':'AdministrativeArea',name:'Rio de Janeiro'},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href}};
 const faqSchema={'@context':'https://schema.org','@type':'FAQPage',mainEntity:service.faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
 ---

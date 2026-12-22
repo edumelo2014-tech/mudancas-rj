@@ -17,14 +17,14 @@ const canonical = `/${slug}/`;
 const root = Astro.site ?? Astro.url.origin;
 const url = new URL(canonical, root).href;
 const message = `Olá, gostaria de solicitar um orçamento de frete ${location} RJ.`;
-const href = `https://wa.me/5521976810442?text=${encodeURIComponent(message)}`;
+const href = `https://wa.me/5521973619589?text=${encodeURIComponent(message)}`;
 const baseFaq = [
   ['Quanto custa um frete?', 'O valor depende dos itens, das dimensões, do peso, da distância e dos acessos de coleta e entrega. Com fotos e os dois endereços, o orçamento sai mais preciso.'],
   ['Preciso desmontar os móveis?', 'Depende do móvel e do caminho até o veículo. Mande as medidas da peça, das portas e do elevador; se a desmontagem for necessária, ela é combinada no orçamento.'],
 ];
 const faq = [...zona.faq, ...baseFaq];
 const schema = [
-  {'@context':'https://schema.org','@type':'Service',name:keyword,description,url,serviceType:'Frete para móveis, caixas e eletrodomésticos',areaServed:{'@type':'Place',name:`${nome}, Rio de Janeiro, RJ`},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97681-0442'}},
+  {'@context':'https://schema.org','@type':'Service',name:keyword,description,url,serviceType:'Frete para móveis, caixas e eletrodomésticos',areaServed:{'@type':'Place',name:`${nome}, Rio de Janeiro, RJ`},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97361-9589'}},
   {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
 ];
 const perfil = { trajetos, vizinhos: [] };

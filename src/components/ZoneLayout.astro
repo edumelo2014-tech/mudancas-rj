@@ -29,8 +29,8 @@ const descriptionCandidates = [
 ];
 const description = descriptionCandidates.find(value => [...value].length >= 140 && [...value].length <= 145) ?? descriptionCandidates[0];
 const whatsappMessage = `Vim do Site Mudanças RJ e Quero orçamento de Mudança ${zoneLocation}`;
-const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(whatsappMessage)}`;
-const serviceSchema = {'@context':'https://schema.org','@type':'Service',name:`Mudança ${zoneLocation} RJ`,description,url,serviceType:'Serviço de mudança',areaServed:{'@type':'AdministrativeArea',name:`${zone.name}, Rio de Janeiro, RJ`},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97681-0442'}};
+const whatsappHref = `https://wa.me/5521973619589?text=${encodeURIComponent(whatsappMessage)}`;
+const serviceSchema = {'@context':'https://schema.org','@type':'Service',name:`Mudança ${zoneLocation} RJ`,description,url,serviceType:'Serviço de mudança',areaServed:{'@type':'AdministrativeArea',name:`${zone.name}, Rio de Janeiro, RJ`},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97361-9589'}};
 const faq = [
   [`Quanto custa uma mudança ${zoneLocation}?`,'O valor depende de volume, distância, acessos, data e serviços complementares. Envie os dois endereços, a lista dos itens e fotos para solicitar uma cotação.'],
   [`Quais bairros da ${zone.name} possuem página local?`,'A seção de bairros desta página apresenta todos os destinos locais disponíveis. Selecione o bairro para consultar o conteúdo específico.'],

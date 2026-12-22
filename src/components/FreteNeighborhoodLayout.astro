@@ -22,7 +22,7 @@ const canonical = `/${slug}/`;
 const root = Astro.site ?? Astro.url.origin;
 const url = new URL(canonical, root).href;
 const message = `Olá, gostaria de solicitar um orçamento de frete ${prep} ${name} RJ.`;
-const href = `https://wa.me/5521976810442?text=${encodeURIComponent(message)}`;
+const href = `https://wa.me/5521973619589?text=${encodeURIComponent(message)}`;
 const hubSlug = zone.slug === 'centro-rj' ? 'frete-na-regiao-central-rj' : `frete-na-${zone.slug}`;
 // Cinturão de links: este bairro linka para o próximo do anel da zona, para "Frete na Zona X RJ" e para o pilar /fretes-rj/.
 const proximo = proximoFrete(name);
@@ -32,7 +32,7 @@ const mudancaDoBairro = principalPathForName(name);
 const modelo = [...name].reduce((sum, char) => sum + char.charCodeAt(0), 0) % 3;
 const baseFaq = [['Quanto custa um frete?', 'O valor depende dos itens, dimensões, peso, distância e acessos de coleta e entrega.'],['Posso transportar um móvel ou eletrodoméstico?', 'Itens avulsos podem ser avaliados com fotos, medidas e informações dos acessos.'],['Retiram compras em lojas?', 'Sim, conforme horário, liberação do produto e condições informadas para o destino.'],['Preciso informar escadas ou elevador?', 'Sim. Andar, elevador, escadas, corredores e distância até o veículo interferem no atendimento.']];
 const faq = local ? [...local.frete.faq, ...baseFaq] : baseFaq;
-const schema = [{'@context':'https://schema.org','@type':'Service',name:keyword,description,url,serviceType:'Frete para móveis, caixas e eletrodomésticos',areaServed:{'@type':'Place',name:`${name}, Rio de Janeiro, RJ`},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97681-0442'}},{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
+const schema = [{'@context':'https://schema.org','@type':'Service',name:keyword,description,url,serviceType:'Frete para móveis, caixas e eletrodomésticos',areaServed:{'@type':'Place',name:`${name}, Rio de Janeiro, RJ`},provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97361-9589'}},{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
 const planningCards = [
   ['▣', 'Lista dos itens', 'Descreva cada volume, indicando quantidade, dimensões aproximadas, material, fragilidade e qualquer característica que possa alterar o manuseio.'],
   ['◫', 'Fotos e medidas', 'Fotografias dos itens e do percurso complementam a lista. Para peças grandes, medidas de portas, corredores e elevadores ajudam a antecipar limites de passagem.'],

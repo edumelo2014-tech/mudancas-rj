@@ -19,7 +19,7 @@ const canonical = '/frete-em-campo-grande-rj/';
 const root = Astro.site ?? Astro.url.origin;
 const url = new URL(canonical, root).href;
 const whatsappMessage = 'Olá, gostaria de solicitar um orçamento de frete em Campo Grande RJ.';
-const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(whatsappMessage)}`;
+const whatsappHref = `https://wa.me/5521973619589?text=${encodeURIComponent(whatsappMessage)}`;
 
 const faq = [
   ['Quanto custa um frete em Campo Grande RJ?', 'O valor depende dos itens, dimensões, peso, distância, acessos de coleta e entrega e do apoio necessário. Fotos e informações completas ajudam a preparar uma avaliação adequada.'],
@@ -36,7 +36,7 @@ const serviceSchema = {
   '@context':'https://schema.org', '@type':'Service', name:'Frete em Campo Grande RJ', description, url,
   serviceType:'Frete para móveis, caixas e eletrodomésticos',
   areaServed:{'@type':'Place',name:'Campo Grande, Rio de Janeiro, RJ'},
-  provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97681-0442'}
+  provider:{'@type':'Organization',name:'Mudanças RJ',url:new URL('/',root).href,telephone:'+55 21 97361-9589'}
 };
 const faqAll = [...local.frete.faq, ...faq];
 const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faqAll.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))};

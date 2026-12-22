@@ -8,7 +8,7 @@ const pageSEO = seo[Astro.url.pathname as keyof typeof seo];
 const title = pageSEO?.title ?? originalTitle;
 const description = pageSEO?.description ?? originalDescription;
 const canonicalURL = new URL(canonical, Astro.site ?? Astro.url.origin);
-const whatsappHref = `https://wa.me/5521976810442?text=${encodeURIComponent(whatsappMessage)}`;
+const whatsappHref = `https://wa.me/5521973619589?text=${encodeURIComponent(whatsappMessage)}`;
 const siteURL = new URL('/', Astro.site ?? Astro.url.origin).href;
 const organizationId = `${siteURL}#organizacao`;
 const website = {
@@ -21,15 +21,16 @@ const organization = {
   logo:new URL('/images/logo-mudancas-rj.png', siteURL).href,
   image:new URL('/images/social-preview.jpg', siteURL).href,
   description:'Mudanças residenciais, comerciais e interestaduais, fretes, embalagem e montagem de móveis no Rio de Janeiro.',
-  telephone:'+55 21 97681-0442',
-  contactPoint:{'@type':'ContactPoint',telephone:'+55 21 97681-0442',contactType:'customer service',areaServed:'BR-RJ',availableLanguage:'Portuguese'},
+  telephone:'+55 21 97361-9589',
+  contactPoint:{'@type':'ContactPoint',telephone:'+55 21 97361-9589',contactType:'customer service',areaServed:'BR-RJ',availableLanguage:'Portuguese'},
   areaServed:[{'@type':'City',name:'Rio de Janeiro'},{'@type':'AdministrativeArea',name:'Região Metropolitana do Rio de Janeiro'}],
   knowsAbout:['Mudança residencial','Mudança comercial','Mudança interestadual','Fretes','Embalagem de móveis','Montagem e desmontagem de móveis']
 };
 const isHome = Astro.url.pathname === '/';
 // Medição (auditoria 2.4): só carrega quando os IDs estiverem configurados no ambiente.
 const GTM_ID = import.meta.env.PUBLIC_GTM_ID;
-const GA4_ID = import.meta.env.PUBLIC_GA4_ID;
+const isProduction = import.meta.env.PROD && (process.env.VERCEL_ENV ?? 'production') === 'production';
+const GA4_ID = isProduction && !GTM_ID ? import.meta.env.PUBLIC_GA4_ID?.trim() : undefined;
 const CLARITY_ID = import.meta.env.PUBLIC_CLARITY_ID;
 ---
 <!doctype html>
@@ -56,6 +57,10 @@ const CLARITY_ID = import.meta.env.PUBLIC_CLARITY_ID;
     <script is:inline define:vars={{ GTM_ID, GA4_ID, CLARITY_ID }}>
       window.dataLayer = window.dataLayer || [];
       window.gtag = function(){ window.dataLayer.push(arguments); };
+      if (GA4_ID) {
+        window.gtag('js', new Date());
+        window.gtag('config', GA4_ID);
+      }
       window.mrjTrack = function(name, params){
         params = Object.assign({ page_path: location.pathname }, params || {});
         if (GTM_ID) window.dataLayer.push(Object.assign({ event: name }, params));
@@ -66,15 +71,15 @@ const CLARITY_ID = import.meta.env.PUBLIC_CLARITY_ID;
         if (window.__mrjAnalytics) return; window.__mrjAnalytics = true;
         var add = function(src){ var s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s); };
         if (GTM_ID) { window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' }); add('https://www.googletagmanager.com/gtm.js?id=' + GTM_ID); }
-        else if (GA4_ID) { window.gtag('js', new Date()); window.gtag('config', GA4_ID); add('https://www.googletagmanager.com/gtag/js?id=' + GA4_ID); }
         if (CLARITY_ID) { window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); }; add('https://www.clarity.ms/tag/' + CLARITY_ID); }
       }
-      if (GTM_ID || GA4_ID || CLARITY_ID) {
+      if (GTM_ID || CLARITY_ID) {
         var schedule = function(){ ('requestIdleCallback' in window) ? requestIdleCallback(loadAnalytics, { timeout: 3000 }) : setTimeout(loadAnalytics, 1500); };
         if (document.readyState === 'complete') schedule(); else addEventListener('load', schedule, { once: true });
         ['pointerdown','keydown','scroll'].forEach(function(type){ addEventListener(type, loadAnalytics, { once: true, passive: true }); });
       }
     </script>
+    {GA4_ID && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_ID)}`}></script>}
     {schema.map((entry) => <script type="application/ld+json" set:html={JSON.stringify(entry)}></script>)}
   </head>
   <body>
